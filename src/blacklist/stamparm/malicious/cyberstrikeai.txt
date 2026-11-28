@@ -153,6 +153,8 @@ http://89.33.93.15
 101.96.200.5:8080
 101.96.200.5:8081
 101.96.237.195:8080
+102.220.91.54:8080
+102.220.91.54:9443
 103.106.229.53:443
 103.106.229.53:8080
 103.112.172.166:8080
@@ -910,6 +912,7 @@ http://89.33.93.15
 137.175.65.187:443
 137.175.65.187:8080
 137.220.145.87:8080
+137.220.145.88:8090
 137.220.158.40:443
 137.220.158.40:8080
 137.220.185.163:8080
@@ -1621,6 +1624,7 @@ http://89.33.93.15
 172.104.144.166:7173
 172.104.144.166:8080
 172.104.144.166:8808
+172.104.151.208:3456
 172.104.151.208:7173
 172.104.151.208:8080
 172.104.151.208:8083
@@ -1711,6 +1715,7 @@ http://89.33.93.15
 172.105.78.49:7707
 172.105.78.49:8080
 172.105.78.49:8181
+172.105.78.93:8881
 172.105.80.221:8888
 172.105.89.21:2000
 172.105.89.21:8080
@@ -1925,6 +1930,7 @@ http://89.33.93.15
 172.236.62.50:9001
 172.237.41.51:55555
 172.237.41.51:8080
+172.237.78.254:1337
 172.237.78.254:6688
 172.245.178.114:443
 172.245.178.114:8080
@@ -1949,6 +1955,7 @@ http://89.33.93.15
 173.255.192.80:8080
 173.255.192.81:445
 173.255.193.162:14000
+173.255.193.162:4443
 173.255.193.162:7777
 173.255.193.162:8080
 173.255.203.140:11111
@@ -2070,6 +2077,7 @@ http://89.33.93.15
 182.92.120.248:8080
 182.92.120.248:8899
 182.92.239.112:14000
+182.92.239.112:6606
 182.92.239.112:8042
 182.92.239.112:8043
 182.92.239.112:8080
@@ -2090,6 +2098,7 @@ http://89.33.93.15
 185.203.39.103:8080
 185.203.39.99:443
 185.203.39.99:8080
+185.21.13.142:8080
 185.216.119.123:8080
 185.227.152.37:8080
 185.242.3.106:443
@@ -2148,6 +2157,7 @@ http://89.33.93.15
 192.227.167.150:8080
 192.236.166.73:8080
 192.236.166.73:8090
+192.238.128.161:8081
 192.238.196.122:8080
 192.238.196.122:8088
 192.248.172.82:8080
@@ -2321,6 +2331,7 @@ http://89.33.93.15
 23.239.29.237:4443
 23.239.29.237:8080
 23.239.29.237:8765
+23.239.29.237:8848
 23.239.8.82:8080
 23.239.8.82:8848
 23.239.8.82:8880
@@ -3364,6 +3375,7 @@ http://89.33.93.15
 45.79.193.12:8080
 45.79.193.17:5918
 45.79.193.17:8080
+45.79.193.29:2443
 45.79.202.160:6666
 45.79.202.160:8080
 45.79.211.139:8080
@@ -3504,6 +3516,7 @@ http://89.33.93.15
 47.116.126.57:1337
 47.116.126.57:8080
 47.116.181.146:2345
+47.116.181.146:6443
 47.116.181.146:7000
 47.116.181.146:8001
 47.116.181.146:8080
@@ -3763,6 +3776,7 @@ http://89.33.93.15
 47.252.11.233:3790
 47.252.11.233:8080
 47.252.11.233:8082
+47.252.3.24:33333
 47.252.3.24:4782
 47.252.3.24:5918
 47.252.3.24:8080
@@ -3978,6 +3992,7 @@ http://89.33.93.15
 50.116.8.228:995
 51.158.154.152:8080
 51.195.25.206:8080
+52.128.244.214:8080
 52.184.73.188:8080
 52.78.242.188:8080
 54.236.58.108:8080
@@ -4308,6 +4323,7 @@ http://89.33.93.15
 8.212.151.166:8087
 8.212.154.184:1000
 8.212.155.252:4321
+8.212.155.252:8090
 8.212.160.59:5552
 8.212.160.59:8080
 8.212.160.59:8848
@@ -4533,6 +4549,7 @@ http://89.33.93.15
 161886.xyz
 168api.dpdns.org
 185-242-3-106.cprapid.com
+192-255-232-161.sslip.io
 1panel.hlw.work
 1panel.sakanapi.cn
 2.ugskbbdkjdh.shop
@@ -4543,16 +4560,20 @@ http://89.33.93.15
 3.ugskbbdkjdh.shop
 36984.com
 38-76-190-168.sslip.io
+3c4k.top
 3p.star-health.in
 43-240-15-169.sslip.io
 43.130.41.198.nip.io
 45-207-214-58.sslip.io
 45.207.194.71.nip.io
 52ikan.com
+551kefu.com
+551kefu1.com
 64-177-11-155.sslip.io
 653636.xyz
 778844.xyz
 780707.xyz
+7x4k.top
 80.76.49.28.sslip.io
 8366663.com
 8366665.com
@@ -4567,6 +4588,7 @@ http://89.33.93.15
 a.hga5999.com
 a2.softdc.cn
 abc.ahshop.eu.cc
+account.wow-jav.com
 admin.9tian.app
 admin.jsuite.online
 admin.y9r8.my
@@ -4640,6 +4662,7 @@ cheapai.fun
 cicada-dev.eu.cc
 cl0ud.ggff.net
 claw.sakanapi.cn
+clawd.wow-jav.com
 cloud.geosson.bid
 coexk.com
 cometsa.top
@@ -4655,6 +4678,7 @@ cs.hankaigc.xyz
 cs.mseteam.ru
 cs.sany.ac.cn
 cs.wydwlh.icu
+csa-95-182-95-63.sslip.io
 csa.36984.com
 csa.pilo.eu.cc
 csai.hkinfosecurity.com
@@ -4713,6 +4737,7 @@ cyberstrikeai.n8naiworks.us.kg
 cyberstrikeai.tuyi.me
 cyhkj.xyz
 d-dip.eu.cc
+dbky.com.cn
 deeptutor.honghub.cloud
 dmarc.temporaryfencingdarwin.com
 dn.y9r8.my
@@ -4728,8 +4753,11 @@ elysia01.work
 email.sakanapi.cn
 errorfixer.net
 evitewasg.shop
+fafa456thai.com
 ffstem.com
+fhthyhrt.com
 fortvector.vip
+freemusicsw.ggff.net
 frps.y9r8.my
 ftp.majmue.com
 fuhuagoogle.top
@@ -4753,6 +4781,7 @@ hounded.internet-money.xyz
 hsgjssx.com
 huiyetalk.duckdns.org
 huoshan.sbs
+img.dbky.com.cn
 imim.us.cc
 install.sloe.de5.net
 ipa.jayson.top
@@ -4774,6 +4803,7 @@ knowledge-platform.org
 ks2csai.z321.de
 kuaishou.czliugong.com
 kwaisg.xyz
+kx73.top
 lapluz.xyz
 link.falconter.com
 logicloft.website
@@ -4783,6 +4813,7 @@ ls.10086.jp
 luck.dpmz.top
 luodi.huoshan.sbs
 lwkj-lw.cc.cd
+m.fafa456thai.com
 magma.alishuhui.top
 mail.hlr.ac.cn
 mail.jayson.top
@@ -4827,9 +4858,11 @@ p1.vantoi.cc
 p3.justodo.shop
 pabl0esc.app
 peaceful-solomon.94-23-35-36.plesk.page
+pentest.freemusicsw.ggff.net
 pentest.lamman.men
 pentest.relink.digital
 ph.justodo.shop
+pikap.id
 ping.sakanapi.cn
 pojie.456781.xyz
 prezzopro.it
@@ -4843,6 +4876,7 @@ scan.bossjyt.us.ci
 scan.jueqiai.com
 scan.tk.qdbox.cn
 sd2-api.com
+sdbnh.com
 sec.syc007.online
 security.ccocc.cyou
 sentrynode.stellarlinx.com
@@ -4872,6 +4906,8 @@ svidd.vip
 svido.vip
 svipadmin.banggood.cc
 syc007.online
+t4.ufafun087.cc
+teams.wow-jav.com
 tebkao.lol
 temporaryfencingdarwin.com
 test.an-6.cn
@@ -4888,8 +4924,16 @@ tradehug.com
 ttgadget.tech
 tunnel.fuhuagoogle.top
 uadtpay.vip
+ufa-th.vip
+ufa078.co
 ufa087.top
+ufafun087.cc
 ufafun350.net
+ufafusionvip.com
+ufaplay100.cc
+ufaplay350.net
+ufaplay747.co
+ufavip087.vip
 ugskbbdkjdh.shop
 us.619.pp.ua
 useapi.cloud
@@ -4914,6 +4958,7 @@ wiki.geosson.bid
 wispsalesinvoiceservices.com
 wodea.co
 work.livis.cloud
+wow-jav.com
 writer.sakanapi.cn
 ws.aq-fi.com
 wudiseep.xyz
@@ -4925,6 +4970,7 @@ xn--6by55d9x6b.com
 xn--djrz97j.top
 xs4.xs1.ccwu.cc
 xss.bossjyt.us.ci
+xuanshuo.shop
 xufeng.asia
 xytgylgs.com
 y9r8.my
@@ -4939,6 +4985,7 @@ zen-hopper.94-23-35-36.plesk.page
 zerodusk.online
 zhuce001.de5.net
 zhuce0417003.cc.cd
+zj.ufaplay350.net
 zsggp.cc
 
 # Reference: https://x.com/LandscapeThreat/status/2117742767593939376
