@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 29 Nov 2026 07:41 UTC
-# Version: 2026.1129.0741.42
+# Last modified: 30 Nov 2026 07:40 UTC
+# Version: 2026.1130.0740.41
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 2257
+# Number of entries: 2278
 #
 1-aclk.net
 1aurl.io
@@ -264,6 +264,7 @@ api-eu.cleverpush.com
 api-mobile.cleverpush.com
 static.cleverpush.com
 static-eu.cleverpush.com
+static-eu-ovh.cleverpush.com
 static-mobile.cleverpush.com
 seu.cleverreach.com
 101946.seu.cleverreach.com
@@ -299,6 +300,7 @@ seu.cleverreach.com
 36962.seu.cleverreach.com
 378930.seu.cleverreach.com
 38558.seu.cleverreach.com
+407054.seu.cleverreach.com
 442821.seu.cleverreach.com
 4454.seu.cleverreach.com
 447687.seu.cleverreach.com
@@ -348,6 +350,7 @@ seu1.cleverreach.com
 137262.76629.seu1.cleverreach.com
 76716.seu1.cleverreach.com
 77421.seu1.cleverreach.com
+78307.seu1.cleverreach.com
 82180.seu1.cleverreach.com
 83916.seu1.cleverreach.com
 85516.seu1.cleverreach.com
@@ -372,6 +375,7 @@ seu2.cleverreach.com
 123961.seu2.cleverreach.com
 125375.seu2.cleverreach.com
 125879.seu2.cleverreach.com
+127959.seu2.cleverreach.com
 128309.seu2.cleverreach.com
 130192.seu2.cleverreach.com
 131637.seu2.cleverreach.com
@@ -393,6 +397,7 @@ seu2.cleverreach.com
 148262.seu2.cleverreach.com
 152249.seu2.cleverreach.com
 153289.seu2.cleverreach.com
+155024.seu2.cleverreach.com
 156447.seu2.cleverreach.com
 160787.seu2.cleverreach.com
 162108.seu2.cleverreach.com
@@ -415,6 +420,7 @@ seu2.cleverreach.com
 191775.seu2.cleverreach.com
 191821.seu2.cleverreach.com
 192792.seu2.cleverreach.com
+193911.seu2.cleverreach.com
 197543.seu2.cleverreach.com
 198265.seu2.cleverreach.com
 201830.seu2.cleverreach.com
@@ -430,17 +436,16 @@ seu2.cleverreach.com
 219699.seu2.cleverreach.com
 222270.seu2.cleverreach.com
 225261.seu2.cleverreach.com
-228181.seu2.cleverreach.com
 229267.seu2.cleverreach.com
 229388.seu2.cleverreach.com
 230576.seu2.cleverreach.com
+232671.seu2.cleverreach.com
 234821.seu2.cleverreach.com
 236265.seu2.cleverreach.com
 237280.seu2.cleverreach.com
 237916.seu2.cleverreach.com
 238071.seu2.cleverreach.com
 239895.seu2.cleverreach.com
-244004.seu2.cleverreach.com
 244460.seu2.cleverreach.com
 245864.seu2.cleverreach.com
 246876.seu2.cleverreach.com
@@ -457,6 +462,7 @@ seu2.cleverreach.com
 251229.seu2.cleverreach.com
 251821.seu2.cleverreach.com
 251860.seu2.cleverreach.com
+253719.seu2.cleverreach.com
 254528.seu2.cleverreach.com
 256546.seu2.cleverreach.com
 257272.seu2.cleverreach.com
@@ -504,7 +510,6 @@ seu2.cleverreach.com
 306738.seu2.cleverreach.com
 308533.seu2.cleverreach.com
 308844.seu2.cleverreach.com
-309772.seu2.cleverreach.com
 311331.seu2.cleverreach.com
 311457.seu2.cleverreach.com
 311567.seu2.cleverreach.com
@@ -542,16 +547,16 @@ seu2.cleverreach.com
 356468.seu2.cleverreach.com
 357064.seu2.cleverreach.com
 359358.seu2.cleverreach.com
+363769.seu2.cleverreach.com
 363977.seu2.cleverreach.com
 364901.seu2.cleverreach.com
 370480.seu2.cleverreach.com
-373456.seu2.cleverreach.com
 375863.seu2.cleverreach.com
 378633.seu2.cleverreach.com
 378872.seu2.cleverreach.com
 380250.seu2.cleverreach.com
+381177.seu2.cleverreach.com
 382771.seu2.cleverreach.com
-387170.seu2.cleverreach.com
 387284.seu2.cleverreach.com
 387497.seu2.cleverreach.com
 387902.seu2.cleverreach.com
@@ -577,12 +582,12 @@ seu2.cleverreach.com
 428307.seu2.cleverreach.com
 429620.seu2.cleverreach.com
 430635.seu2.cleverreach.com
+432182.seu2.cleverreach.com
 432839.seu2.cleverreach.com
 434798.seu2.cleverreach.com
-435724.seu2.cleverreach.com
+435394.seu2.cleverreach.com
 436023.seu2.cleverreach.com
 438132.seu2.cleverreach.com
-438203.seu2.cleverreach.com
 447284.seu2.cleverreach.com
 448414.seu2.cleverreach.com
 449357.seu2.cleverreach.com
@@ -690,9 +695,9 @@ convertkit.com
 convertkit-mail.com
 click.convertkit-mail.com
 0b0e7239.click.convertkit-mail.com
-10972684.click.convertkit-mail.com
 176d15a9.click.convertkit-mail.com
 37fdfba9.click.convertkit-mail.com
+4d40e5c7.click.convertkit-mail.com
 c5e21242.click.convertkit-mail.com
 open.convertkit-mail.com
 10972684.open.convertkit-mail.com
@@ -713,15 +718,16 @@ db1bdc16.open.convertkit-mail.com
 f5ff3826.open.convertkit-mail.com
 c5e21242.unsubscribe.convertkit-mail.com
 convertkit-mail2.com
-364e31b5.open.convertkit-mail2.com
 convertkit-mail3.com
 convertkit-mail4.com
 click.convertkit-mail4.com
+00f1a324.click.convertkit-mail4.com
 26aef3c5.click.convertkit-mail4.com
 5e38c6c1.click.convertkit-mail4.com
 65a26675.click.convertkit-mail4.com
 930f90b1.click.convertkit-mail4.com
 9322b873.click.convertkit-mail4.com
+986419df.click.convertkit-mail4.com
 bc5923e4.click.convertkit-mail4.com
 c2368d3d.click.convertkit-mail4.com
 d8016216.click.convertkit-mail4.com
@@ -760,6 +766,7 @@ open.convertkit-mail4.com
 8edb13d7.open.convertkit-mail4.com
 8ef1b1ad.open.convertkit-mail4.com
 8f561e4c.open.convertkit-mail4.com
+92762762.open.convertkit-mail4.com
 9322b873.open.convertkit-mail4.com
 985c544d.open.convertkit-mail4.com
 986419df.open.convertkit-mail4.com
@@ -782,7 +789,7 @@ ef3e24c5.open.convertkit-mail4.com
 ef5990ab.open.convertkit-mail4.com
 fc541894.open.convertkit-mail4.com
 8f561e4c.unsubscribe.convertkit-mail4.com
-a01c829f.unsubscribe.convertkit-mail4.com
+986419df.unsubscribe.convertkit-mail4.com
 www.convertkit-mail4.com
 data.digital.costco.ca
 data.digital.costco.com
@@ -803,12 +810,12 @@ m-4wovq.custobar.com
 m-55aim.custobar.com
 m-5fwyg.custobar.com
 m-5gene.custobar.com
+m-6lxrm.custobar.com
 m-6pyms.custobar.com
 m-7uz3v.custobar.com
 m-ax.custobar.com
 m-b2o72.custobar.com
 m-bzp7z.custobar.com
-m-c5a3m.custobar.com
 m-dpsxz.custobar.com
 m-fi32s.custobar.com
 m-gs5w6.custobar.com
@@ -885,6 +892,7 @@ click.dji.com
 dmd.mobi
 postsign.docusign.com
 klclick.dollarshaveclub.com
+c2000.dotomi.com
 c2827.dotomi.com
 cadent-match.dotomi.com
 casale-match.dotomi.com
@@ -1100,6 +1108,7 @@ view.virt.s13.exacttarget.com
 click.virt.s2525.exacttarget.com
 s4.exacttarget.com
 bounce.s4.exacttarget.com
+click.s4.exacttarget.com
 pub.s4.exacttarget.com
 virt.s4.exacttarget.com
 click.virt.s4.exacttarget.com
@@ -1173,6 +1182,7 @@ cl.s51.exct.net
 cl.s6.exct.net
 cl.s7.exct.net
 click.e.usa.experian.com
+4patientcare-cdn.exponea.com
 alx-cdn.exponea.com
 amway-cdn.exponea.com
 cdn.exponea.com
@@ -1183,7 +1193,9 @@ cdn.e-pfg.exponea.com
 els-cdn.exponea.com
 cdn.eu1.exponea.com
 fis-iittala-cdn.exponea.com
+fis-royalcopenhagen-cdn.exponea.com
 hpt-cdn.exponea.com
+cdn.afn.instance.exponea.com
 khb-cdn.exponea.com
 lner-cdn.exponea.com
 cdn.mie.exponea.com
@@ -1320,6 +1332,7 @@ sites.hscoscdn-eu1.net
 24942465.sites.hscoscdn-eu1.net
 24999507.sites.hscoscdn-eu1.net
 25001921.sites.hscoscdn-eu1.net
+25038427.sites.hscoscdn-eu1.net
 25074557.sites.hscoscdn-eu1.net
 25117726.sites.hscoscdn-eu1.net
 25118220.sites.hscoscdn-eu1.net
@@ -1339,13 +1352,13 @@ sites.hscoscdn-eu1.net
 25456557.sites.hscoscdn-eu1.net
 25468276.sites.hscoscdn-eu1.net
 25503654.sites.hscoscdn-eu1.net
+25557965.sites.hscoscdn-eu1.net
 25662271.sites.hscoscdn-eu1.net
 25758250.sites.hscoscdn-eu1.net
 25768406.sites.hscoscdn-eu1.net
 25786111.sites.hscoscdn-eu1.net
 25814221.sites.hscoscdn-eu1.net
 25880420.sites.hscoscdn-eu1.net
-25892848.sites.hscoscdn-eu1.net
 25896552.sites.hscoscdn-eu1.net
 25969933.sites.hscoscdn-eu1.net
 26100744.sites.hscoscdn-eu1.net
@@ -1437,8 +1450,10 @@ group0.sites.hscoscdn-na2.net
 241907610.group0.sites.hscoscdn-na2.net
 242255106.group0.sites.hscoscdn-na2.net
 243432586.group0.sites.hscoscdn-na2.net
+244305895.group0.sites.hscoscdn-na2.net
 245807992.group0.sites.hscoscdn-na2.net
 246820792.group0.sites.hscoscdn-na2.net
+8357620.group0.sites.hscoscdn-na2.net
 sites.hscoscdn00.net
 group0.sites.hscoscdn00.net
 group1.sites.hscoscdn00.net
@@ -1684,8 +1699,11 @@ mkto-ab090179.com
 mkto-ab100192.com
 mkto-ab120041.com
 mkto-ab130037.com
+mkto-ab130051.com
+mkto-ab130064.com
 mkto-ab130147.com
 mkto-ab130188.com
+mkto-ab140142.com
 mkto-ab150073.com
 mkto-ab170094.com
 mkto-ab180024.com
@@ -1698,11 +1716,11 @@ mkto-ab300013.com
 mkto-ab300154.com
 mkto-ab310056.com
 mkto-ab330018.com
-mkto-ab340022.com
 mkto-ab350122.com
 mkto-ab390033.com
 mkto-ab390037.com
 mkto-ab410098.com
+mkto-ab410151.com
 mkto-ab420198.com
 mkto-ab430045.com
 mkto-ab430076.com
@@ -1733,12 +1751,14 @@ mkto-abc0038.com
 mkto-abc0114.com
 mkto-abc0203.com
 mkto-abj0022.com
+mkto-abm0259.com
 mkto-cs0007.com
 mkto-d0064.com
 mkto-d0071.com
 mkto-e0126.com
 mkto-e0339.com
 mkto-h0163.com
+mkto-k0006.com
 mkto-lon020062.com
 mkto-lon020302.com
 mkto-lon020336.com
@@ -1773,13 +1793,13 @@ mkto-nld1020138.com
 mkto-nld1020182.com
 mkto-nld1020221.com
 mkto-nld1030007.com
-mkto-nld1040021.com
 mkto-nld1050103.com
 mkto-nld1050162.com
 mkto-sj010104.com
 mkto-sj010128.com
 mkto-sj010203.com
 mkto-sj020254.com
+mkto-sj030026.com
 mkto-sj040252.com
 mkto-sj050202.com
 mkto-sj070214.com
@@ -1787,6 +1807,7 @@ mkto-sj080251.com
 mkto-sj090132.com
 mkto-sj130243.com
 mkto-sj140007.com
+mkto-sj140183.com
 mkto-sj160016.com
 mkto-sj160226.com
 mkto-sj170174.com
@@ -1797,12 +1818,12 @@ mkto-sj190160.com
 mkto-sj200201.com
 mkto-sj200227.com
 mkto-sj210057.com
+mkto-sj210073.com
 mkto-sj210111.com
 mkto-sj210170.com
 mkto-sj220121.com
 mkto-sj220192.com
 mkto-sj240021.com
-mkto-sj250171.com
 mkto-sj270078.com
 mkto-sj270080.com
 mkto-sj290040.com
@@ -1899,7 +1920,6 @@ onelnk.com
 onenetworkdirect.net
 openinapp.link
 opticksprotection.com
-app1b.outreach.io
 app1c.outreach.io
 telefork.app1c.outreach.io
 app2a.outreach.io
@@ -2158,6 +2178,7 @@ ti.tradetracker.net
 tl.tradetracker.net
 tm.tradetracker.net
 ts.tradetracker.net
+tuifr.tradetracker.net
 ad.trafficgate.net
 ad2.trafficgate.net
 track.trafficguard.ai
