@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 29 Nov 2026 15:51 UTC
-# Version: 2026.1129.1551.57
+# Last modified: 29 Nov 2026 23:58 UTC
+# Version: 2026.1129.2358.59
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4007
+# Number of entries: 4006
 #
 ss.0001.xyz
 003153.xyz
@@ -758,6 +758,7 @@ crusnik80.co.za
 adg.datamatter.co.za
 pihole.datamatter.co.za
 adguard.discounthost.co.uk
+dnsadguard.co.uk
 dns.eliv.co.kr
 gn-z11.franscois.co.za
 dns.gayanalysing.co.uk
@@ -1338,7 +1339,6 @@ takhtakh.domyah.net
 dns.doserver.top
 dot.pub
 dns.dotnet.win
-family.dns.doubleangels.com
 douglaster.com
 dotserver.douyucdn.cn
 dns35.allone.dpdns.org
@@ -1612,6 +1612,7 @@ tartanbahn.eu.org
 v2rich.eu.org
 dns.wantfreedom.eu.org
 yanggan.eu.org
+yuhui.eu.org
 pan.yuhui.eu.org
 t.yuhui.eu.org
 v.yuhui.eu.org
@@ -2992,7 +2993,6 @@ nas.patrick-antoine.fr
 dns.paxavemedia.com
 vps-ovh.pb2004.pl
 dns.pccoach.nl
-pcgo.fun
 rpz-public-resolver1.rrdns.pch.net
 pdnssrvagh.online
 www.pdnssrvagh.online
@@ -3193,7 +3193,6 @@ r1bnc.com
 ad.r60.pl
 resolve2.r9x.cc
 h.ra3.in
-jpser.ra3.us
 dns.rabbitdns.org
 family.rabbitdns.org
 security.rabbitdns.org
@@ -3450,7 +3449,6 @@ ns.solutionsbest.de
 388024.vm.spacecore.network
 spacedns.org
 adguard.spaceindex.net
-adguard.spankula.xyz
 lomoff.spb.ru
 wifrousl.spdns.de
 doh-01.spectrum.com
@@ -3490,6 +3488,7 @@ dns.strassmair.org
 adguard.streamlas.fr
 dns.streamsmoke.com
 dns.streamvine.app
+vpn.stroialliance.com
 www.vpn.stroialliance.com
 dns.struchkov.dev
 dns.stud.cloud
