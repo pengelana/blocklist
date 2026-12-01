@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 30 Nov 2026 09:11 UTC
-# Version: 2026.1130.0911.41
+# Last modified: 30 Nov 2026 23:18 UTC
+# Version: 2026.1130.2318.28
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4005
+# Number of entries: 4003
 #
 ss.0001.xyz
 003153.xyz
@@ -3485,7 +3485,6 @@ adguard.strafer.dk
 strassmair.org
 dns.strassmair.org
 adguard.streamlas.fr
-dns.streamsmoke.com
 dns.streamvine.app
 vpn.stroialliance.com
 www.vpn.stroialliance.com
@@ -3633,7 +3632,6 @@ dns.tkhome.nl
 sdkconfig.tlivedns.com
 dns.tls-data.de
 tlzovo.com
-adguard.tmdproject.nl
 d.toairs.com
 toaster.lol
 agathe.tobkar.net
