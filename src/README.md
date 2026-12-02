@@ -10,7 +10,7 @@
 [ OK ]   293,911 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   219,639 src/blacklist/Cats-Team_dns.txt
-[ OK ]   697,816 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   697,042 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,688 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -31,7 +31,7 @@
 [ OK ]     2,697 src/blacklist/disconnect_me_simple_ad.txt
 [ OK ]     2,732 src/blacklist/disconnect_me_simple_malvertising.txt.txt
 [ OK ]       353 src/blacklist/dnstunneling_t.txt
-[ OK ]     2,173 src/blacklist/durablenapkin_hosts.txt
+[ OK ]     2,203 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,201 src/blacklist/easylist_adservers_popup.txt
 [ OK ]     2,046 src/blacklist/ethanr_Mandiant_APT1_Report_Appendix_D.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
@@ -41,7 +41,7 @@
 [ OK ]     4,269 src/blacklist/firebog_net_Prigent_Ads.txt
 [ OK ]       356 src/blacklist/firebog_net_w3kbl.txt
 [ OK ]        12 src/blacklist/fox_threatintel_t.txt
-[ OK ] 2,469,072 src/blacklist/hagezi_dga30.txt
+[ OK ] 2,460,348 src/blacklist/hagezi_dga30.txt
 [ OK ]     4,045 src/blacklist/hagezi_doh.txt
 [ OK ]    10,714 src/blacklist/hagezi_fake.txt
 [ OK ]   381,602 src/blacklist/hagezi_multi.txt
@@ -72,13 +72,16 @@
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
 [ OK ]    63,466 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   146,981 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   134,553 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
-[ OK ]   130,653 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    53,845 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]   130,630 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
+[ OK ]   130,631 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt.txt
+[NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
+[NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt.txt
 [ OK ]   134,636 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,117 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
@@ -3371,23 +3374,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 9,434,199
-Filter Duplicates   : 7,944,589
-External Whitelist  : 7,773,899
-Filter Whitelist    : 7,773,819
-Import Blacklist    : 7,774,513
-Compressed          : 6,965,877
+Total Blacklist     : 9,489,066
+Filter Duplicates   : 7,913,119
+External Whitelist  : 7,743,177
+Filter Whitelist    : 7,743,099
+Import Blacklist    : 7,743,793
+Compressed          : 6,937,282
 
    LENGTH     COUNT
-        2 5,506,749
-        3 1,037,085
-        4   372,661
-        5    43,459
-        6     4,618
-        7       909
-        8       177
-        9        74
-       10        17
+        2 5,487,736
+        3 1,029,030
+        4   371,489
+        5    43,177
+        6     4,579
+        7       879
+        8       173
+        9        75
+       10        16
        11        10
        12         5
        13       103
@@ -3397,7 +3400,7 @@ Compressed          : 6,965,877
        18         2
        19         1
 
-Total Blocklist     : 6,965,877
+Total Blocklist     : 6,937,282
 
 ~~~
 
