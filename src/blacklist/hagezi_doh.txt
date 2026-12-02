@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 01 Dec 2026 23:13 UTC
-# Version: 2026.1201.2313.33
+# Last modified: 02 Dec 2026 08:13 UTC
+# Version: 2026.1202.0813.18
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4045
+# Number of entries: 4033
 #
 ss.0001.xyz
 003153.xyz
@@ -372,8 +372,6 @@ dot1.applied-privacy.net
 doh.appliedprivacy.net
 dot1.appliedprivacy.net
 dns.aquilenet.fr
-dns.arapurayil.com
-2.dnscrypt-cert.dns.arapurayil.com
 arashi.solutions
 adguard.arashi.solutions
 invidious.arashi.solutions
@@ -1606,9 +1604,6 @@ jp.dns.bliod.eu.org
 clic.eu.org
 resolver.dns.eban.eu.org
 doh.excdn.eu.org
-futuredns.eu.org
-dns.de.futuredns.eu.org
-dns.us.futuredns.eu.org
 doh.greenwood.eu.org
 sweethome.in.eu.org
 kaiser.int.eu.org
@@ -1643,7 +1638,6 @@ dns.exonip.de
 extratv.org
 dns.extrawdw.net
 ad.exxo.work
-fra1.eyecay.xyz
 eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir
 dns.f1tech.info
 dns.f4a.fun
@@ -2241,7 +2235,6 @@ juicysalmon.ru
 addns.jujuland.net
 dns.jundev.org
 dns.jungle-im.ir
-dns.jupitrdns.com
 sgs02.just-a-web.com
 ad.justincounts.com
 dns.justinnetworkingsolutions.com
@@ -2570,12 +2563,10 @@ dns.millernetwork.uk
 color.mine.bz
 aitkcrev.minhduc.pw
 minilla.store
-dns.mipauns.com
 guard.miracloud.fr
 prg.miskos.eu
 netcup.mismat.ch
 httpdns.browser.miui.com
-dns.miyun1.com
 doh.mmmalia.com
 dns.mnet-online.de
 dns.mni.li
@@ -2705,7 +2696,6 @@ graf.mywire.org
 fwgw.orangepipc.mywire.org
 dns.mzjtechnology.com
 dns.mzrme.cn
-n0.eu
 pdns1.n00b.fr
 dns-mik.pdns1.n00b.fr
 dns.n23.io
@@ -2798,7 +2788,6 @@ tlan.aa1.netvolante.jp
 dns.netvpn.net
 cube.neubsi.at
 dns.neubsi.at
-dns.neutopia.org
 doh.nexen.cloud
 doh.luigi.nexific.it
 anycast.nextdns.io
@@ -3014,7 +3003,6 @@ paskam.xyz
 rumsk.paskam.xyz
 dns.pastorov.ru
 wg.pastorov.ru
-doh.gcp.pathofgrace.com
 nas.patrick-antoine.fr
 dns.paxavemedia.com
 vps-ovh.pb2004.pl
