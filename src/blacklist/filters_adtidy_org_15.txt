@@ -1,9 +1,9 @@
-! Checksum: Zy5Xxgq6gWtfjYRPemyZcQ
-! Diff-Path: ../patches/15/15-s-1796325093-3600.patch
+! Checksum: psTDXab6QWdXpezJdREjNA
+! Diff-Path: ../patches/15/15-s-1796332516-3600.patch
 ! Title: AdGuard DNS filter
 ! Description: Filter composed of several other filters (AdGuard Base filter, Social Media filter, Tracking Protection filter, Mobile Ads filter, EasyList and EasyPrivacy) and simplified specifically to be better compatible with DNS-level ad blocking.
-! Version: 2.1.44.0
-! TimeUpdated: 2026-12-03T19:09:26+00:00
+! Version: 2.1.44.1
+! TimeUpdated: 2026-12-03T21:10:04+00:00
 ! Expires: 10 days (update frequency)
 !
 !
@@ -11,7 +11,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-03T18:14:05.337Z
+! Last modified: 2026-12-03T20:11:44.229Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -5765,7 +5765,6 @@
 ||cpm.felixads.com^
 ||cpm.frequency33media.com^
 ||cpm.geoadserver.com^
-||cpm.globalsun.io^
 ||cpm.gwmexchange.com^
 ||cpm.infinety.hu^
 ||cpm.infinityexplorers.com^
@@ -6142,7 +6141,6 @@
 ||login.felixads.com^
 ||login.freevpnplanet.com^
 ||login.fw.tv^
-||login.globalsun.io^
 ||login.go-rilla.mobi^
 ||login.goclickz.com^
 ||login.goodgamer.gg^
@@ -6779,7 +6777,6 @@
 ||static.frequency33media.com^
 ||static.fusionforcex.com^
 ||static.glcsrv.com^
-||static.globalsun.io^
 ||static.goclickz.net^
 ||static.goodgamer.gg^
 ||static.gravityadnetwork.io^
@@ -138037,6 +138034,7 @@ dlsdk.appsflyer.com^
 ||aldosesmajeure.com^
 ||aldyrtdxccuep.space^
 ||alefspiepan.cfd^
+||alegerpitangaganzie.cfd^
 ||aleilu.com^
 ||alemjyfnnatmn.site^
 ||alengthmoho.cfd^
@@ -140256,6 +140254,7 @@ dlsdk.appsflyer.com^
 ||bhzlnqdgqg.com^
 ||bhzpqpxidbsho.site^
 ||bi2oc18ujgnhfffjm1c.cfd^
+||biaboaethusatawkee.cyou^
 ||biancasunlit.com^
 ||biarhejukhyrf.space^
 ||biaxalwoibe.com^
@@ -142871,6 +142870,7 @@ dlsdk.appsflyer.com^
 ||cloyerpapaw.click^
 ||clprfkljfcmnm.site^
 ||clprr.com^
+||clpymyzzyksaf.online^
 ||clrmdifzkawbh.space^
 ||clrovzqeocsxxt.com^
 ||clrqbqtonradt.online^
@@ -145340,6 +145340,7 @@ dlsdk.appsflyer.com^
 ||dlonte.xyz^
 ||dlowktdzuxjcp.space^
 ||dlqetfcxdfzxr.online^
+||dltawrvjtzizg.site^
 ||dluamgkgwpeks.site^
 ||dlvakopvbuiwi.website^
 ||dlvtovzizpsie.online^
@@ -145382,6 +145383,7 @@ dlsdk.appsflyer.com^
 ||dmyvnfzofrfcn.space^
 ||dmzadtwonmlfn.online^
 ||dmzjmp.com^
+||dmztddoxovori.space^
 ||dnaeqetctk.com^
 ||dnaiwexdkemhp.website^
 ||dnavexch.com^
@@ -146181,6 +146183,7 @@ dlsdk.appsflyer.com^
 ||dtuqkgtmvbjwg.space^
 ||dtuqzwvfgiphe.online^
 ||dtvmlxoippfhm.site^
+||dtwuyndixbudf.site^
 ||dtyamiadjnapm.space^
 ||dtyscezlefppc.website^
 ||dtyvtj.com^
@@ -148105,6 +148108,7 @@ dlsdk.appsflyer.com^
 ||fallinmatches-paradises.com^
 ||fallowmyxomacaffeol.cyou^
 ||fallyensuing.com^
+||falselytrotty.com^
 ||falseopening.pro^
 ||falsifymagpieopenminded.com^
 ||falsifyprobable.com^
@@ -148232,6 +148236,7 @@ dlsdk.appsflyer.com^
 ||fbpqqxhfnryaf.website^
 ||fbqhxcrefynme.site^
 ||fbqmtmrjoxkfam.com^
+||fbqssastwcyjg.website^
 ||fbrojczjqlcxh.online^
 ||fbrrykbaakuze.online^
 ||fbstzectxnbag.space^
@@ -149693,6 +149698,7 @@ dlsdk.appsflyer.com^
 ||gafefhednctfh.site^
 ||gaffersarieskillock.cfd^
 ||gaffprismed.com^
+||gafglmrhuwikh.website^
 ||gafiaxbgloyvs.space^
 ||gaflphlwqqhch.site^
 ||gafsjogoxeepk.online^
@@ -152483,6 +152489,7 @@ dlsdk.appsflyer.com^
 ||hstxodhtqfyko.site^
 ||hsvpxtzcinvgi.online^
 ||hsvqdflwzputv.website^
+||hsvujqpzykstr.site^
 ||hswzdflhlmtpg.store^
 ||hsxrsodhgyfvr.space^
 ||hsymkfqfhqgfb.online^
@@ -152739,6 +152746,7 @@ dlsdk.appsflyer.com^
 ||hydridspassage.qpon^
 ||hydroidcheth.com^
 ||hydrokokia.cyou^
+||hydromesweetly.cfd^
 ||hydrousmurasoaty.cyou^
 ||hyemeayunbfwv.site^
 ||hyeqzfqgubqkj.space^
@@ -153135,6 +153143,7 @@ dlsdk.appsflyer.com^
 ||iijmzmmzrelcdj.com^
 ||iijwomwwwfhrz.online^
 ||iikkhsvwsiobw.space^
+||iilgddnfactsv.site^
 ||iiobbnevhyzdq.website^
 ||iionads.com^
 ||iipctipvfrvqc.space^
@@ -155927,6 +155936,7 @@ dlsdk.appsflyer.com^
 ||klnyzaflulqrd.space^
 ||kloperd.com^
 ||klosselung.cfd^
+||klotqahfahmwf.com^
 ||klpgmansuchcesu.com^
 ||klqfhfhpcbers.online^
 ||klrtspet.net^
@@ -157946,6 +157956,7 @@ dlsdk.appsflyer.com^
 ||lwxqoxksaruzc.space^
 ||lwxsocpvczuiq.online^
 ||lwxuo.com^
+||lwxztrlcirgsn.com^
 ||lwywgysunkygy.site^
 ||lx2rv.com^
 ||lxadqdidnsnzd.online^
@@ -159347,6 +159358,7 @@ dlsdk.appsflyer.com^
 ||motionlessscholarsmarried.com^
 ||motionspots.com^
 ||motivationunwisemanifest.com^
+||motivobeento.com^
 ||motleyimproviseink.com^
 ||motleyplaster.com^
 ||motorsnag.com^
@@ -160497,6 +160509,7 @@ dlsdk.appsflyer.com^
 ||nkcrbcjsqixmo.site^
 ||nkdfuveaxnmnt.space^
 ||nkfaycyauxngc.space^
+||nkfkaznjegwbr.online^
 ||nkgmobguttncn.online^
 ||nkiziggpiwa.in^
 ||nkj4ou26epqokr7h57fjg.rest^
@@ -161480,6 +161493,7 @@ dlsdk.appsflyer.com^
 ||oeknzzjvrsjia.site^
 ||oelctjbbdajev.site^
 ||oempafnyfiexpe.com^
+||oenmjrmpcefuy.space^
 ||oenpvyvmonaqy.site^
 ||oeokwelbdyfev.space^
 ||oepdduabkjtda.site^
@@ -162534,6 +162548,7 @@ dlsdk.appsflyer.com^
 ||owhdishcnrrzq.space^
 ||owhnkemicd.com^
 ||owhqhuralnt.in^
+||owhvuvjibjhu.in^
 ||owixyzasgmdgl.website^
 ||owjltsnxaoetm.site^
 ||owlabjkihtuue.online^
@@ -164688,6 +164703,7 @@ dlsdk.appsflyer.com^
 ||ptougeegnep.net^
 ||ptp22.com^
 ||ptplfmnyrapsy.space^
+||ptpotldxjajmq.website^
 ||ptppteiawpvae.space^
 ||ptpxebhxgdigl.space^
 ||ptsupgexpoviw.online^
@@ -165712,6 +165728,7 @@ dlsdk.appsflyer.com^
 ||quickerapparently.com^
 ||quickieboilingplayground.com^
 ||quickloadbinpack.click^
+||quickwillow.com^
 ||quickwittedconclusion.com^
 ||quickwitteddeath.com^
 ||quiet-assets.xyz^
@@ -165814,6 +165831,7 @@ dlsdk.appsflyer.com^
 ||qwfmqkysepqin.online^
 ||qwgayltthcval.space^
 ||qwgruwrtcyxft.store^
+||qwigxisdgvgbl.website^
 ||qwikln.com^
 ||qwjjfgqlfkmih.site^
 ||qwkdjyceo.com^
@@ -166954,6 +166972,7 @@ dlsdk.appsflyer.com^
 ||rinqgwqhyxozh.website^
 ||rinsbvaaqfyec.space^
 ||rinwcijqsjzci.online^
+||riojwkeovrxej.site^
 ||riotousglaked.click^
 ||ripagitateway.com^
 ||ripe-heart.com^
@@ -167096,6 +167115,7 @@ dlsdk.appsflyer.com^
 ||rmmhboxcnghhr.site^
 ||rmnbdofmorzzg.online^
 ||rmodpupilgk.com^
+||rmoqbjqkjtnwf.website^
 ||rmqaquvofzwds.space^
 ||rmqgscbitoadp.site^
 ||rmqtqrtxhwilx.store^
@@ -172470,6 +172490,7 @@ dlsdk.appsflyer.com^
 ||twerpuveitic.com^
 ||twgtgpovwbqdy.website^
 ||twhojkrvypvxv.online^
+||twiddlysansars.com^
 ||twifoilnewsboycandiot.qpon^
 ||twiggedgipsy.cyou^
 ||twigwisp.com^
@@ -172919,6 +172940,7 @@ dlsdk.appsflyer.com^
 ||uizhndydahcum.online^
 ||uizrqsrizjwfe.store^
 ||ujbybzwbejtnm.space^
+||ujesfksoqoehq.website^
 ||ujgrpzbfpjajz.space^
 ||ujhvmnquqxini.online^
 ||ujiuagtxbazry.site^
@@ -174392,6 +174414,7 @@ dlsdk.appsflyer.com^
 ||viiadaof.com^
 ||viibslav.com^
 ||viiczfvm.com^
+||viidoqay.com^
 ||viidsyej.com^
 ||viifcktm.com^
 ||viifwjox.com^
@@ -175765,6 +175788,7 @@ dlsdk.appsflyer.com^
 ||wimpimpatience.com^
 ||wimswepwcmbbe.site^
 ||winbuyer.com^
+||wincersalmahs.cyou^
 ||winchesmondodenude.cfd^
 ||windacerbity.com^
 ||windfallleavebrawl.com^
@@ -175855,6 +175879,7 @@ dlsdk.appsflyer.com^
 ||wiufscrwsopgb.site^
 ||wiumlqifnhvl.com^
 ||wivesaccelerateyielded.com^
+||wixryklofyrlu.space^
 ||wiyqdatgczefl.space^
 ||wiystvphakzgc.site^
 ||wizardsslushrefused.com^
@@ -177087,6 +177112,7 @@ dlsdk.appsflyer.com^
 ||xpyabrwzoh.com^
 ||xpzhnvaxh.com^
 ||xpzhpyiokyhdw.site^
+||xpzmufm67g6ttcy218my.rest^
 ||xq5yvjuhqj1x22qv.cfd^
 ||xqaumfyji.com^
 ||xqcddwvyvoubd.space^
@@ -177557,6 +177583,7 @@ dlsdk.appsflyer.com^
 ||ychzstwtofebq.space^
 ||yckzwrlrapwbk.site^
 ||yclosetjlffru.online^
+||ycmkdxtgkbigq.space^
 ||ycnvuhcrdomqz.space^
 ||ycoxikgxkmddm.online^
 ||ycpyogsrcovxq.online^
@@ -179906,6 +179933,7 @@ dlsdk.appsflyer.com^
 ||getsquirrel.co^
 ||girls.xyz^
 ||gitads.dev^
+||globalsun.io^
 ||goadserver.com^
 ||goclicknext.com^
 ||gplinks.in^
