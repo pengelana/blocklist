@@ -10806,6 +10806,12 @@ drvdb9rcebidk.cloudfront.net
 /wafbypass.py
 /wafbypass2.py
 
+# Reference: https://www.virustotal.com/gui/file/00eda2a2f550ddf2c5809b9abfec6b0e0d7bca26d9ce08d313e167459001d74d/detection
+
+/api/v1/agent/config?hwid=
+/api/v1/agent/ping?hwid=
+/api/v1/agent/tasks?hwid=
+
 # Generic
 
 /5c0ca79.php
