@@ -5,12 +5,13 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 27 Nov 2026 22:32 UTC
-# Version: 2026.1127.2232.24
+# Last modified: 04 Dec 2026 22:23 UTC
+# Version: 2026.1204.2223.40
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 553
+# Number of entries: 552
 #
 traffic-media.co.uk
+www.traffic-media.co.uk
 mistat.india.xiaomi.com.edgesuite.net
 ad.intl.xiaomi.com.edgesuite.net
 mistat.intl.xiaomi.com.edgesuite.net
@@ -250,7 +251,6 @@ ad.xiaomi.com
 api.ad.xiaomi.com
 ssp.api.ad.xiaomi.com
 cdn.ad.xiaomi.com
-cupid.ad.xiaomi.com
 databi.ad.xiaomi.com
 diagnosis.ad.xiaomi.com
 e.ad.xiaomi.com
@@ -433,7 +433,6 @@ mibi.xiaomi.com
 hk.mibi.xiaomi.com
 m.hk.mibi.xiaomi.com
 staging.hk.mibi.xiaomi.com
-staging.mibi.xiaomi.com
 tj1.staging.mibi.xiaomi.com
 api.micloud.xiaomi.net
 find.api.micloud.xiaomi.net
