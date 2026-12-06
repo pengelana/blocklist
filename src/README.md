@@ -10,7 +10,7 @@
 [ OK ]   293,911 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   220,967 src/blacklist/Cats-Team_dns.txt
-[ OK ]   704,400 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   704,999 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,688 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -22,7 +22,6 @@
 [ OK ]     8,140 src/blacklist/Spam404_main-blacklist.txt
 [ OK ]     3,129 src/blacklist/StevenBlack_hosts.txt
 [ OK ]    80,606 src/blacklist/StevenBlack_master_hosts.txt
-[ OK ] 2,776,661 src/blacklist/Zalexanninev15_NoADS_RU_blockerFL.txt
 [ OK ]     1,757 src/blacklist/bigdargon_hosts-VN.txt
 [ OK ]         1 src/blacklist/clickfix_t.txt
 [ OK ]       982 src/blacklist/craiu_list.txt
@@ -3382,34 +3381,34 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 12,736,377
-Filter Duplicates   : 10,749,458
-External Whitelist  : 10,577,153
-Filter Whitelist    : 10,577,056
-Import Blacklist    : 10,577,618
-Compressed          : 7,689,654
+Total Blacklist     : 9,960,315
+Filter Duplicates   : 8,459,220
+External Whitelist  : 8,291,374
+Filter Whitelist    : 8,291,294
+Import Blacklist    : 8,291,988
+Compressed          : 7,483,882
 
    LENGTH     COUNT
-        2 6,067,710
-        3 1,173,123
-        4   387,138
-        5    53,972
-        6     6,179
-        7       969
-        8       226
-        9       109
-       10        45
-       11        31
-       12         9
-       13       127
-       14         8
+        2 6,021,564
+        3 1,038,546
+        4   373,215
+        5    44,505
+        6     4,719
+        7       904
+        8       181
+        9        84
+       10        35
+       11        11
+       12         5
+       13       103
+       14         2
        15         1
        16         4
        17         1
        18         1
        19         1
 
-Total Blocklist     : 7,689,654
+Total Blocklist     : 7,483,882
 
 ~~~
 
@@ -3479,7 +3478,6 @@ https://v.firebog.net/hosts/Easyprivacy.txt
 https://v.firebog.net/hosts/Prigent-Ads.txt
 https://raw.githubusercontent.com/AlexRabbit/ADios/master/hosts
 https://github.com/eikarna/AdZeroList/releases/download/latest/hosts-uncompressed.txt
-https://raw.githubusercontent.com/Zalexanninev15/NoADS_RU/refs/heads/main/hosts/blockerFL.txt
 ~~~
 
 # Whitelist
