@@ -2,6 +2,7 @@
 
 ~~~
 [ OK ]   241,656 src/blacklist/217heidai_adblockdns.txt
+[ OK ]   336,063 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
 [ OK ]       980 src/blacklist/AWAvenue-Ads-Rule.txt
 [ OK ]    15,043 src/blacklist/AdguardTeam_disguised_ads_justdomains.txt
 [ OK ]    39,994 src/blacklist/AdguardTeam_disguised_clickthroughs_justdomains.txt
@@ -9,8 +10,8 @@
 [ OK ]    23,402 src/blacklist/AdguardTeam_disguised_microsites_justdomains.txt
 [ OK ]   293,911 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
-[ OK ]   220,967 src/blacklist/Cats-Team_dns.txt
-[ OK ]   705,371 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   221,043 src/blacklist/Cats-Team_dns.txt
+[ OK ]   706,000 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,688 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -70,16 +71,16 @@
 [ OK ]     1,627 src/blacklist/marco-acorte_antispam-it.txt
 [ OK ]     2,355 src/blacklist/matomo_org_spammers.txt
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
-[ OK ]    64,514 src/blacklist/oisd_small.txt
+[ OK ]    64,513 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   146,638 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   146,646 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,663 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
 [ OK ]    55,496 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
-[ OK ]   478,333 src/blacklist/smet_cz_nrd_today.txt
+[ OK ]   337,675 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,117 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/404_tds.txt
@@ -3381,34 +3382,33 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 9,960,951
-Filter Duplicates   : 8,459,692
-External Whitelist  : 8,291,843
-Filter Whitelist    : 8,291,763
-Import Blacklist    : 8,292,457
-Compressed          : 7,484,183
+Total Blacklist     : 10,157,068
+Filter Duplicates   : 8,353,437
+External Whitelist  : 8,015,602
+Filter Whitelist    : 8,015,523
+Import Blacklist    : 8,016,232
+Compressed          : 7,270,916
 
    LENGTH     COUNT
-        2 6,021,879
-        3 1,038,550
-        4   373,193
-        5    44,506
-        6     4,719
-        7       903
-        8       186
-        9        84
-       10        34
-       11        11
-       12         5
-       13       103
-       14         2
+        2 5,788,493
+        3 1,055,206
+        4   376,368
+        5    44,596
+        6     4,867
+        7       926
+        8       212
+        9        90
+       10        35
+       11        10
+       12         4
+       13       102
+       14         1
        15         1
-       16         4
+       16         3
        17         1
        18         1
-       19         1
 
-Total Blocklist     : 7,484,183
+Total Blocklist     : 7,270,916
 
 ~~~
 
@@ -3478,6 +3478,7 @@ https://v.firebog.net/hosts/Easyprivacy.txt
 https://v.firebog.net/hosts/Prigent-Ads.txt
 https://raw.githubusercontent.com/AlexRabbit/ADios/master/hosts
 https://github.com/eikarna/AdZeroList/releases/download/latest/hosts-uncompressed.txt
+https://raw.githubusercontent.com/5-whys/adh-rules/main/rules/output_medium_hosts.txt
 ~~~
 
 # Whitelist
@@ -3510,4 +3511,5 @@ https://raw.githubusercontent.com/Cats-Team/deadhosts/refs/heads/main/dead.txt
 https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/refs/heads/main/data/dead_domains.txt
 https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/refs/heads/main/data/parked_domains.txt
 https://raw.githubusercontent.com/celenityy/BadBlock/pages/wildcards-no-star/whitelist.txt
+https://raw.githubusercontent.com/5-whys/adh-rules/main/rules/dead_domains.txt
 ~~~
