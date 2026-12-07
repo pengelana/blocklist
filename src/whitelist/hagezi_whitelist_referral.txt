@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 07 Dec 2026 07:16 UTC
-# Version: 2026.1207.0716.52
+# Last modified: 07 Dec 2026 14:36 UTC
+# Version: 2026.1207.1436.48
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1960
+# Number of entries: 1944
 #
 1-aclk.net
 1aurl.io
@@ -84,7 +84,6 @@ track.adsplay.in
 adsplusgrowth.com
 adsplusmetrics.com
 adsplustracker.com
-email-link.adtidy.org
 track.adtraction.com
 ad.adverticum.net
 click.advertisemedia.pro
@@ -241,7 +240,6 @@ referrals.bravesoftware.com
 cdn.braze.eu
 breaknewz.com
 buff.ly
-bulletinweb.com
 cts.businesswire.com
 click.myctm.canadiantire.ca
 engage.canva.com
@@ -322,7 +320,6 @@ seu1.cleverreach.com
 76716.seu1.cleverreach.com
 77421.seu1.cleverreach.com
 83916.seu1.cleverreach.com
-130829.87817.seu1.cleverreach.com
 87841.seu1.cleverreach.com
 88945.seu1.cleverreach.com
 89014.seu1.cleverreach.com
@@ -352,7 +349,6 @@ seu2.cleverreach.com
 142479.seu2.cleverreach.com
 142512.seu2.cleverreach.com
 144412.seu2.cleverreach.com
-144533.seu2.cleverreach.com
 148262.seu2.cleverreach.com
 153289.seu2.cleverreach.com
 156447.seu2.cleverreach.com
@@ -362,9 +358,7 @@ seu2.cleverreach.com
 166879.seu2.cleverreach.com
 172351.seu2.cleverreach.com
 173715.seu2.cleverreach.com
-180614.seu2.cleverreach.com
 186612.seu2.cleverreach.com
-191775.seu2.cleverreach.com
 191821.seu2.cleverreach.com
 192792.seu2.cleverreach.com
 198265.seu2.cleverreach.com
@@ -378,7 +372,6 @@ seu2.cleverreach.com
 225261.seu2.cleverreach.com
 229388.seu2.cleverreach.com
 230576.seu2.cleverreach.com
-234207.seu2.cleverreach.com
 237280.seu2.cleverreach.com
 237916.seu2.cleverreach.com
 238071.seu2.cleverreach.com
@@ -415,7 +408,6 @@ seu2.cleverreach.com
 292630.seu2.cleverreach.com
 295923.seu2.cleverreach.com
 295942.seu2.cleverreach.com
-296382.seu2.cleverreach.com
 297461.seu2.cleverreach.com
 298054.seu2.cleverreach.com
 301396.seu2.cleverreach.com
@@ -463,10 +455,8 @@ seu2.cleverreach.com
 416110.seu2.cleverreach.com
 418864.seu2.cleverreach.com
 420624.seu2.cleverreach.com
-424055.seu2.cleverreach.com
 426348.seu2.cleverreach.com
 429620.seu2.cleverreach.com
-434798.seu2.cleverreach.com
 435394.seu2.cleverreach.com
 436023.seu2.cleverreach.com
 449357.seu2.cleverreach.com
@@ -546,6 +536,7 @@ adservice.google.com.ph
 adservice.google.com.pk
 adservice.google.com.tr
 adservice.google.com.tw
+adservice.google.com.ua
 adservice.google.com.vn
 healthservicesrl.com.au
 itgreen.com.vn
@@ -576,7 +567,6 @@ open.convertkit-mail.com
 176d15a9.open.convertkit-mail.com
 1a286cc0.open.convertkit-mail.com
 1e08d20a.open.convertkit-mail.com
-209d8d43.open.convertkit-mail.com
 4789bb82.open.convertkit-mail.com
 4d40e5c7.open.convertkit-mail.com
 7224d406.open.convertkit-mail.com
@@ -606,7 +596,6 @@ open.convertkit-mail4.com
 24f0d2c9.open.convertkit-mail4.com
 364e31b5.open.convertkit-mail4.com
 3c5984bd.open.convertkit-mail4.com
-51ce15f1.open.convertkit-mail4.com
 59b90e10.open.convertkit-mail4.com
 5a3293ec.open.convertkit-mail4.com
 5cffb62c.open.convertkit-mail4.com
@@ -623,13 +612,12 @@ open.convertkit-mail4.com
 919e3b04.open.convertkit-mail4.com
 985c544d.open.convertkit-mail4.com
 986419df.open.convertkit-mail4.com
+b59b20d1.open.convertkit-mail4.com
 bbdc1d35.open.convertkit-mail4.com
 bc25b130.open.convertkit-mail4.com
 bfca8ab0.open.convertkit-mail4.com
-c2368d3d.open.convertkit-mail4.com
 c7d830ed.open.convertkit-mail4.com
 c9c0a1a0.open.convertkit-mail4.com
-cbcb36f7.open.convertkit-mail4.com
 d8016216.open.convertkit-mail4.com
 e22d5796.open.convertkit-mail4.com
 e45adc39.open.convertkit-mail4.com
@@ -776,8 +764,9 @@ suite10.emarsys.net
 suite11.emarsys.net
 suite12.emarsys.net
 suite14.emarsys.net
+suite15.emarsys.net
 suite16.emarsys.net
-suite17.emarsys.net
+suite20.emarsys.net
 suite22.emarsys.net
 suite22-cf.emarsys.net
 suite24.emarsys.net
@@ -799,7 +788,6 @@ suite40.emarsys.net
 suite40-cf.emarsys.net
 suite41.emarsys.net
 suite43.emarsys.net
-suite45.emarsys.net
 suite45-cf.emarsys.net
 suite46.emarsys.net
 suite48.emarsys.net
@@ -891,6 +879,7 @@ pub.s1.exacttarget.com
 s10.exacttarget.com
 bounce.s10.exacttarget.com
 click.s10.exacttarget.com
+image.s10.exacttarget.com
 mc.s10.exacttarget.com
 pub.s10.exacttarget.com
 virt.s10.exacttarget.com
@@ -1016,6 +1005,7 @@ cdn.mie.exponea.com
 cdn.network.exponea.com
 pan-cdn.exponea.com
 puc-cdn.exponea.com
+ri-cdn.exponea.com
 rozetka-cdn.exponea.com
 sazka-cdn.exponea.com
 sofology-cdn.exponea.com
@@ -1078,6 +1068,7 @@ adservice.google.dk
 adservice.google.es
 adservice.google.fi
 adservice.google.fr
+adservice.google.gr
 adservice.google.hr
 adservice.google.hu
 adservice.google.ie
@@ -1458,12 +1449,10 @@ mkto-ab390033.com
 mkto-ab390037.com
 mkto-ab390108.com
 mkto-ab410098.com
-mkto-ab420198.com
 mkto-ab430076.com
 mkto-ab430186.com
 mkto-ab430187.com
 mkto-ab440036.com
-mkto-ab450015.com
 mkto-ab460165.com
 mkto-ab480200.com
 mkto-ab500098.com
@@ -1483,7 +1472,6 @@ mkto-abj0022.com
 mkto-cs0007.com
 mkto-d0071.com
 mkto-h0163.com
-mkto-lon020062.com
 mkto-lon020336.com
 mkto-lon030249.com
 mkto-lon030291.com
@@ -1509,7 +1497,6 @@ mkto-nld1020182.com
 mkto-nld1020221.com
 mkto-nld1030007.com
 mkto-nld1050103.com
-mkto-nld1050162.com
 mkto-sj010104.com
 mkto-sj010128.com
 mkto-sj010203.com
@@ -1565,7 +1552,6 @@ bapi-02.moengage.com
 mayflower.bapi-02.moengage.com
 meet5.bapi-02.moengage.com
 nzz.bapi-02.moengage.com
-themarket.bapi-02.moengage.com
 bapi-04.moengage.com
 kayak.bapi-04.moengage.com
 turo.bapi-04.moengage.com
@@ -1942,7 +1928,6 @@ sdk.us.xtremepush.com
 redirect.appmetrica.yandex.com
 redirect.appmetrica.yandex.ru
 10267.redirect.appmetrica.yandex.com
-106400.redirect.appmetrica.yandex.com
 1164705.redirect.appmetrica.yandex.com
 1632026.redirect.appmetrica.yandex.com
 1645778.redirect.appmetrica.yandex.com
@@ -1953,7 +1938,6 @@ redirect.appmetrica.yandex.ru
 27952.redirect.appmetrica.yandex.com
 3.redirect.appmetrica.yandex.com
 30488.redirect.appmetrica.yandex.com
-317729.redirect.appmetrica.yandex.com
 3702217.redirect.appmetrica.yandex.com
 4.redirect.appmetrica.yandex.com
 4237138.redirect.appmetrica.yandex.com
