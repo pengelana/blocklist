@@ -2,7 +2,7 @@
 
 ~~~
 [ OK ]   241,656 src/blacklist/217heidai_adblockdns.txt
-[ OK ]   336,605 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
+[ OK ]   336,579 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
 [ OK ]       980 src/blacklist/AWAvenue-Ads-Rule.txt
 [ OK ]    15,185 src/blacklist/AdguardTeam_disguised_ads_justdomains.txt
 [ OK ]    39,849 src/blacklist/AdguardTeam_disguised_clickthroughs_justdomains.txt
@@ -11,7 +11,7 @@
 [ OK ]   296,851 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   223,364 src/blacklist/Cats-Team_dns.txt
-[ OK ]   737,073 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   739,534 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,688 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -43,16 +43,16 @@
 [ OK ]        12 src/blacklist/fox_threatintel_t.txt
 [ OK ] 2,511,269 src/blacklist/hagezi_dga30.txt
 [ OK ]     4,027 src/blacklist/hagezi_doh.txt
-[ OK ]    10,108 src/blacklist/hagezi_fake.txt
-[ OK ]   341,976 src/blacklist/hagezi_multi.txt
+[ OK ]    10,106 src/blacklist/hagezi_fake.txt
+[ OK ]   341,952 src/blacklist/hagezi_multi.txt
 [ OK ]       183 src/blacklist/hagezi_native.huawei.txt
 [ OK ]     2,342 src/blacklist/hagezi_native.lgwebos.txt
 [ OK ]       611 src/blacklist/hagezi_native.oppo-realme.txt
 [ OK ]       153 src/blacklist/hagezi_native.roku.txt
 [ OK ]       309 src/blacklist/hagezi_native.vivo.txt
 [ OK ]       552 src/blacklist/hagezi_native.xiaomi.txt
-[ OK ]    70,108 src/blacklist/hagezi_popup.txt
-[ OK ]   884,079 src/blacklist/hagezi_tif.txt
+[ OK ]    70,138 src/blacklist/hagezi_popup.txt
+[ OK ]   905,938 src/blacklist/hagezi_tif.txt
 [ OK ]       311 src/blacklist/hoshsadiq_nocoin_hosts.txt
 [ OK ]    15,159 src/blacklist/hostfiles_frogeye_fr_firstparty-trackers-hosts.txt
 [ OK ]       753 src/blacklist/hpthreatresearch_domains.txt
@@ -73,12 +73,12 @@
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
 [ OK ]    65,412 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   149,241 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   149,263 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,664 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    56,583 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    56,622 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   645,455 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,117 src/blacklist/someonewhocares_hosts.txt
@@ -1621,7 +1621,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/fahis.txt
 [ OK ]         3 src/blacklist/stamparm/malware/fakben.txt
 [ OK ]         3 src/blacklist/stamparm/malware/fakeadobe.txt
-[ OK ]    69,811 src/blacklist/stamparm/malware/fakeapp.txt
+[ OK ]    69,812 src/blacklist/stamparm/malware/fakeapp.txt
 [ OK ]       864 src/blacklist/stamparm/malware/fakeav.txt
 [ OK ]       381 src/blacklist/stamparm/malware/fakebat.txt
 [ OK ]         4 src/blacklist/stamparm/malware/fakeran.txt
@@ -2592,7 +2592,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/python_brost.txt
 [ OK ]         4 src/blacklist/stamparm/malware/python_edgecution.txt
 [ OK ]         5 src/blacklist/stamparm/malware/python_extrack.txt
-[ OK ]       215 src/blacklist/stamparm/malware/python_injector.txt
+[ OK ]       216 src/blacklist/stamparm/malware/python_injector.txt
 [ OK ]         2 src/blacklist/stamparm/malware/python_killmbr.txt
 [ OK ]         2 src/blacklist/stamparm/malware/python_memento.txt
 [ OK ]         8 src/blacklist/stamparm/malware/python_w4sp.txt
@@ -3364,7 +3364,7 @@
 [ OK ]         9 src/blacklist/stamparm/suspicious/web_shells.txt
 [ OK ]         1 src/blacklist/stamparm/suspicious/xenarmor.txt
 [ OK ]    18,111 src/blacklist/stamparm_blackbook.txt
-[ OK ]    87,446 src/blacklist/stopforumspam_com_toxic_domains_whole.txt
+[ OK ]    87,447 src/blacklist/stopforumspam_com_toxic_domains_whole.txt
 [ OK ]     3,398 src/blacklist/uBlockOrigin_badware.txt
 [ OK ]   108,286 src/blacklist/validin-phish-feed/validin-phish-feed-1.txt
 [ OK ]    93,358 src/blacklist/validin-phish-feed/validin-phish-feed-2.txt
@@ -3387,23 +3387,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 11,288,068
-Filter Duplicates   : 8,956,202
-External Whitelist  : 8,616,103
-Filter Whitelist    : 8,616,018
-Import Blacklist    : 8,616,722
-Compressed          : 7,868,288
+Total Blacklist     : 11,312,430
+Filter Duplicates   : 8,974,253
+External Whitelist  : 8,633,374
+Filter Whitelist    : 8,633,289
+Import Blacklist    : 8,633,994
+Compressed          : 7,881,702
 
    LENGTH     COUNT
-        2 6,362,711
-        3 1,052,034
-        4   398,963
-        5    47,623
-        6     4,945
-        7       999
-        8       255
-        9       357
-       10       285
+        2 6,374,757
+        3 1,053,300
+        4   398,823
+        5    47,632
+        6     4,946
+        7       997
+        8       252
+        9       493
+       10       386
        11        10
        12         5
        13        94
@@ -3413,7 +3413,7 @@ Compressed          : 7,868,288
        17         1
        18         1
 
-Total Blocklist     : 7,868,288
+Total Blocklist     : 7,881,702
 
 ~~~
 
