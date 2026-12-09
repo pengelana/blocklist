@@ -1,0 +1,13 @@
+# Copyright (c) 2014-present Maltrail developers (https://github.com/stamparm/trails/)
+# See the file 'LICENSE.md' for copying permission
+
+# Aliases: HUNT tool
+
+# Reference: https://x.com/suyog41/status/2130546216169546220
+# Reference: https://threatfox.abuse.ch/ioc/2085628/
+# Reference: https://www.virustotal.com/gui/file/070617030b5a6c2daa207f10d54fef6ea6d2c724d15ec766b0cfdc8bbd0e681f/detection
+# Reference: https://www.virustotal.com/gui/file/2e99ba4abd7d307806ecd4f9e2fce0d518dedfcb70b5b4c6f67a01fdc0dbc57d/detection
+
+http://54.86.87.30
+54.86.87.30:3000
+54.86.87.30:8899
