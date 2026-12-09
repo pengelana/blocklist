@@ -4,10 +4,10 @@
 # Strictly blocks advertisements networks, malwares, spams, statistics & trackers included in phishing/malware/spam 
 # campaign harassing poor italian (domain.it) mailboxes. Manually verified, and is updated regularly.
 # 
-# Total Domains: 1630
+# Total Domains: 1631
 # Total Emails: 214
-# Total IPs: 463869
-# Last Update: 261207T142748+0100
+# Total IPs: 508272
+# Last Update: 261209T190838+0100
 # 
 # Project website: https://github.com/marco-acorte/antispam-it/ 
 # 
@@ -16,6 +16,7 @@
 # This work is licensed under a GNU General Public License v3.0.
 # ======================================================================================================
 
+0.0.0.0    partyarts.nl
 0.0.0.0    fatberrydsp.site
 0.0.0.0    fatberrydsp.com
 0.0.0.0    spiritobello.com
