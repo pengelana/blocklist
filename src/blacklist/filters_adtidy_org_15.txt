@@ -1,9 +1,9 @@
-! Checksum: rUDoDQzmZKsPKZZ/oYfFBw
-! Diff-Path: ../patches/15/15-s-1796793106-3600.patch
+! Checksum: p8UL4SRO21oaaB1/+5mU4Q
+! Diff-Path: ../patches/15/15-s-1796800430-3600.patch
 ! Title: AdGuard DNS filter
 ! Description: Filter composed of several other filters (AdGuard Base filter, Social Media filter, Tracking Protection filter, Mobile Ads filter, EasyList and EasyPrivacy) and simplified specifically to be better compatible with DNS-level ad blocking.
-! Version: 2.1.44.66
-! TimeUpdated: 2026-12-09T05:09:48+00:00
+! Version: 2.1.44.67
+! TimeUpdated: 2026-12-09T07:11:13+00:00
 ! Expires: 10 days (update frequency)
 !
 !
@@ -11,7 +11,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-09T04:13:25.408Z
+! Last modified: 2026-12-09T06:18:40.483Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -137225,6 +137225,7 @@ dlsdk.appsflyer.com^
 ||40eb87c767.com^
 ||4171ea7508.com^
 ||41fun8xi9zh53ic.cfd^
+||41yrolo837ewwb72un48.cfd^
 ||42299b10ef.com^
 ||42c978b2c6.com^
 ||42ff946c7d.com^
@@ -140864,6 +140865,7 @@ dlsdk.appsflyer.com^
 ||banditsschmitz.cyou^
 ||bandletscobs.qpon^
 ||bandoraclink.com^
+||bandpecmolf.in^
 ||bandswell.com^
 ||banefulpunkas.com^
 ||bangdrawing.com^
@@ -141359,6 +141361,7 @@ dlsdk.appsflyer.com^
 ||bestrevenuenetwork.com^
 ||bestridrabbleunhope.cfd^
 ||bestsizeservice.top^
+||bestzebra.mobi^
 ||betads.xyz^
 ||betafot.com^
 ||betahit.click^
@@ -142923,6 +142926,7 @@ dlsdk.appsflyer.com^
 ||bzdtdagnyiven.space^
 ||bzdutznootnvg.website^
 ||bzeospwyuungc.site^
+||bzkqqzlolmabt.space^
 ||bzlhbajvnuatq.site^
 ||bzltavhalapzv.online^
 ||bzmhcaqwquzkj.website^
@@ -146225,6 +146229,7 @@ dlsdk.appsflyer.com^
 ||deployfondly.com^
 ||deployskind.com^
 ||depmestiza.com^
+||deportevees.com^
 ||deposallowsingobloquy.cyou^
 ||depriverippledecadence.com^
 ||deprorigan.click^
@@ -151893,6 +151898,7 @@ dlsdk.appsflyer.com^
 ||gigasbeparchsaucers.cfd^
 ||gigeucyldxrmp.space^
 ||giggedanopsia.com^
+||giggegustful.click^
 ||gigglegrowlworrisome.com^
 ||gigglergangism.qpon^
 ||giglotakenesdepucel.cfd^
@@ -152842,6 +152848,7 @@ dlsdk.appsflyer.com^
 ||gvhyaeykmubxs.space^
 ||gvintwtnastmd.space^
 ||gvixyvsnwozsr.online^
+||gvjfsvqrkfdix.website^
 ||gvjhwvhmvidfh.website^
 ||gvkkgyozxagzk.website^
 ||gvmwjancrvduk.site^
@@ -153201,6 +153208,7 @@ dlsdk.appsflyer.com^
 ||hasardpirana.cyou^
 ||hashabvervel.rest^
 ||hashcounts.com^
+||hasheryunipara.click^
 ||hashtloftman.com^
 ||hasidiccudaboled.qpon^
 ||hasselscloth.cyou^
@@ -156591,6 +156599,7 @@ dlsdk.appsflyer.com^
 ||jlecgcsdbleti.online^
 ||jlfiszmkxnyfb.site^
 ||jlgvpllalkpvt.site^
+||jlgxyjrxdxgfe.online^
 ||jlhkumsptbwuz.site^
 ||jlhmxduyftkae.site^
 ||jlhoefzaqqbsz.online^
@@ -157296,6 +157305,7 @@ dlsdk.appsflyer.com^
 ||kalysisdreep.com^
 ||kalzyyfjnczfi.online^
 ||kamachifleabug.cfd^
+||kamasinmunting.com^
 ||kamawd.qpon^
 ||kamberro.lol^
 ||kamesxref.cfd^
@@ -157321,6 +157331,7 @@ dlsdk.appsflyer.com^
 ||kaqohxojp.in^
 ||karafutem.com^
 ||karaismagacant.com^
+||karamuturney.rest^
 ||karatasoutbuzzsuriana.cfd^
 ||karatesisaria.rest^
 ||karelanetters.cyou^
@@ -157632,6 +157643,7 @@ dlsdk.appsflyer.com^
 ||kgvuhnihhxiyf.site^
 ||kgwjvxldsiwjc.website^
 ||kgzfmbpkbydoj.online^
+||kgznvrhgscugx.website^
 ||kh4iuliqqwxztgty1f9mfxpx.cfd^
 ||khanjeeyapness.website^
 ||khanumeryngo.cfd^
@@ -157894,6 +157906,7 @@ dlsdk.appsflyer.com^
 ||kmltaguttgpiq.space^
 ||kmmhincmgdrme.space^
 ||kmmpspzvukhrx.online^
+||kmnqcucqcbjgl.space^
 ||kmnxmouqaynyhf.com^
 ||kmoaxbgfquhch.site^
 ||kmoaxzzupcu.com^
@@ -159201,6 +159214,7 @@ dlsdk.appsflyer.com^
 ||lineyalary.cyou^
 ||lingywonners.cyou^
 ||liniyanowhat.cyou^
+||linjeungullpumice.cfd^
 ||linkaffectionately.com^
 ||linkbuddies.com^
 ||linkedkneebrisk.com^
@@ -160187,6 +160201,7 @@ dlsdk.appsflyer.com^
 ||maleficscamper.qpon^
 ||malewait.com^
 ||maliciousdemonic.com^
+||malineunicell.click^
 ||malisonrepope.com^
 ||malkitekoft.qpon^
 ||mallamabrim.cyou^
@@ -162384,6 +162399,7 @@ dlsdk.appsflyer.com^
 ||nfr4c95wecmy3g57bc114fu8qnb1422976.cfd^
 ||nfrdibffgpxoy.website^
 ||nftqcoenbehqu.online^
+||nfvabeljylcrc.space^
 ||nfvhaykwspcus.website^
 ||nfvlaoizfiucd.site^
 ||nfvpgpsgyeprb.online^
@@ -163970,6 +163986,7 @@ dlsdk.appsflyer.com^
 ||olechhxgjcngk.site^
 ||oleinstrays.rest^
 ||olenahunchy.cfd^
+||oleopapayas.cfd^
 ||olfalxrmjvnun.site^
 ||olgusnxobcokr.online^
 ||olhcreogha.in^
@@ -165650,6 +165667,7 @@ dlsdk.appsflyer.com^
 ||pharmcash.com^
 ||phaseflotter.cfd^
 ||phasqwoicmiwv.site^
+||phbhylokrllzt.site^
 ||phbkicidapnar.online^
 ||phbnyvscipzzk.online^
 ||phbtjvjsamolb.website^
@@ -166232,6 +166250,7 @@ dlsdk.appsflyer.com^
 ||podosupsurge.com^
 ||podsolnu9hi10.com^
 ||podurankodaked.click^
+||podwarecystoid.cfd^
 ||poemaround.cyou^
 ||poemsquack.com^
 ||poetdomnilghau.com^
@@ -166978,6 +166997,7 @@ dlsdk.appsflyer.com^
 ||ptmxnzknetfsl.site^
 ||ptnjphvurekdw.space^
 ||ptnzbnbgllox.com^
+||ptodawfhao.in^
 ||ptomw.com^
 ||ptosesveg.com^
 ||ptougeegnep.net^
@@ -167613,6 +167633,7 @@ dlsdk.appsflyer.com^
 ||qhqqyyinmtfjbk.com^
 ||qhrgkzpfvrtzm.online^
 ||qhrwivomdcstb.online^
+||qhulkrjdhkjrl.site^
 ||qhuxuhlas.in^
 ||qhxowrdcynzrm.space^
 ||qhxrexamnxunp.site^
@@ -167979,6 +168000,7 @@ dlsdk.appsflyer.com^
 ||qtpyyizgteovh.space^
 ||qtqkpddcbddmy.space^
 ||qtreijcxmssfi.site^
+||qtrhsbyfubctp.website^
 ||qtrkqylpsmkat.online^
 ||qtroibxoalnmq.site^
 ||qttsygvtoqzsq.site^
@@ -168012,6 +168034,7 @@ dlsdk.appsflyer.com^
 ||quality-traffic.com^
 ||qualitydestructionhouse.com^
 ||qualitymortify.com^
+||qualmyruling.cfd^
 ||quamashsaltest.cyou^
 ||quarrelsomewhatsobbing.com^
 ||quarrybeforehandwillingly.com^
@@ -169219,6 +169242,7 @@ dlsdk.appsflyer.com^
 ||rhcmpiffrndvj.space^
 ||rhcrybpcpbaua.online^
 ||rhcvbndidmyqt.site^
+||rhdemwdgdfoto.online^
 ||rhdthcujhslgr.online^
 ||rheenregrowsmikey.cyou^
 ||rheneapfg.com^
@@ -170388,6 +170412,7 @@ dlsdk.appsflyer.com^
 ||sarcelhumuses.cfd^
 ||sarcpsaphjsow.space^
 ||sardineoctoberconnecting.com^
+||sarmentazoticchaetal.cyou^
 ||sarongand.com^
 ||sarrowgrivois.com^
 ||sarsensmidbody.cfd^
@@ -170870,6 +170895,7 @@ dlsdk.appsflyer.com^
 ||seriousdates.net^
 ||seriouspawailment.com^
 ||sermfhdkrupwy.store^
+||sernjrxgszkkx.space^
 ||serolintuilziesophia.qpon^
 ||serraifraises.cfd^
 ||serranogossans.cyou^
@@ -174991,6 +175017,7 @@ dlsdk.appsflyer.com^
 ||turkeychoice.com^
 ||turkeyorchid.info^
 ||turkifytroic.com^
+||turkoisrehear.rest^
 ||turmanyniuapu.space^
 ||turmoilhobberchester.cyou^
 ||turmpiker.cfd^
@@ -175228,6 +175255,7 @@ dlsdk.appsflyer.com^
 ||tzremprgecyje.website^
 ||tzrhslralubbx.online^
 ||tzrxajoveqvno.space^
+||tzsbxliwtcpcn.website^
 ||tzsmatvneyicj.space^
 ||tzsovmogeatxx.site^
 ||tzsvwlszwfa.com^
@@ -176600,6 +176628,7 @@ dlsdk.appsflyer.com^
 ||vacationmonday.com^
 ||vaccarycalvous.cfd^
 ||vaccineverifyweaker.com^
+||vackbqcbfnhon.site^
 ||vacruwsug.com^
 ||vactubhipa.in^
 ||vacuumcoconut.com^
@@ -177207,6 +177236,7 @@ dlsdk.appsflyer.com^
 ||vitrinaarya.click^
 ||vitritewhutter.com^
 ||vitting.org^
+||vitzxlhcvfjtu.website^
 ||viuniabbfpy.com^
 ||vivaciousinterposed.com^
 ||vivasdunlin.rest^
@@ -177659,6 +177689,7 @@ dlsdk.appsflyer.com^
 ||vvhbgztkeyvnw.space^
 ||vvhcuoqaxinfp.site^
 ||vvhovzmfprtxv.space^
+||vvilqqgiejzgh.space^
 ||vvjacrtsivivq.online^
 ||vvjffwrzebnic.website^
 ||vvjfyahvji.com^
@@ -180770,6 +180801,7 @@ dlsdk.appsflyer.com^
 ||ymesagmvlgiuo.website^
 ||ymghkfnajwmpk.space^
 ||ymgmmlqakrllc.space^
+||ymgzzyanmuood.space^
 ||ymhxbjocfccte.com^
 ||ymhzywtdnrsta.site^
 ||ymicwnvwtbfvb.online^
@@ -181423,6 +181455,7 @@ dlsdk.appsflyer.com^
 ||zekneylmdrfud.space^
 ||zemmndpahyhjy.site^
 ||zemmwvyxgnrxs.space^
+||zemstvooaken.com^
 ||zendosslaviachar.cfd^
 ||zendplace.pro^
 ||zenithspice.com^
@@ -185332,6 +185365,8 @@ dlsdk.appsflyer.com^
 ||evpp1ve9p.com^
 ||1x15x8gcn.com^
 ||dofmwousyu.icu^
+||xp1k3ntqj.com^
+||x5tvs1t32.com^
 ||7p03iazo3n.com^
 ||28bwhny67o.com^
 ||sticking09.com^
