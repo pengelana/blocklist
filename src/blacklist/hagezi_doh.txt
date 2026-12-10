@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 10 Dec 2026 08:01 UTC
-# Version: 2026.1210.0801.25
+# Last modified: 10 Dec 2026 15:14 UTC
+# Version: 2026.1210.1514.22
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4028
+# Number of entries: 4030
 #
 ss.0001.xyz
 003153.xyz
@@ -847,6 +847,7 @@ dns.redhosting.com.ar
 host94.rheingold.com.ua
 dns.rkjha.com.np
 cloud.securifi.com.my
+dns.sktr.com.tr
 skynetinternet.com.br
 dns.snaketech.com.br
 adg.spacework.com.mx
@@ -1419,6 +1420,7 @@ dabeeyow.duckdns.org
 derekcastle.duckdns.org
 dirrectumrx.duckdns.org
 djen250.duckdns.org
+dns9999.duckdns.org
 dorkanddoodle.duckdns.org
 e5v4.duckdns.org
 eccotestt.duckdns.org
