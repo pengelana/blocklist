@@ -10,7 +10,7 @@
 # Please forward any additions, corrections or comments by email to
 # hosts@someonewhocares.org
 
-# Last updated: Mon, 30 Nov 2026 at 23:48:54 GMT
+# Last updated: Fri, 11 Dec 2026 at 02:49:52 GMT
 
 # Use this file to prevent your computer from connecting to selected
 # internet hosts. This is an easy and effective way to protect you from 
@@ -1637,9 +1637,6 @@ ff02::3		ip6-allhosts
 127.0.0.1 bighow.net
 127.0.0.1 bioware.fr
 127.0.0.1 biserka.xyz
-127.0.0.1 bitcoin-upappl.com
-127.0.0.1 bitcoinexchangemonero.com
-127.0.0.1 bitcoinplus.com
 127.0.0.1 bitsoin.fr
 127.0.0.1 biucosmetics.fr
 127.0.0.1 bizlawpoint.com
@@ -1811,11 +1808,6 @@ ff02::3		ip6-allhosts
 127.0.0.1 codelogic.fr
 127.0.0.1 codeotel.com
 127.0.0.1 coderexception.com
-127.0.0.1 coin-have.com
-127.0.0.1 coin-hive.com
-127.0.0.1 coinerra.com
-127.0.0.1 coinhive.com
-127.0.0.1 coinimp.com
 127.0.0.1 coldcertainchannel.com
 127.0.0.1 coldpacific.com
 127.0.0.1 colisismo.fr
@@ -1866,7 +1858,6 @@ ff02::3		ip6-allhosts
 127.0.0.1 crouslyon.fr
 127.0.0.1 crpo.fr
 127.0.0.1 crrect.sa.com
-127.0.0.1 crypto-loot.com
 127.0.0.1 ctmsapp.com
 127.0.0.1 ctziogas.gr
 127.0.0.1 cuder.fr
@@ -2546,6 +2537,7 @@ ff02::3		ip6-allhosts
 127.0.0.1 mightyfungi.fr
 127.0.0.1 mije.fr
 127.0.0.1 mikvr.comfortykive.xyz
+127.0.0.1 millida.net/
 127.0.0.1 mimikacooney.acemlnc.com
 127.0.0.1 mindshareworld.fr
 127.0.0.1 mineacraft.fr
@@ -2554,14 +2546,8 @@ ff02::3		ip6-allhosts
 127.0.0.1 minecraftr.fr
 127.0.0.1 minecraftt.fr
 127.0.0.1 minefieald.fr
-127.0.0.1 minemytraffic.com
 127.0.0.1 minence.fr
 127.0.0.1 minencraft.fr
-127.0.0.1 miner.pr0gramm.com
-127.0.0.1 minero-proxy-01.now.sh
-127.0.0.1 minero-proxy-02.now.sh
-127.0.0.1 minero-proxy-03.now.sh
-127.0.0.1 minero.pw
 127.0.0.1 minr.pw
 127.0.0.1 mipay.fr
 127.0.0.1 mipsa.ciae.ac.cn
@@ -3323,18 +3309,6 @@ ff02::3		ip6-allhosts
 127.0.0.1 wpad # For reference: https://www.youtube.com/watch?v=uwsykPWa5Lc
 127.0.0.1 wpcgt.comfortykive.xyz
 127.0.0.1 wrontonshatbona.pro
-127.0.0.1 ws05.crypto-loot.com
-127.0.0.1 ws06.crypto-loot.com
-127.0.0.1 ws07.crypto-loot.com
-127.0.0.1 ws08.crypto-loot.com
-127.0.0.1 ws09.crypto-loot.com
-127.0.0.1 ws23.crypto-loot.com
-127.0.0.1 ws24.crypto-loot.com
-127.0.0.1 ws25.crypto-loot.com
-127.0.0.1 ws42.crypto-loot.com
-127.0.0.1 ws48.crypto-loot.com
-127.0.0.1 ws49.crypto-loot.com
-127.0.0.1 ws50.crypto-loot.com
 127.0.0.1 wwnc.xyz
 127.0.0.1 www.316ee.com
 127.0.0.1 www.7zip.fr
@@ -3508,7 +3482,6 @@ ff02::3		ip6-allhosts
 127.0.0.1 www.clubplanning.com
 127.0.0.1 www.coconutsport.com
 127.0.0.1 www.codeademy.com
-127.0.0.1 www.coinimp.com
 127.0.0.1 www.colleyvillepapershredding.com
 127.0.0.1 www.combinebasic.com
 127.0.0.1 www.comfortykive.xyz
@@ -13187,6 +13160,38 @@ ff02::3		ip6-allhosts
 127.0.0.1 zyrtec.3.p2l.info
 127.0.0.1 zyrtec.4.p2l.info
 #</wiki-spam-sites>
+
+#<Crypto sites>
+
+127.0.0.1 bitcoin-upappl.com
+127.0.0.1 bitcoinexchangemonero.com
+127.0.0.1 bitcoinplus.com
+127.0.0.1 coin-have.com
+127.0.0.1 coin-hive.com
+127.0.0.1 coinerra.com
+127.0.0.1 coinhive.com
+127.0.0.1 coinimp.com
+127.0.0.1 crypto-loot.com
+127.0.0.1 minemytraffic.com
+127.0.0.1 miner.pr0gramm.com
+127.0.0.1 minero-proxy-01.now.sh
+127.0.0.1 minero-proxy-02.now.sh
+127.0.0.1 minero-proxy-03.now.sh
+127.0.0.1 minero.pw
+127.0.0.1 ws05.crypto-loot.com
+127.0.0.1 ws06.crypto-loot.com
+127.0.0.1 ws07.crypto-loot.com
+127.0.0.1 ws08.crypto-loot.com
+127.0.0.1 ws09.crypto-loot.com
+127.0.0.1 ws23.crypto-loot.com
+127.0.0.1 ws24.crypto-loot.com
+127.0.0.1 ws25.crypto-loot.com
+127.0.0.1 ws42.crypto-loot.com
+127.0.0.1 ws48.crypto-loot.com
+127.0.0.1 ws49.crypto-loot.com
+127.0.0.1 ws50.crypto-loot.com
+127.0.0.1 www.coinimp.com
+#</crypto sites>
 
 #<Windows10>
 
