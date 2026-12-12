@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 27 Nov 2026 22:31 UTC
-# Version: 2026.1127.2231.00
+# Last modified: 11 Dec 2026 22:18 UTC
+# Version: 2026.1211.2218.41
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 153
+# Number of entries: 143
 #
 roku.adsmeasurement.com
 ravm.tv
@@ -31,15 +31,11 @@ hb-w4a8.raps.ravm.tv
 hb-xd54.raps.ravm.tv
 acr.roku.com
 admon.acr.roku.com
-admon-api.acr.roku.com
 adview.acr.roku.com
 ca.acr.roku.com
-admon.ca.acr.roku.com
 ca-service.acr.roku.com
 channels.acr.roku.com
-grafana.acr.roku.com
 te11.acr.roku.com
-tvacr-tools.acr.roku.com
 us-service.acr.roku.com
 ads.roku.com
 api.ads.roku.com
@@ -59,11 +55,6 @@ advertising.roku.com
 info.advertising.roku.com
 advertising-v3.roku.com
 analytics.roku.com
-adeng-identity-prod3.bdp.roku.com
-adeng-looker-bi-oneview-prod-1001.bdp.roku.com
-adeng-looker-dev-1001.bdp.roku.com
-adeng-looker-dev-1003.bdp.roku.com
-adi-airflow.bdp.roku.com
 ads.beta.roku.com
 api.ads.beta.roku.com
 cloudservices.roku.com
@@ -144,16 +135,15 @@ advertising-v3.us-east-1.msc.roku.com
 blog-advertising-v2.us-east-1.msc.roku.com
 assets.sr.roku.com
 item-tracking.dev.sr.roku.com
-logs.dev.sr.roku.com
 traces.dev.sr.roku.com
 traces-us-east-1.dev.sr.roku.com
 traces-us-west-2.dev.sr.roku.com
 userdata.dev.sr.roku.com
-logs.sr.roku.com
 traces.sr.roku.com
 userdata.sr.roku.com
 ads.staging.roku.com
 login.ads.staging.roku.com
+logs.staging.roku.com
 giga.logs.staging.roku.com
 wwwimg.staging.roku.com
 customer-feedbacks.web.roku.com
