@@ -2,7 +2,7 @@
 
 ~~~
 [ OK ]   241,656 src/blacklist/217heidai_adblockdns.txt
-[ OK ]   336,347 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
+[ OK ]   336,346 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
 [ OK ]       980 src/blacklist/AWAvenue-Ads-Rule.txt
 [ OK ]    15,185 src/blacklist/AdguardTeam_disguised_ads_justdomains.txt
 [ OK ]    39,849 src/blacklist/AdguardTeam_disguised_clickthroughs_justdomains.txt
@@ -11,11 +11,11 @@
 [ OK ]   296,851 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   224,744 src/blacklist/Cats-Team_dns.txt
-[ OK ]   830,284 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   831,609 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,688 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
-[ OK ]    61,113 src/blacklist/KADhosts.txt
+[ OK ]    60,421 src/blacklist/KADhosts.txt
 [ OK ]     1,633 src/blacklist/LanikSJ_getadmiral-domains.txt.txt
 [ OK ]         2 src/blacklist/LanikSJ_popads-domains.txt
 [ OK ]     1,457 src/blacklist/MajkiIT_polish-pihole-filters_hostfile.txt
@@ -34,24 +34,24 @@
 [ OK ]     2,178 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   203,064 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   203,089 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,490 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,260 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,269 src/blacklist/firebog_net_Prigent_Ads.txt
 [ OK ]       356 src/blacklist/firebog_net_w3kbl.txt
 [ OK ]        12 src/blacklist/fox_threatintel_t.txt
 [ OK ] 2,308,427 src/blacklist/hagezi_dga30.txt
-[ OK ]     4,029 src/blacklist/hagezi_doh.txt
+[ OK ]     4,033 src/blacklist/hagezi_doh.txt
 [ OK ]     9,935 src/blacklist/hagezi_fake.txt
-[ OK ]   345,930 src/blacklist/hagezi_multi.txt
+[ OK ]   346,011 src/blacklist/hagezi_multi.txt
 [ OK ]       183 src/blacklist/hagezi_native.huawei.txt
 [ OK ]     2,340 src/blacklist/hagezi_native.lgwebos.txt
 [ OK ]       611 src/blacklist/hagezi_native.oppo-realme.txt
 [ OK ]       143 src/blacklist/hagezi_native.roku.txt
 [ OK ]       299 src/blacklist/hagezi_native.vivo.txt
 [ OK ]       500 src/blacklist/hagezi_native.xiaomi.txt
-[ OK ]    71,313 src/blacklist/hagezi_popup.txt
-[ OK ]   931,262 src/blacklist/hagezi_tif.txt
+[ OK ]    71,358 src/blacklist/hagezi_popup.txt
+[ OK ]   933,989 src/blacklist/hagezi_tif.txt
 [ OK ]       311 src/blacklist/hoshsadiq_nocoin_hosts.txt
 [ OK ]    15,123 src/blacklist/hostfiles_frogeye_fr_firstparty-trackers-hosts.txt
 [ OK ]       753 src/blacklist/hpthreatresearch_domains.txt
@@ -77,7 +77,7 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,665 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    57,856 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    57,875 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   477,182 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,117 src/blacklist/someonewhocares_hosts.txt
@@ -3394,23 +3394,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,947,738
-Filter Duplicates   : 8,567,449
-External Whitelist  : 8,225,718
-Filter Whitelist    : 8,225,636
-Import Blacklist    : 8,226,342
-Compressed          : 7,461,087
+Total Blacklist     : 10,951,271
+Filter Duplicates   : 8,568,018
+External Whitelist  : 8,226,132
+Filter Whitelist    : 8,226,050
+Import Blacklist    : 8,226,756
+Compressed          : 7,461,452
 
    LENGTH     COUNT
-        2 5,960,366
-        3 1,048,133
-        4   397,208
-        5    47,553
-        6     4,983
-        7     1,034
-        8       288
-        9       855
-       10       551
+        2 5,960,699
+        3 1,048,125
+        4   397,226
+        5    47,573
+        6     4,978
+        7     1,030
+        8       290
+        9       865
+       10       550
        11        10
        12         5
        13        94
@@ -3420,7 +3420,7 @@ Compressed          : 7,461,087
        17         1
        18         1
 
-Total Blocklist     : 7,461,087
+Total Blocklist     : 7,461,452
 
 ~~~
 

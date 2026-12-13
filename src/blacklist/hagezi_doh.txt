@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 13 Dec 2026 03:12 UTC
-# Version: 2026.1213.0312.42
+# Last modified: 13 Dec 2026 15:14 UTC
+# Version: 2026.1213.1514.09
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4029
+# Number of entries: 4033
 #
 ss.0001.xyz
 003153.xyz
@@ -1054,6 +1054,7 @@ adguard.ext.devkon.org
 mainframe.dewed.de
 dns.dewei.dev
 dns.dgea.fr
+dns.dget.top
 dns.dhemant.observer
 dns.isp.dhoho.net
 dns.diarbagus.id
@@ -3842,6 +3843,8 @@ dns.engineer.web.id
 h4g3z1-doh.web.app
 dns.jsd.web.id
 panser.web.id
+dns.reytech.web.id
+dot.reytech.web.id
 doh.this.web.id
 quadrogramma.vps.webdock.cloud
 dns.webfork.in
@@ -4010,6 +4013,7 @@ dns.zemows.industries
 adguard-kartoffel.zernico.de
 oraclejp01.zerotorez.com
 adguard.zesi.org
+dns.zfysora.com
 d.zhanchuraevv.ru
 zhazhadao.xyz
 zhengkaiyun.top
