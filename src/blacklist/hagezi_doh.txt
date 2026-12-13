@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 13 Dec 2026 15:14 UTC
-# Version: 2026.1213.1514.09
+# Last modified: 13 Dec 2026 19:15 UTC
+# Version: 2026.1213.1915.42
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4033
+# Number of entries: 4032
 #
 ss.0001.xyz
 003153.xyz
@@ -3844,7 +3844,6 @@ h4g3z1-doh.web.app
 dns.jsd.web.id
 panser.web.id
 dns.reytech.web.id
-dot.reytech.web.id
 doh.this.web.id
 quadrogramma.vps.webdock.cloud
 dns.webfork.in
