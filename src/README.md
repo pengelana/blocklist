@@ -11,7 +11,7 @@
 [ OK ]   296,851 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   224,990 src/blacklist/Cats-Team_dns.txt
-[ OK ]   819,917 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   820,925 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,688 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -40,7 +40,7 @@
 [ OK ]     4,269 src/blacklist/firebog_net_Prigent_Ads.txt
 [ OK ]       356 src/blacklist/firebog_net_w3kbl.txt
 [ OK ]        12 src/blacklist/fox_threatintel_t.txt
-[ OK ] 2,308,427 src/blacklist/hagezi_dga30.txt
+[ OK ] 2,227,207 src/blacklist/hagezi_dga30.txt
 [ OK ]     4,032 src/blacklist/hagezi_doh.txt
 [ OK ]     9,933 src/blacklist/hagezi_fake.txt
 [ OK ]   346,194 src/blacklist/hagezi_multi.txt
@@ -72,12 +72,12 @@
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
 [ OK ]    64,837 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   149,743 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   149,776 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,665 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    57,984 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    58,005 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   245,996 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,118 src/blacklist/someonewhocares_hosts.txt
@@ -3394,23 +3394,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,712,188
-Filter Duplicates   : 8,338,378
-External Whitelist  : 7,996,063
-Filter Whitelist    : 7,995,981
-Import Blacklist    : 7,996,686
-Compressed          : 7,231,179
+Total Blacklist     : 10,632,030
+Filter Duplicates   : 8,262,840
+External Whitelist  : 7,920,534
+Filter Whitelist    : 7,920,452
+Import Blacklist    : 7,921,157
+Compressed          : 7,155,590
 
    LENGTH     COUNT
-        2 5,740,726
-        3 1,037,096
-        4   397,573
-        5    47,862
-        6     4,985
-        7     1,037
-        8       305
-        9       913
-       10       566
+        2 5,669,513
+        3 1,032,773
+        4   397,511
+        5    47,855
+        6     4,980
+        7     1,048
+        8       307
+        9       917
+       10       570
        11        10
        12         5
        13        94
@@ -3420,7 +3420,7 @@ Compressed          : 7,231,179
        17         1
        18         1
 
-Total Blocklist     : 7,231,179
+Total Blocklist     : 7,155,590
 
 ~~~
 
