@@ -6,8 +6,8 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 14 Dec 2026 11:41 UTC
-# Version: 2026.1214.1141.58
+# Last modified: 14 Dec 2026 15:13 UTC
+# Version: 2026.1214.1513.15
 # Syntax: Domains (including possible subdomains)
 # Number of entries: 4030
 #
@@ -1268,7 +1268,6 @@ do.dnscrypt.uk
 doh.dnscrypt.uk
 v.dnscrypt.uk
 dnsdoh.art
-dnsenc.com
 doh-lb-atl.dnsflex.com
 doh-lb-br.dnsflex.com
 doh-lb-ca-tor.dnsflex.com
@@ -3642,7 +3641,6 @@ ad.timefine.org
 timmes.nl
 adb.timnichollsphotography.com
 dns1.timothy-dev.com
-adguard.timoz.fr
 tinyserv2025.ru
 dns.tipsy.coffee
 adguard.titov.es
@@ -3910,6 +3908,8 @@ xbox-dns.ru
 dns.xcapenet.ru
 doh.xcom.pro
 dns.xdefense.in
+dns.xdp.es
+lite.xdp.es
 xenergy.cc
 vsrv15195.customer.xenway.de
 doh.xfinity.com
