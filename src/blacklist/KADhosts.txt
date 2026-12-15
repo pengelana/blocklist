@@ -1,7 +1,7 @@
 # Title: KADhosts
 # Description: Filtry chroniace przed roznego rodzaju przekretami i oszustwami, takimi jak np. subskrypcje SMS, wirusy i falszywe sklepy internetowe. Oprocz wlasnego zestawu, zawieraja one rowniez wpisy z list stworzonych przez takie zespoly jak np. CERT Polska, legalniewsieci.pl i KNF.
-# Last modified: Mon, 14 Dec 2026, 23:14 UTC+01:00
-# Version: 2026.12.14.3
+# Last modified: Tue, 15 Dec 2026, 03:59 UTC+01:00
+# Version: 2026.12.15.0
 # Expires: 2 days
 # Website: https://kadantiscam.netlify.app/
 # Based on: https://github.com/FiltersHeroes/KAD
@@ -3061,6 +3061,7 @@
 0.0.0.0 8965313.top
 0.0.0.0 8974235.lat
 0.0.0.0 8975435.lat
+0.0.0.0 8976554.lat
 0.0.0.0 9358394j3121.shop
 0.0.0.0 9874235.lat
 0.0.0.0 30402010.sbs
@@ -3069,7 +3070,6 @@
 0.0.0.0 00045040492.surf
 0.0.0.0 45367294.cfd
 0.0.0.0 51495852.dennec-systems.de
-0.0.0.0 53655495.cfd
 0.0.0.0 54839583.cfd
 0.0.0.0 55487635.cfd
 0.0.0.0 68950159.shop
@@ -4532,6 +4532,7 @@
 0.0.0.0 alebilet.8965313.top
 0.0.0.0 alebilet.8974235.lat
 0.0.0.0 alebilet.8975435.lat
+0.0.0.0 alebilet.8976554.lat
 0.0.0.0 alebilet.9874235.lat
 0.0.0.0 alebilet.39128788419212.sbs
 0.0.0.0 alebilet.83287273428732.sbs
@@ -4575,7 +4576,6 @@
 0.0.0.0 alebilet.com-numerbiletu812319931.sbs
 0.0.0.0 alebilet.com-numerbiletu831909123.sbs
 0.0.0.0 alebilet.com-numerbiletu1831239123.sbs
-0.0.0.0 alebilet.com-numerbiletu3821831923.sbs
 0.0.0.0 alebilet.com-numerbiletu8319239123.sbs
 0.0.0.0 alebilet.dfghfgd.sbs
 0.0.0.0 alebilet.digitelbuyspl.sbs
@@ -4682,6 +4682,7 @@
 0.0.0.0 alebilet.id836j37df28jg327h326.sbs
 0.0.0.0 alebilet.id-hjjfk5as78jg.rest
 0.0.0.0 alebilet.id-mbhfg7fh2f.buzz
+0.0.0.0 alebilet.id-mkfghj3gf8.rest
 0.0.0.0 alebilet.id-mwkgjh9hfg3.rest
 0.0.0.0 alebilet.id-nfjg8gh3.rest
 0.0.0.0 alebilet.id-ngj56j9f.rest
@@ -4894,7 +4895,6 @@
 0.0.0.0 alebilet.pk-dostarczenie01854.cyou
 0.0.0.0 alebilet.pk-dostawczkak726399.cyou
 0.0.0.0 alebilet.pk-dowiezienie91573sx.cyou
-0.0.0.0 alebilet.pk-dowioze638254.cyou
 0.0.0.0 alebilet.pk-handlujemy82864.cyou
 0.0.0.0 alebilet.pk-oferta95032.cyou
 0.0.0.0 alebilet.pk-ofertanumer92625.cyou
@@ -5089,7 +5089,6 @@
 0.0.0.0 alebilet.pl-oferta-konsola.sbs
 0.0.0.0 alebilet.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 alebilet.pl-oferta-xbox-series-x-1tb-czarna.sbs
-0.0.0.0 alebilet.pl-ogloszenie142908.shop
 0.0.0.0 alebilet.pl-ogloszenie219678516.sbs
 0.0.0.0 alebilet.pl-ogloszenie279875016.cfd
 0.0.0.0 alebilet.pl-ogloszenie769087529.sbs
@@ -5102,7 +5101,6 @@
 0.0.0.0 alebilet.pl-ogloszezenie1928041.shop
 0.0.0.0 alebilet.pl-ogloszezenie12489187.shop
 0.0.0.0 alebilet.pl-ogloszezenie18924711.shop
-0.0.0.0 alebilet.pl-ogloszezenle891241.shop
 0.0.0.0 alebilet.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 alebilet.pl-oqloszenie84379234523764.sbs
 0.0.0.0 alebilet.pl-oqloszenie88567138288271.sbs
@@ -5142,11 +5140,9 @@
 0.0.0.0 alebilet.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 alebilet.pl-reservation89369262.cfd
 0.0.0.0 alebilet.pl-rezerwacja-8738628.sbs
-0.0.0.0 alebilet.pl-smart6495.sbs
 0.0.0.0 alebilet.pl-statebuy838628684.cfd
 0.0.0.0 alebilet.pl-superofferbuy79451842.sbs
 0.0.0.0 alebilet.pl-twojaoferta5321313312.sbs
-0.0.0.0 alebilet.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 alebilet.pl-verifications247.sbs
 0.0.0.0 alebilet.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 alebilet.pl-xbox-series-x-1tb.shop
@@ -5162,7 +5158,6 @@
 0.0.0.0 alebilet.pl-zamow-id984127481.cfd
 0.0.0.0 alebilet.pli00d9v7gn4rezerwacja.top
 0.0.0.0 alebilet.plkupteraz.shop
-0.0.0.0 alebilet.pll453f0le34k2n.shop
 0.0.0.0 alebilet.pll453fd32433sd30d234lm6.shop
 0.0.0.0 alebilet.plll45543vd4392.click
 0.0.0.0 alebilet.pls0294.sbs
@@ -5525,7 +5520,6 @@
 0.0.0.0 allegro.com-numerbiletu812319931.sbs
 0.0.0.0 allegro.com-numerbiletu831909123.sbs
 0.0.0.0 allegro.com-numerbiletu1831239123.sbs
-0.0.0.0 allegro.com-numerbiletu3821831923.sbs
 0.0.0.0 allegro.com-numerbiletu8319239123.sbs
 0.0.0.0 allegro.cro32i98299.study
 0.0.0.0 allegro.dbbdbdd.sbs
@@ -5662,6 +5656,7 @@
 0.0.0.0 allegro.id-hjjfk5as78jg.rest
 0.0.0.0 allegro.id-knh58fj3.rest
 0.0.0.0 allegro.id-mbhfg7fh2f.buzz
+0.0.0.0 allegro.id-mkfghj3gf8.rest
 0.0.0.0 allegro.id-mwkgjh9hfg3.rest
 0.0.0.0 allegro.id-nfjg8gh3.rest
 0.0.0.0 allegro.id-ngj56j9f.rest
@@ -6000,7 +5995,6 @@
 0.0.0.0 allegro.pk-dostarczenie01854.cyou
 0.0.0.0 allegro.pk-dostawczkak726399.cyou
 0.0.0.0 allegro.pk-dowiezienie91573sx.cyou
-0.0.0.0 allegro.pk-dowioze638254.cyou
 0.0.0.0 allegro.pk-handlujemy82864.cyou
 0.0.0.0 allegro.pk-oferta95032.cyou
 0.0.0.0 allegro.pk-ofertanumer92625.cyou
@@ -6245,7 +6239,6 @@
 0.0.0.0 allegro.pl-oferta-prywatna92383.cfd
 0.0.0.0 allegro.pl-oferta-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 allegro.pl-offer5768.shop
-0.0.0.0 allegro.pl-ogloszenie142908.shop
 0.0.0.0 allegro.pl-ogloszenie219678516.sbs
 0.0.0.0 allegro.pl-ogloszenie279875016.cfd
 0.0.0.0 allegro.pl-ogloszenie697382133.shop
@@ -6259,7 +6252,6 @@
 0.0.0.0 allegro.pl-ogloszezenie1928041.shop
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.pl-ogloszezenie18924711.shop
-0.0.0.0 allegro.pl-ogloszezenle891241.shop
 0.0.0.0 allegro.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 allegro.pl-oqloszenie84379234523764.sbs
 0.0.0.0 allegro.pl-oqloszenie88567138288271.sbs
@@ -6298,12 +6290,10 @@
 0.0.0.0 allegro.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 allegro.pl-reservation89369262.cfd
 0.0.0.0 allegro.pl-rezerwacja-8738628.sbs
-0.0.0.0 allegro.pl-smart6495.sbs
 0.0.0.0 allegro.pl-statebuy838628684.cfd
 0.0.0.0 allegro.pl-superofferbuy79451842.sbs
 0.0.0.0 allegro.pl-team.top
 0.0.0.0 allegro.pl-twojaoferta5321313312.sbs
-0.0.0.0 allegro.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 allegro.pl-verifications247.sbs
 0.0.0.0 allegro.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 allegro.pl-xbox-series-x-1tb.shop
@@ -6322,7 +6312,6 @@
 0.0.0.0 allegro.pli00d9v7gn4rezerwacja.top
 0.0.0.0 allegro.pli00dv7gn4rezerwacja.top
 0.0.0.0 allegro.plkupteraz.shop
-0.0.0.0 allegro.pll453f0le34k2n.shop
 0.0.0.0 allegro.pll453fd32433sd30d234lm6.shop
 0.0.0.0 allegro.plll45543vd4392.click
 0.0.0.0 allegro.pln586.cfd
@@ -6514,6 +6503,7 @@
 0.0.0.0 allegro.swbssd.skin
 0.0.0.0 allegro.swpsw.sbs
 0.0.0.0 allegro.swsasps.shop
+0.0.0.0 allegro.swsjws.sbs
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.swswss.shop
 0.0.0.0 allegro.swswsw.shop
@@ -6692,7 +6682,6 @@
 0.0.0.0 allegrolokalnie.035849235.sbs
 0.0.0.0 allegrolokalnie.39686502.cfd
 0.0.0.0 allegrolokalnie.45367294.cfd
-0.0.0.0 allegrolokalnie.53655495.cfd
 0.0.0.0 allegrolokalnie.54839583.cfd
 0.0.0.0 allegrolokalnie.55487635.cfd
 0.0.0.0 allegrolokalnie.74823479.sbs
@@ -6854,7 +6843,6 @@
 0.0.0.0 allegrolokalnie.com-numerbiletu812319931.sbs
 0.0.0.0 allegrolokalnie.com-numerbiletu831909123.sbs
 0.0.0.0 allegrolokalnie.com-numerbiletu1831239123.sbs
-0.0.0.0 allegrolokalnie.com-numerbiletu3821831923.sbs
 0.0.0.0 allegrolokalnie.com-numerbiletu8319239123.sbs
 0.0.0.0 allegrolokalnie.com-numerbiletu1323913093021.sbs
 0.0.0.0 allegrolokalnie.dbbdbdd.sbs
@@ -7487,7 +7475,6 @@
 0.0.0.0 allegrolokalnie.pk-dostarczenie01854.cyou
 0.0.0.0 allegrolokalnie.pk-dostawczkak726399.cyou
 0.0.0.0 allegrolokalnie.pk-dowiezienie91573sx.cyou
-0.0.0.0 allegrolokalnie.pk-dowioze638254.cyou
 0.0.0.0 allegrolokalnie.pk-handlujemy82864.cyou
 0.0.0.0 allegrolokalnie.pk-oferta95032.cyou
 0.0.0.0 allegrolokalnie.pk-ofertanumer92625.cyou
@@ -7692,6 +7679,7 @@
 0.0.0.0 allegrolokalnie.pl-56435634534564563629744345.xyz
 0.0.0.0 allegrolokalnie.pl-auctionhelpdigital795682.sbs
 0.0.0.0 allegrolokalnie.pl-aukcja910626.icu
+0.0.0.0 allegrolokalnie.pl-aut849ent838ic828.sbs
 0.0.0.0 allegrolokalnie.pl-autenticshop9497284.sbs
 0.0.0.0 allegrolokalnie.pl-auth908124.shop
 0.0.0.0 allegrolokalnie.pl-authenticbuy894629.sbs
@@ -7865,7 +7853,6 @@
 0.0.0.0 allegrolokalnie.pl-ofertah87dd52hsd9.cfd
 0.0.0.0 allegrolokalnie.pl-ofertah8715hasx332.cfd
 0.0.0.0 allegrolokalnie.pl-offer5768.shop
-0.0.0.0 allegrolokalnie.pl-ogloszenie142908.shop
 0.0.0.0 allegrolokalnie.pl-ogloszenie219678516.sbs
 0.0.0.0 allegrolokalnie.pl-ogloszenie279875016.cfd
 0.0.0.0 allegrolokalnie.pl-ogloszenie483926047.cfd
@@ -7882,7 +7869,6 @@
 0.0.0.0 allegrolokalnie.pl-ogloszezenie1928041.shop
 0.0.0.0 allegrolokalnie.pl-ogloszezenie12489187.shop
 0.0.0.0 allegrolokalnie.pl-ogloszezenie18924711.shop
-0.0.0.0 allegrolokalnie.pl-ogloszezenle891241.shop
 0.0.0.0 allegrolokalnie.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 allegrolokalnie.pl-oqloszenie88567138288271.sbs
 0.0.0.0 allegrolokalnie.pl-oqloszenie916591875219521.sbs
@@ -7924,11 +7910,9 @@
 0.0.0.0 allegrolokalnie.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 allegrolokalnie.pl-reservation89369262.cfd
 0.0.0.0 allegrolokalnie.pl-rezerwacja-8738628.sbs
-0.0.0.0 allegrolokalnie.pl-smart6495.sbs
 0.0.0.0 allegrolokalnie.pl-superofferbuy79451842.sbs
 0.0.0.0 allegrolokalnie.pl-team.top
 0.0.0.0 allegrolokalnie.pl-twojaoferta5321313312.sbs
-0.0.0.0 allegrolokalnie.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 allegrolokalnie.pl-verifications247.sbs
 0.0.0.0 allegrolokalnie.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 allegrolokalnie.pl-xbox-series-x-1tb.shop
@@ -7948,7 +7932,6 @@
 0.0.0.0 allegrolokalnie.pli00d9v7gn4rezerwacja.top
 0.0.0.0 allegrolokalnie.pli00dv7gn4rezerwacja.top
 0.0.0.0 allegrolokalnie.plkupteraz.shop
-0.0.0.0 allegrolokalnie.pll453f0le34k2n.shop
 0.0.0.0 allegrolokalnie.pll453fd32433sd30d234lm6.shop
 0.0.0.0 allegrolokalnie.pll453fds32433sd30d2378.shop
 0.0.0.0 allegrolokalnie.pln586.cfd
@@ -8062,6 +8045,7 @@
 0.0.0.0 allegrolokalnie.reservationpoland-pl.cfd
 0.0.0.0 allegrolokalnie.rezerw-id942198123.sbs
 0.0.0.0 allegrolokalnie.rezerwacja2048.sbs
+0.0.0.0 allegrolokalnie.rezerwacja50894.pl
 0.0.0.0 allegrolokalnie.rezerwacja75121.click
 0.0.0.0 allegrolokalnie.rezerwacja175798.click
 0.0.0.0 allegrolokalnie.rezerwacja242798.click
@@ -8129,6 +8113,7 @@
 0.0.0.0 allegrolokalnie.swieta-2026-85439.sbs
 0.0.0.0 allegrolokalnie.swpsw.sbs
 0.0.0.0 allegrolokalnie.swsasps.shop
+0.0.0.0 allegrolokalnie.swsjws.sbs
 0.0.0.0 allegrolokalnie.swsws.skin
 0.0.0.0 allegrolokalnie.swswss.shop
 0.0.0.0 allegrolokalnie.swswsw.shop
@@ -8738,6 +8723,7 @@
 0.0.0.0 atsrdw.cyou
 0.0.0.0 atsrvdz.cyou
 0.0.0.0 attacenglo.casa
+0.0.0.0 attenpendo.casa
 0.0.0.0 attenslybo.store
 0.0.0.0 atterlastr.store
 0.0.0.0 attircomte.store
@@ -9273,6 +9259,7 @@
 0.0.0.0 becegoeduo.store
 0.0.0.0 bedrock-monvex.top
 0.0.0.0 bedrockmonvex-ai.com
+0.0.0.0 bedspchaut.casa
 0.0.0.0 beechspindle.shop
 0.0.0.0 beegallerybd.com
 0.0.0.0 beetocoin.digital
@@ -9665,6 +9652,7 @@
 0.0.0.0 black.celioeu-vip.shop
 0.0.0.0 blackfriday-deals.homes
 0.0.0.0 blackfriday-event.store
+0.0.0.0 blackrosefinbitnexsoftware-com.pages.dev
 0.0.0.0 blagajnziskin.pro
 0.0.0.0 blank-andelense.live
 0.0.0.0 blank-andelense.online
@@ -10068,6 +10056,7 @@
 0.0.0.0 brnstzk.bond
 0.0.0.0 broadlightusa.online
 0.0.0.0 broadreturnifery.com
+0.0.0.0 broadreturnifery.pro
 0.0.0.0 broccuntru.store
 0.0.0.0 broken-violate-code-95676511a.pages.dev
 0.0.0.0 broncinces.store
@@ -10513,7 +10502,6 @@
 0.0.0.0 carmine-solleret.shop
 0.0.0.0 carmipseud.store
 0.0.0.0 carninonfl.casa
-0.0.0.0 carriecrawfordturner.com
 0.0.0.0 carry-lane.shop
 0.0.0.0 carteiraideal.com
 0.0.0.0 cartescapital.digital
@@ -10568,7 +10556,6 @@
 0.0.0.0 cavorqueno.sbs
 0.0.0.0 cawerohu.top
 0.0.0.0 cawogyatigy.pro
-0.0.0.0 cazmurevion.shop
 0.0.0.0 cbcless.pro
 0.0.0.0 cbcnewes.pro
 0.0.0.0 cbcnewis.pro
@@ -10737,6 +10724,7 @@
 0.0.0.0 changdeokgung.stonehevan.uk
 0.0.0.0 chaosgoneglobalstudio.shop
 0.0.0.0 chapadacreditovor-br.online
+0.0.0.0 chapadacreditovor-br.org
 0.0.0.0 chapadacreditovor.cfd
 0.0.0.0 chapadacreditovor.click
 0.0.0.0 chardonrandif.store
@@ -10929,6 +10917,7 @@
 0.0.0.0 claironnegocaison.digital
 0.0.0.0 clairtermelance.online
 0.0.0.0 clairtermlance.digital
+0.0.0.0 clara-contalia.cc
 0.0.0.0 clara-contalia.live
 0.0.0.0 clara-contalia.net
 0.0.0.0 clara-contalia.online
@@ -10976,6 +10965,7 @@
 0.0.0.0 classic.oyisho.com
 0.0.0.0 classicperch.shop
 0.0.0.0 claudegpt.pl
+0.0.0.0 claudetrader.org
 0.0.0.0 clawhacqua.casa
 0.0.0.0 clear-ripenholdry.org
 0.0.0.0 clear-ripenholdry.pro
@@ -11045,12 +11035,10 @@
 0.0.0.0 coachingbancario.it
 0.0.0.0 coachstad.digital
 0.0.0.0 coagualjof.casa
-0.0.0.0 coast24.shop
 0.0.0.0 coast24hours.shop
 0.0.0.0 coastnice.shop
 0.0.0.0 coastonline.shop
 0.0.0.0 coaststore.shop
-0.0.0.0 cobaltmoor-13.pages.dev
 0.0.0.0 cobaltyielode-ai.com
 0.0.0.0 cobbleharboraisle.shop
 0.0.0.0 cobblehaze.digital
@@ -11099,6 +11087,7 @@
 0.0.0.0 collacultr.casa
 0.0.0.0 colleenmarkets.com
 0.0.0.0 colline-bondoux.live
+0.0.0.0 collinebondoux.cloud
 0.0.0.0 collinebondoux.com
 0.0.0.0 collinebondoux.digital
 0.0.0.0 colliseumxl.com
@@ -11119,7 +11108,6 @@
 0.0.0.0 com-numerbiletu812319931.sbs
 0.0.0.0 com-numerbiletu831909123.sbs
 0.0.0.0 com-numerbiletu1831239123.sbs
-0.0.0.0 com-numerbiletu3821831923.sbs
 0.0.0.0 com-numerbiletu8319239123.sbs
 0.0.0.0 com.minustraline.com
 0.0.0.0 comfopentt.store
@@ -11205,7 +11193,6 @@
 0.0.0.0 console24pl.com
 0.0.0.0 consolepl.com
 0.0.0.0 consoleworld24.pl
-0.0.0.0 constinfar.store
 0.0.0.0 consulting-services.digital
 0.0.0.0 contact.e-mail-server.surf
 0.0.0.0 contactrelay.cyou
@@ -11470,7 +11457,6 @@
 0.0.0.0 cromodevit.casa
 0.0.0.0 cronetriumsystemsoftware.com
 0.0.0.0 cronetriumsystemtech.pro
-0.0.0.0 cronk-thrawn.shop
 0.0.0.0 croppmoda.com
 0.0.0.0 croppsale.shop
 0.0.0.0 crostz.eu.cc
@@ -11493,7 +11479,6 @@
 0.0.0.0 crwtszd.sbs
 0.0.0.0 crwtszk.sbs
 0.0.0.0 crxotzk.bond
-0.0.0.0 cryh1.u9m5x1q.cyou
 0.0.0.0 cryntamax-30-com.pages.dev
 0.0.0.0 cryntoris-heliatech.com
 0.0.0.0 cryplex-ai.live
@@ -11662,6 +11647,7 @@
 0.0.0.0 cyclogebbi.store
 0.0.0.0 cyfrovaturc.blog
 0.0.0.0 cyfrovaturc.cloud
+0.0.0.0 cyfrovaturc.live
 0.0.0.0 cyfrovaturc.my
 0.0.0.0 cyfrovazationindi.buzz
 0.0.0.0 cyfrovoturc.my
@@ -11950,7 +11936,6 @@
 0.0.0.0 derveluno.it
 0.0.0.0 derveluno.online
 0.0.0.0 derveluno.sbs
-0.0.0.0 dervexo.com
 0.0.0.0 dervixline.org
 0.0.0.0 deryanessentials.shop
 0.0.0.0 deryanmart.shop
@@ -11960,7 +11945,6 @@
 0.0.0.0 descontario.com
 0.0.0.0 descrschin.store
 0.0.0.0 desentupidoraemsaobernardo.srv.br
-0.0.0.0 desicspade.store
 0.0.0.0 designsupplyfit.com
 0.0.0.0 desiguales.top
 0.0.0.0 deskpulseai.com
@@ -13258,6 +13242,7 @@
 0.0.0.0 duneharborcorner.shop
 0.0.0.0 duneharborstore.shop
 0.0.0.0 dunepouch.top
+0.0.0.0 dunnhortenz-ai.com
 0.0.0.0 dunnhortenz.com
 0.0.0.0 dunrowick.net
 0.0.0.0 duodeburgr.store
@@ -13555,7 +13540,6 @@
 0.0.0.0 elorarivenav.com
 0.0.0.0 eloriquechantevaux.org
 0.0.0.0 elorvique.shop
-0.0.0.0 elqorandivo.shop
 0.0.0.0 elquast.com
 0.0.0.0 elsepathjournal.com
 0.0.0.0 elsisario.com
@@ -13650,7 +13634,6 @@
 0.0.0.0 eobpl.mc2it.shop
 0.0.0.0 eobuwie-eu.one
 0.0.0.0 eobuwie.shoofra-ileceertw.sbs
-0.0.0.0 eobuwieonline.com
 0.0.0.0 eofer234.sbs
 0.0.0.0 eofer245.cfd
 0.0.0.0 eofers23.cfd
@@ -14153,7 +14136,6 @@
 0.0.0.0 fenouradimu.info
 0.0.0.0 fenyesbecsermany.com
 0.0.0.0 fenyesbecsermany.digital
-0.0.0.0 fenzoravik.shop
 0.0.0.0 feraliksai-app.digital
 0.0.0.0 feraliksai.org
 0.0.0.0 feralyxai.digital
@@ -14207,7 +14189,6 @@
 0.0.0.0 festivalreutopia.com
 0.0.0.0 festivegiftcard.com
 0.0.0.0 festiwal.gda.pl
-0.0.0.0 festiwalonline.shop
 0.0.0.0 festmehrhaltung.com
 0.0.0.0 festofiton.store
 0.0.0.0 festrade.com
@@ -14347,7 +14328,6 @@
 0.0.0.0 filojeloaabfl.com
 0.0.0.0 filonanza-trade-spane.top
 0.0.0.0 filopglso24pl.shop
-0.0.0.0 fimorald.com
 0.0.0.0 fin73-linex11.live
 0.0.0.0 fin73-linex12.live
 0.0.0.0 fin81-linex11.live
@@ -14648,7 +14628,6 @@
 0.0.0.0 form.move025.com
 0.0.0.0 form.railwaychildrenmusical.com
 0.0.0.0 form.spadambiance.com
-0.0.0.0 form.ssfum.com
 0.0.0.0 form.sxqldlc.com
 0.0.0.0 form.sysdbgjj.com
 0.0.0.0 form.tianyunhuishou.com
@@ -14931,7 +14910,6 @@
 0.0.0.0 furnielevate.com
 0.0.0.0 furnigrit.com
 0.0.0.0 furniilume.com
-0.0.0.0 furnixzone.com
 0.0.0.0 furnnova.com
 0.0.0.0 furuizilang.shop
 0.0.0.0 fushion-totch.shop
@@ -15814,7 +15792,6 @@
 0.0.0.0 hiddenorchart.info
 0.0.0.0 hiderphila.casa
 0.0.0.0 hidugag.space
-0.0.0.0 highley-tech.com
 0.0.0.0 hikajega.digital
 0.0.0.0 hikoco.top
 0.0.0.0 hilltopcurl.shop
@@ -16194,6 +16171,7 @@
 0.0.0.0 immiscatal.store
 0.0.0.0 immobcraut.store
 0.0.0.0 immorantia.casa
+0.0.0.0 immusresil.casa
 0.0.0.0 immutable-corvexsystem.com
 0.0.0.0 imoveisthiagotorres.com
 0.0.0.0 imovinaxai.digital
@@ -16315,7 +16293,6 @@
 0.0.0.0 inforcheckaccount.verifybadge-bluestick.workers.dev
 0.0.0.0 informacja-pakiet.com
 0.0.0.0 infowavedump.info
-0.0.0.0 infreobtru.store
 0.0.0.0 infretrans.casa
 0.0.0.0 infrifrusc.store
 0.0.0.0 infrodsec.store
@@ -16422,6 +16399,7 @@
 0.0.0.0 insalmarn.casa
 0.0.0.0 inscriptiongratuitepourgagnerdelargent.digital
 0.0.0.0 insempiegh.casa
+0.0.0.0 insigdigra.casa
 0.0.0.0 insightfulbait.com
 0.0.0.0 insinunexp.store
 0.0.0.0 insipaccum.store
@@ -16649,7 +16627,6 @@
 0.0.0.0 ivlapoxrplatformia.com
 0.0.0.0 ivocast.digital
 0.0.0.0 ivorixa.com
-0.0.0.0 ivorqelanto.shop
 0.0.0.0 ivory-kapitmoor-platform.com
 0.0.0.0 ivory-kapitmoor.org
 0.0.0.0 ivoryandjade.vip
@@ -16836,7 +16813,6 @@
 0.0.0.0 jrsthz.eu.cc
 0.0.0.0 jsipeq.bastilleinfotech.com
 0.0.0.0 jsipeq.checkmateapplication.com
-0.0.0.0 jtef35.mfpropertyholdings.com
 0.0.0.0 jtjrwewsa.my.id
 0.0.0.0 jtyla.live
 0.0.0.0 juao.marcin.cfd
@@ -17031,7 +17007,6 @@
 0.0.0.0 kaudecto.sbs
 0.0.0.0 kavanethique.com
 0.0.0.0 kavenstead.net
-0.0.0.0 kavivaronexopexi.com
 0.0.0.0 kavorelvane.com
 0.0.0.0 kavovuvakaxerurure.life
 0.0.0.0 kavzelo.shop
@@ -17614,6 +17589,7 @@
 0.0.0.0 larepublicainsightol.com
 0.0.0.0 larepubmivivo.pro
 0.0.0.0 larepubqanews24.info
+0.0.0.0 larepubxenews.info
 0.0.0.0 larepujournal24.pro
 0.0.0.0 larg-profitarian.net
 0.0.0.0 largefondriveplateforme.click
@@ -17664,7 +17640,6 @@
 0.0.0.0 lavunorfr.com
 0.0.0.0 lawcoveika.pro
 0.0.0.0 lawgridika.pro
-0.0.0.0 laxinexotarizuno.com
 0.0.0.0 lazmenavia.live
 0.0.0.0 lazmenavia.net
 0.0.0.0 lazofevafifozikupamu.life
@@ -17898,6 +17873,7 @@
 0.0.0.0 lifecarcare.com.br
 0.0.0.0 liffeyjournal.space
 0.0.0.0 lifgny.skin
+0.0.0.0 liftandluxe.com
 0.0.0.0 lifyit.hair
 0.0.0.0 lightbulldozer.com
 0.0.0.0 lightcloud.pl
@@ -18512,7 +18488,6 @@
 0.0.0.0 majoreance-fr.com
 0.0.0.0 majoreance.com
 0.0.0.0 mak-wils.unllm.info
-0.0.0.0 malagsfrit.store
 0.0.0.0 malinowskivoss.com
 0.0.0.0 malinvexo-pro.com
 0.0.0.0 malivoxano-pro.com
@@ -18591,7 +18566,6 @@
 0.0.0.0 maropato1794438138295.2260322.meusitehostgator.com.br
 0.0.0.0 marrawick-ai.com
 0.0.0.0 marsademen.store
-0.0.0.0 marshytka24pl.shop
 0.0.0.0 martesonline.shop
 0.0.0.0 martisegui.store
 0.0.0.0 marvendra.top
@@ -18818,7 +18792,6 @@
 0.0.0.0 mezinaparts.com
 0.0.0.0 mezzaringa.casa
 0.0.0.0 mfgjy.eu.cc
-0.0.0.0 mfpropertyholdings.com
 0.0.0.0 mgo.xyno.online
 0.0.0.0 mgocv.com
 0.0.0.0 michelegianetti.com
@@ -19087,7 +19060,6 @@
 0.0.0.0 mortgcionn.casa
 0.0.0.0 morvelinck-ai-official.sbs
 0.0.0.0 morvelinck-ai.site
-0.0.0.0 morventoria.com
 0.0.0.0 morvexil-tarenox.es
 0.0.0.0 mos02.byethost12.com
 0.0.0.0 moshi-folkstead.sbs
@@ -19369,6 +19341,7 @@
 0.0.0.0 nanteparge.live
 0.0.0.0 nanteparge.me
 0.0.0.0 nanteparge.org
+0.0.0.0 nanteparge.win
 0.0.0.0 nantissoire.com
 0.0.0.0 nantivance.app
 0.0.0.0 nantivance.com
@@ -19938,7 +19911,6 @@
 0.0.0.0 noveeparvance.net
 0.0.0.0 novellio.top
 0.0.0.0 novionispatrimonix.com
-0.0.0.0 novirinomorivaroviro.com
 0.0.0.0 novizentonilo.digital
 0.0.0.0 novomijena-pt.online
 0.0.0.0 novomijena.com
@@ -20298,7 +20270,6 @@
 0.0.0.0 offer82885.shop
 0.0.0.0 offer0925015.shop
 0.0.0.0 offerguide.de
-0.0.0.0 offerlinai.store
 0.0.0.0 offerx.pro
 0.0.0.0 officeassistance.tranemidamerica.com
 0.0.0.0 ofghtk.eu.cc
@@ -20524,7 +20495,6 @@
 0.0.0.0 olx.com-numerbiletu812319931.sbs
 0.0.0.0 olx.com-numerbiletu831909123.sbs
 0.0.0.0 olx.com-numerbiletu1831239123.sbs
-0.0.0.0 olx.com-numerbiletu3821831923.sbs
 0.0.0.0 olx.com-numerbiletu8319239123.sbs
 0.0.0.0 olx.confirm8259901.shop
 0.0.0.0 olx.dbbdbdd.sbs
@@ -20649,6 +20619,7 @@
 0.0.0.0 olx.house-2023.sbs
 0.0.0.0 olx.httpsofficial-pl.sbs
 0.0.0.0 olx.id836j37df28jg327h326.sbs
+0.0.0.0 olx.id473588.shop
 0.0.0.0 olx.id-hjjfk5as78jg.rest
 0.0.0.0 olx.id-knh58fj3.rest
 0.0.0.0 olx.id-mbhfg7fh2f.buzz
@@ -21221,7 +21192,6 @@
 0.0.0.0 olx.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 olx.pl-oferta-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 olx.pl-offer5768.shop
-0.0.0.0 olx.pl-ogloszenie142908.shop
 0.0.0.0 olx.pl-ogloszenie219678516.sbs
 0.0.0.0 olx.pl-ogloszenie279875016.cfd
 0.0.0.0 olx.pl-ogloszenie697382133.shop
@@ -21234,7 +21204,6 @@
 0.0.0.0 olx.pl-ogloszezenie1928041.shop
 0.0.0.0 olx.pl-ogloszezenie12489187.shop
 0.0.0.0 olx.pl-ogloszezenie18924711.shop
-0.0.0.0 olx.pl-ogloszezenle891241.shop
 0.0.0.0 olx.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 olx.pl-oqloszenie84379234523764.sbs
 0.0.0.0 olx.pl-oqloszenie88567138288271.sbs
@@ -21285,11 +21254,9 @@
 0.0.0.0 olx.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 olx.pl-reservation89369262.cfd
 0.0.0.0 olx.pl-rezerwacja-8738628.sbs
-0.0.0.0 olx.pl-smart6495.sbs
 0.0.0.0 olx.pl-superofferbuy79451842.sbs
 0.0.0.0 olx.pl-team.top
 0.0.0.0 olx.pl-twojaoferta5321313312.sbs
-0.0.0.0 olx.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 olx.pl-verifications247.sbs
 0.0.0.0 olx.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 olx.pl-xbox-series-x-1tb.shop
@@ -21308,7 +21275,6 @@
 0.0.0.0 olx.pli00d9v7gn4rezerwacja.top
 0.0.0.0 olx.pli00dv7gn4rezerwacja.top
 0.0.0.0 olx.plkupteraz.shop
-0.0.0.0 olx.pll453f0le34k2n.shop
 0.0.0.0 olx.pll453fd32433sd30d234lm6.shop
 0.0.0.0 olx.plll45543vd4392.click
 0.0.0.0 olx.pln586.cfd
@@ -21370,7 +21336,6 @@
 0.0.0.0 olx.pswpss.sbs
 0.0.0.0 olx.pt-zamowione73018pm.cyou
 0.0.0.0 olx.pt-zapakowane83641.cyou
-0.0.0.0 olx.pv-oferta589423.sbs
 0.0.0.0 olx.pwpspwssws.sbs
 0.0.0.0 olx.pwpwpspwsps.sbs
 0.0.0.0 olx.pwpwwp.sbs
@@ -21448,6 +21413,7 @@
 0.0.0.0 olx.swbssd.skin
 0.0.0.0 olx.swpsw.sbs
 0.0.0.0 olx.swsasps.shop
+0.0.0.0 olx.swsjws.sbs
 0.0.0.0 olx.swsws.skin
 0.0.0.0 olx.swswss.shop
 0.0.0.0 olx.swswsw.shop
@@ -21530,7 +21496,9 @@
 0.0.0.0 one-group.homeinsuranc.com
 0.0.0.0 one-group.sportsbeech.com
 0.0.0.0 onebytex.pro
+0.0.0.0 onedayindigosvo.app
 0.0.0.0 onedayindigosvo.my
+0.0.0.0 onedayindigosvo.tech
 0.0.0.0 onedayindlgosvo.my
 0.0.0.0 onenenonebonain.cyou
 0.0.0.0 onetowaserwis.netlify.app
@@ -21561,7 +21529,6 @@
 0.0.0.0 onvincaent.shop
 0.0.0.0 onway24.lat
 0.0.0.0 onyxautoperformance.com
-0.0.0.0 oonide.com
 0.0.0.0 opalinefieldaisle.shop
 0.0.0.0 opalinefielddepot.shop
 0.0.0.0 opalinefieldshelf.shop
@@ -21581,7 +21548,6 @@
 0.0.0.0 opentraderai.pro
 0.0.0.0 operafocol.casa
 0.0.0.0 opggh.shop
-0.0.0.0 ophthimmis.store
 0.0.0.0 opinionesde-fagruvil.digital
 0.0.0.0 opinionesdelumirentvne.pro
 0.0.0.0 oplackoszyk.sbs
@@ -21647,7 +21613,6 @@
 0.0.0.0 oreazxn.bond
 0.0.0.0 orelacimeengine.shop
 0.0.0.0 orelyth.digital
-0.0.0.0 oremdasil.com
 0.0.0.0 orengalenaneth.com
 0.0.0.0 orenthiovector.digital
 0.0.0.0 orevance-ai.ca
@@ -21657,7 +21622,6 @@
 0.0.0.0 orginalkeys.pl
 0.0.0.0 orianaiovera.com
 0.0.0.0 oriethfiel.com
-0.0.0.0 originsbyalpinede.com
 0.0.0.0 orinasmagr.store
 0.0.0.0 oriserver.top
 0.0.0.0 orixaitrade.digital
@@ -21785,7 +21749,6 @@
 0.0.0.0 ostacextra.casa
 0.0.0.0 osteonovatech.digital
 0.0.0.0 osteoscris.store
-0.0.0.0 ostiit.carriecrawfordturner.com
 0.0.0.0 ostry-burzotrek.cfd
 0.0.0.0 ostryburzotrek.online
 0.0.0.0 ostzvra.bond
@@ -22046,7 +22009,6 @@
 0.0.0.0 patumufi.digital
 0.0.0.0 paupay-pl10.biz.id
 0.0.0.0 pauperisqu.store
-0.0.0.0 pawansutenterprise.in
 0.0.0.0 paweldolat.faktur9280-s8273dsnpls.cfd
 0.0.0.0 pay2me.pl
 0.0.0.0 paycore-delivery777.biz.id
@@ -22387,7 +22349,6 @@
 0.0.0.0 pitbullprime.shop
 0.0.0.0 pitbullraw.shop
 0.0.0.0 pitbullsklep.shop
-0.0.0.0 pitbulltactical.shop
 0.0.0.0 pitbulltitan.shop
 0.0.0.0 pitbullurban.shop
 0.0.0.0 pitbullwestshop.shop
@@ -22414,7 +22375,6 @@
 0.0.0.0 pk-dostarczenie01854.cyou
 0.0.0.0 pk-dostawczkak726399.cyou
 0.0.0.0 pk-dowiezienie91573sx.cyou
-0.0.0.0 pk-dowioze638254.cyou
 0.0.0.0 pk-handlujemy82864.cyou
 0.0.0.0 pk-oferta95032.cyou
 0.0.0.0 pk-ofertanumer92625.cyou
@@ -22684,7 +22644,6 @@
 0.0.0.0 pl-oferta-kupteraz6654.sbs
 0.0.0.0 pl-oferta-playstation-5-slim.cfd
 0.0.0.0 pl-oferta-xbox-series-x-1tb-czarna.sbs
-0.0.0.0 pl-ogloszenie142908.shop
 0.0.0.0 pl-ogloszenie219678516.sbs
 0.0.0.0 pl-ogloszenie279875016.cfd
 0.0.0.0 pl-ogloszenie769087529.sbs
@@ -22698,7 +22657,6 @@
 0.0.0.0 pl-ogloszezenie1928041.shop
 0.0.0.0 pl-ogloszezenie12489187.shop
 0.0.0.0 pl-ogloszezenie18924711.shop
-0.0.0.0 pl-ogloszezenle891241.shop
 0.0.0.0 pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 pl-oqloszenie84379234523764.sbs
 0.0.0.0 pl-oqloszenie88567138288271.sbs
@@ -22752,12 +22710,10 @@
 0.0.0.0 pl-reviewdsy.rest
 0.0.0.0 pl-rezerwacja-8738628.sbs
 0.0.0.0 pl-rozwiazaniacyfrowe.com
-0.0.0.0 pl-smart6495.sbs
 0.0.0.0 pl-statebuy838628684.cfd
 0.0.0.0 pl-superofferbuy79451842.sbs
 0.0.0.0 pl-team.top
 0.0.0.0 pl-twojaoferta5321313312.sbs
-0.0.0.0 pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 pl-verifications247.sbs
 0.0.0.0 pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 pl-xbox-series-x-1tb.shop
@@ -22868,7 +22824,6 @@
 0.0.0.0 plikson.pl
 0.0.0.0 plinko.com.pl
 0.0.0.0 plkupteraz.shop
-0.0.0.0 pll453f0le34k2n.shop
 0.0.0.0 pll453fd32433sd30d234lm6.shop
 0.0.0.0 plll45543vd4392.click
 0.0.0.0 pllp.gamerplanet.club
@@ -23443,6 +23398,7 @@
 0.0.0.0 prosnazew.pro
 0.0.0.0 prosperai.sbs
 0.0.0.0 prosperaouro-dinamica.com
+0.0.0.0 prosperaourodinamica.live
 0.0.0.0 prosperaourodinamica.pro
 0.0.0.0 prosperela-es.com
 0.0.0.0 prosperidadtica.digital
@@ -23916,6 +23872,7 @@
 0.0.0.0 quendronal-ai.com
 0.0.0.0 quendronal-es.com
 0.0.0.0 quenvarix.site
+0.0.0.0 queteempat.casa
 0.0.0.0 quetunvor.com
 0.0.0.0 quickacapital-shop.pages.dev
 0.0.0.0 quickbath.digital
@@ -23942,6 +23899,7 @@
 0.0.0.0 quntum-ai.net
 0.0.0.0 quorentilla-ai.com
 0.0.0.0 quorentilla.biz
+0.0.0.0 quorentilla.cloud
 0.0.0.0 quorixllm.com
 0.0.0.0 quorumbit.com
 0.0.0.0 quorzeline.digital
@@ -24095,6 +24053,7 @@
 0.0.0.0 rask-tellenaden.online
 0.0.0.0 raskelvo-platform.com
 0.0.0.0 raskelvo.digital
+0.0.0.0 raskevorix.net
 0.0.0.0 rasktellenaden.net
 0.0.0.0 rasktellenaden.org
 0.0.0.0 raspy-breeze-c50d.willflossie51583m4.workers.dev
@@ -24244,7 +24203,6 @@
 0.0.0.0 reignwertmere.store
 0.0.0.0 reignzinsode.store
 0.0.0.0 reikiinfinitehealer.com
-0.0.0.0 reimapolskaoutlet.com
 0.0.0.0 reinavaloriva.space
 0.0.0.0 reinbows.com
 0.0.0.0 reinefondange.click
@@ -24392,6 +24350,7 @@
 0.0.0.0 reservation.portal-guest-arrival.com
 0.0.0.0 reservationpoland-pl.cfd
 0.0.0.0 reserve-safegrove.digital
+0.0.0.0 reserve.laxuula.com
 0.0.0.0 reserve.tabstabs.com
 0.0.0.0 reservedstore.shop
 0.0.0.0 reservonce-ai.org
@@ -24439,7 +24398,6 @@
 0.0.0.0 revolutaiadvisor.biz
 0.0.0.0 revolutbitplatform.shop
 0.0.0.0 revolution-calculation-inkjet-edmonton.trycloudflare.com
-0.0.0.0 revolutionrace-bf.shop
 0.0.0.0 revolutionracevip.shop
 0.0.0.0 revspay-ai.com
 0.0.0.0 revstoiteio.pro
@@ -24525,7 +24483,6 @@
 0.0.0.0 riekavernova.store
 0.0.0.0 rielacarre.store
 0.0.0.0 rientrigal.store
-0.0.0.0 riepipause.store
 0.0.0.0 riesparran.store
 0.0.0.0 riestarms.store
 0.0.0.0 rifruplast.casa
@@ -24620,6 +24577,7 @@
 0.0.0.0 ritualseurope.com
 0.0.0.0 ritualshopls.shop
 0.0.0.0 ritualspl.homes
+0.0.0.0 rituaslnl.sopharmacybg.com
 0.0.0.0 riuscstric.store
 0.0.0.0 rivadrivenza.pro
 0.0.0.0 rivagepatrimif.store
@@ -25451,7 +25409,6 @@
 0.0.0.0 sinnreifwaltenz.com
 0.0.0.0 sinnwertmehrung.com
 0.0.0.0 sinoper-pantofle.shop
-0.0.0.0 sinopresee.store
 0.0.0.0 sinsay-online.com
 0.0.0.0 siralorosento.com
 0.0.0.0 sirentevedetta.top
@@ -26408,7 +26365,6 @@
 0.0.0.0 svit-vzrustonta.com
 0.0.0.0 svitzamenstvo.com
 0.0.0.0 svjetlobr-finlore.org
-0.0.0.0 svoglrisar.store
 0.0.0.0 svojz2.ronivufotezalute.info
 0.0.0.0 svt-nyheter.online
 0.0.0.0 svt-nyheter.pro
@@ -26457,6 +26413,7 @@
 0.0.0.0 swaptairefrancepro.com
 0.0.0.0 swaptairefrapp.pro
 0.0.0.0 swaptairend.com
+0.0.0.0 swaptairend.digital
 0.0.0.0 swaptairepro.com
 0.0.0.0 swaptairesystem.com
 0.0.0.0 swaptairis-app.fr
@@ -26514,6 +26471,7 @@
 0.0.0.0 swordautol.casa
 0.0.0.0 swpsw.sbs
 0.0.0.0 swsasps.shop
+0.0.0.0 swsjws.sbs
 0.0.0.0 swsws.skin
 0.0.0.0 swswss.shop
 0.0.0.0 swswsw.shop
@@ -26689,6 +26647,7 @@
 0.0.0.0 tarumedelsystem.pro
 0.0.0.0 tarvin-rustovna.cfd
 0.0.0.0 taryv.com
+0.0.0.0 tasavonza.click
 0.0.0.0 tasavonzaia.com
 0.0.0.0 tasteimbro.casa
 0.0.0.0 tasteofsilk.vip
@@ -26700,7 +26659,6 @@
 0.0.0.0 tavora-brunesia.site
 0.0.0.0 tavormexo.shop
 0.0.0.0 tavosentodexozentolaxi.digital
-0.0.0.0 tavosiraravosavizavo.com
 0.0.0.0 tavqenorix.shop
 0.0.0.0 tavqomelix.shop
 0.0.0.0 tavrelqumio.shop
@@ -26721,6 +26679,7 @@
 0.0.0.0 team-pow.com
 0.0.0.0 teatre-mstudio.site
 0.0.0.0 teatre-mstudio.top
+0.0.0.0 teatretiket.ink
 0.0.0.0 techiwant.com
 0.0.0.0 technovision-soft.com
 0.0.0.0 technowdays-08.space
@@ -26868,6 +26827,7 @@
 0.0.0.0 tenebrixkai.digital
 0.0.0.0 tenerazgo.com
 0.0.0.0 tenerazgo.net
+0.0.0.0 tenomlaps.casa
 0.0.0.0 tenonyoke.shop
 0.0.0.0 tenurellholdings.com
 0.0.0.0 tenvixo.live
@@ -26929,6 +26889,7 @@
 0.0.0.0 testo.5v.pl
 0.0.0.0 testshablon.pro
 0.0.0.0 testudisin.casa
+0.0.0.0 tetirudogiri.shop
 0.0.0.0 tetnaybu10ty.netlify.app
 0.0.0.0 tetpyag.club
 0.0.0.0 tetra-invest.co
@@ -27129,7 +27090,6 @@
 0.0.0.0 tikprofit-software.com
 0.0.0.0 timberbondmere.click
 0.0.0.0 timbercrestliving.com
-0.0.0.0 timberlya.com
 0.0.0.0 timbrancia.com
 0.0.0.0 timbrancia.site
 0.0.0.0 timbre-libranca.net
@@ -27176,6 +27136,7 @@
 0.0.0.0 tisworldglobal-mercyglobals.edgeone.dev
 0.0.0.0 titaniumylencan.top
 0.0.0.0 titolsnipp.store
+0.0.0.0 titraconva.casa
 0.0.0.0 titrance.digital
 0.0.0.0 titrasomme.com
 0.0.0.0 titravolure-ai.com
@@ -27475,6 +27436,7 @@
 0.0.0.0 trilhar-finvia.pro
 0.0.0.0 trilhocaudalio.store
 0.0.0.0 trilhotrocamenca.site
+0.0.0.0 triliaccio.casa
 0.0.0.0 trimoncezaw.info
 0.0.0.0 trinovalorio.store
 0.0.0.0 trioj.buzz
@@ -27541,6 +27503,7 @@
 0.0.0.0 truly0-aliquid46.cfd
 0.0.0.0 truly0-aspernatur5.cfd
 0.0.0.0 truly0-at4.cfd
+0.0.0.0 truly0-aut3.cfd
 0.0.0.0 truly0-aut71.cfd
 0.0.0.0 truly0-aut85.cfd
 0.0.0.0 truly0-aut86.cfd
@@ -27712,6 +27675,7 @@
 0.0.0.0 truly2-quisquam15.cfd
 0.0.0.0 truly2-reprehenderit2.cfd
 0.0.0.0 truly2-rerum11.cfd
+0.0.0.0 truly2-rerum74.cfd
 0.0.0.0 truly2-sit56.cfd
 0.0.0.0 truly2-sunt23.cfd
 0.0.0.0 truly2-tempore85.cfd
@@ -28016,6 +27980,7 @@
 0.0.0.0 truly8-aut28.cfd
 0.0.0.0 truly8-aut73.cfd
 0.0.0.0 truly8-aut75.cfd
+0.0.0.0 truly8-consequatur43.cfd
 0.0.0.0 truly8-corrupti4.cfd
 0.0.0.0 truly8-cum3.cfd
 0.0.0.0 truly8-debitis72.cfd
@@ -28092,6 +28057,7 @@
 0.0.0.0 truly9-ipsum70.cfd
 0.0.0.0 truly9-iste43.cfd
 0.0.0.0 truly9-molestiae48.cfd
+0.0.0.0 truly9-nemo20.cfd
 0.0.0.0 truly9-neque57.cfd
 0.0.0.0 truly9-non20.cfd
 0.0.0.0 truly9-non56.cfd
@@ -28644,7 +28610,6 @@
 0.0.0.0 vandexio.com
 0.0.0.0 vandexio.org
 0.0.0.0 vandreverdinaden-no.com
-0.0.0.0 vaneadisac.store
 0.0.0.0 vanekdohodova.digital
 0.0.0.0 vanguardbharatassetadvisorytech.digital
 0.0.0.0 vanguardhorology.shop
@@ -28760,7 +28725,6 @@
 0.0.0.0 vbklui.beauty
 0.0.0.0 vbnmx6cxer.cfd
 0.0.0.0 vccvirtualcard.shop
-0.0.0.0 vcniprem.store
 0.0.0.0 vd3pg.brightfuturedev.surf
 0.0.0.0 vd-zlato.online
 0.0.0.0 vealthanceai.live
@@ -28965,7 +28929,6 @@
 0.0.0.0 vertexinviolex.com
 0.0.0.0 vertexinviolex.digital
 0.0.0.0 vertexinviolexai.net
-0.0.0.0 vertexprime-app.org
 0.0.0.0 vertexprimeapp-ai.com
 0.0.0.0 vertexprimeapp.com
 0.0.0.0 vertexsilk.com
@@ -29211,7 +29174,6 @@
 0.0.0.0 vinted.com-numerbiletu812319931.sbs
 0.0.0.0 vinted.com-numerbiletu831909123.sbs
 0.0.0.0 vinted.com-numerbiletu1831239123.sbs
-0.0.0.0 vinted.com-numerbiletu3821831923.sbs
 0.0.0.0 vinted.com-numerbiletu8319239123.sbs
 0.0.0.0 vinted.deals-board.com
 0.0.0.0 vinted.dfghfgd.sbs
@@ -29326,6 +29288,7 @@
 0.0.0.0 vinted.id-nfjg8gh3.rest
 0.0.0.0 vinted.id-ngj56j9f.rest
 0.0.0.0 vinted.id-rbjh6ghf3j.rest
+0.0.0.0 vinted.id-tbdh4kf9.rest
 0.0.0.0 vinted.id-tkgfhjg4jf8.rest
 0.0.0.0 vinted.id-uhf6gfk90g.rest
 0.0.0.0 vinted.id-ungfjh4kf9zf.rest
@@ -29350,6 +29313,7 @@
 0.0.0.0 vinted.kup-aukcje2947.lol
 0.0.0.0 vinted.kup-aukcje9273.lol
 0.0.0.0 vinted.kup-aukcje92713.lol
+0.0.0.0 vinted.kup-teraz-431444.pl
 0.0.0.0 vinted.kup-teraz-913333.pl
 0.0.0.0 vinted.kupteraz.cfd
 0.0.0.0 vinted.kupteraz.web.id
@@ -29541,7 +29505,6 @@
 0.0.0.0 vinted.pk-dostarczenie01854.cyou
 0.0.0.0 vinted.pk-dostawczkak726399.cyou
 0.0.0.0 vinted.pk-dowiezienie91573sx.cyou
-0.0.0.0 vinted.pk-dowioze638254.cyou
 0.0.0.0 vinted.pk-handlujemy82864.cyou
 0.0.0.0 vinted.pk-oferta95032.cyou
 0.0.0.0 vinted.pk-ofertanumer92625.cyou
@@ -29782,7 +29745,6 @@
 0.0.0.0 vinted.pl-oferta-kupteraz6654.sbs
 0.0.0.0 vinted.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 vinted.pl-oferta-xbox-series-x-1tb-czarna.sbs
-0.0.0.0 vinted.pl-ogloszenie142908.shop
 0.0.0.0 vinted.pl-ogloszenie219678516.sbs
 0.0.0.0 vinted.pl-ogloszenie279875016.cfd
 0.0.0.0 vinted.pl-ogloszenie697382133.shop
@@ -29796,7 +29758,6 @@
 0.0.0.0 vinted.pl-ogloszezenie1928041.shop
 0.0.0.0 vinted.pl-ogloszezenie12489187.shop
 0.0.0.0 vinted.pl-ogloszezenie18924711.shop
-0.0.0.0 vinted.pl-ogloszezenle891241.shop
 0.0.0.0 vinted.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 vinted.pl-oqloszenie84379234523764.sbs
 0.0.0.0 vinted.pl-oqloszenie88567138288271.sbs
@@ -29834,11 +29795,9 @@
 0.0.0.0 vinted.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 vinted.pl-reservation89369262.cfd
 0.0.0.0 vinted.pl-rezerwacja-8738628.sbs
-0.0.0.0 vinted.pl-smart6495.sbs
 0.0.0.0 vinted.pl-statebuy838628684.cfd
 0.0.0.0 vinted.pl-team.top
 0.0.0.0 vinted.pl-twojaoferta5321313312.sbs
-0.0.0.0 vinted.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 vinted.pl-verifications247.sbs
 0.0.0.0 vinted.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 vinted.pl-xbox-series-x-1tb.shop
@@ -29853,7 +29812,6 @@
 0.0.0.0 vinted.pli00d9v7gn4rezerwacja.top
 0.0.0.0 vinted.pli00dv7gn4rezerwacja.top
 0.0.0.0 vinted.plkupteraz.shop
-0.0.0.0 vinted.pll453f0le34k2n.shop
 0.0.0.0 vinted.pll453fd32433sd30d234lm6.shop
 0.0.0.0 vinted.plll45543vd4392.click
 0.0.0.0 vinted.pln586.cfd
@@ -29980,6 +29938,7 @@
 0.0.0.0 vinted.vudoferta.sbs
 0.0.0.0 vinted.zakup.click
 0.0.0.0 vinted.zamow-id985234.cfd
+0.0.0.0 vinted.zamowienie-id09421452.cfd
 0.0.0.0 vinted.zarezerwowane-buy-pl.sbs
 0.0.0.0 vintourahome.com
 0.0.0.0 vinylswap.digital
@@ -30044,6 +30003,7 @@
 0.0.0.0 vividmeritavance.com
 0.0.0.0 vividmeritavance.digital
 0.0.0.0 vivido-cuotancia.org
+0.0.0.0 vivido-fianzadura.live
 0.0.0.0 vividocuotancia.com
 0.0.0.0 vividoprovendanca.com
 0.0.0.0 vividovalimenca.com
@@ -30202,7 +30162,6 @@
 0.0.0.0 vuwecu.top
 0.0.0.0 vuxelyamoi.pro
 0.0.0.0 vvbzijby.shop
-0.0.0.0 vvsdle.carriecrawfordturner.com
 0.0.0.0 vvsdle.kdppublishingofficials.com
 0.0.0.0 vvssderrd.eu.cc
 0.0.0.0 vvssderree.eu.cc
@@ -30554,6 +30513,7 @@
 0.0.0.0 wpadkowo.pl
 0.0.0.0 wpkonto-48f0a.wasmer.app
 0.0.0.0 wposahrseco.lovable.app
+0.0.0.0 wrangracim.casa
 0.0.0.0 wrenforda.org
 0.0.0.0 wrenfordia.net
 0.0.0.0 wrensinharbor.com
@@ -31062,6 +31022,7 @@
 0.0.0.0 www.8965313.top
 0.0.0.0 www.8974235.lat
 0.0.0.0 www.8975435.lat
+0.0.0.0 www.8976554.lat
 0.0.0.0 www.9358394j3121.shop
 0.0.0.0 www.9874235.lat
 0.0.0.0 www.30402010.sbs
@@ -31070,7 +31031,6 @@
 0.0.0.0 www.00045040492.surf
 0.0.0.0 www.45367294.cfd
 0.0.0.0 www.51495852.dennec-systems.de
-0.0.0.0 www.53655495.cfd
 0.0.0.0 www.54839583.cfd
 0.0.0.0 www.55487635.cfd
 0.0.0.0 www.68950159.shop
@@ -32533,6 +32493,7 @@
 0.0.0.0 www.alebilet.8965313.top
 0.0.0.0 www.alebilet.8974235.lat
 0.0.0.0 www.alebilet.8975435.lat
+0.0.0.0 www.alebilet.8976554.lat
 0.0.0.0 www.alebilet.9874235.lat
 0.0.0.0 www.alebilet.39128788419212.sbs
 0.0.0.0 www.alebilet.83287273428732.sbs
@@ -32576,7 +32537,6 @@
 0.0.0.0 www.alebilet.com-numerbiletu812319931.sbs
 0.0.0.0 www.alebilet.com-numerbiletu831909123.sbs
 0.0.0.0 www.alebilet.com-numerbiletu1831239123.sbs
-0.0.0.0 www.alebilet.com-numerbiletu3821831923.sbs
 0.0.0.0 www.alebilet.com-numerbiletu8319239123.sbs
 0.0.0.0 www.alebilet.dfghfgd.sbs
 0.0.0.0 www.alebilet.digitelbuyspl.sbs
@@ -32683,6 +32643,7 @@
 0.0.0.0 www.alebilet.id836j37df28jg327h326.sbs
 0.0.0.0 www.alebilet.id-hjjfk5as78jg.rest
 0.0.0.0 www.alebilet.id-mbhfg7fh2f.buzz
+0.0.0.0 www.alebilet.id-mkfghj3gf8.rest
 0.0.0.0 www.alebilet.id-mwkgjh9hfg3.rest
 0.0.0.0 www.alebilet.id-nfjg8gh3.rest
 0.0.0.0 www.alebilet.id-ngj56j9f.rest
@@ -32895,7 +32856,6 @@
 0.0.0.0 www.alebilet.pk-dostarczenie01854.cyou
 0.0.0.0 www.alebilet.pk-dostawczkak726399.cyou
 0.0.0.0 www.alebilet.pk-dowiezienie91573sx.cyou
-0.0.0.0 www.alebilet.pk-dowioze638254.cyou
 0.0.0.0 www.alebilet.pk-handlujemy82864.cyou
 0.0.0.0 www.alebilet.pk-oferta95032.cyou
 0.0.0.0 www.alebilet.pk-ofertanumer92625.cyou
@@ -33090,7 +33050,6 @@
 0.0.0.0 www.alebilet.pl-oferta-konsola.sbs
 0.0.0.0 www.alebilet.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 www.alebilet.pl-oferta-xbox-series-x-1tb-czarna.sbs
-0.0.0.0 www.alebilet.pl-ogloszenie142908.shop
 0.0.0.0 www.alebilet.pl-ogloszenie219678516.sbs
 0.0.0.0 www.alebilet.pl-ogloszenie279875016.cfd
 0.0.0.0 www.alebilet.pl-ogloszenie769087529.sbs
@@ -33103,7 +33062,6 @@
 0.0.0.0 www.alebilet.pl-ogloszezenie1928041.shop
 0.0.0.0 www.alebilet.pl-ogloszezenie12489187.shop
 0.0.0.0 www.alebilet.pl-ogloszezenie18924711.shop
-0.0.0.0 www.alebilet.pl-ogloszezenle891241.shop
 0.0.0.0 www.alebilet.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 www.alebilet.pl-oqloszenie84379234523764.sbs
 0.0.0.0 www.alebilet.pl-oqloszenie88567138288271.sbs
@@ -33143,11 +33101,9 @@
 0.0.0.0 www.alebilet.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 www.alebilet.pl-reservation89369262.cfd
 0.0.0.0 www.alebilet.pl-rezerwacja-8738628.sbs
-0.0.0.0 www.alebilet.pl-smart6495.sbs
 0.0.0.0 www.alebilet.pl-statebuy838628684.cfd
 0.0.0.0 www.alebilet.pl-superofferbuy79451842.sbs
 0.0.0.0 www.alebilet.pl-twojaoferta5321313312.sbs
-0.0.0.0 www.alebilet.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 www.alebilet.pl-verifications247.sbs
 0.0.0.0 www.alebilet.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.alebilet.pl-xbox-series-x-1tb.shop
@@ -33163,7 +33119,6 @@
 0.0.0.0 www.alebilet.pl-zamow-id984127481.cfd
 0.0.0.0 www.alebilet.pli00d9v7gn4rezerwacja.top
 0.0.0.0 www.alebilet.plkupteraz.shop
-0.0.0.0 www.alebilet.pll453f0le34k2n.shop
 0.0.0.0 www.alebilet.pll453fd32433sd30d234lm6.shop
 0.0.0.0 www.alebilet.plll45543vd4392.click
 0.0.0.0 www.alebilet.pls0294.sbs
@@ -33526,7 +33481,6 @@
 0.0.0.0 www.allegro.com-numerbiletu812319931.sbs
 0.0.0.0 www.allegro.com-numerbiletu831909123.sbs
 0.0.0.0 www.allegro.com-numerbiletu1831239123.sbs
-0.0.0.0 www.allegro.com-numerbiletu3821831923.sbs
 0.0.0.0 www.allegro.com-numerbiletu8319239123.sbs
 0.0.0.0 www.allegro.cro32i98299.study
 0.0.0.0 www.allegro.dbbdbdd.sbs
@@ -33663,6 +33617,7 @@
 0.0.0.0 www.allegro.id-hjjfk5as78jg.rest
 0.0.0.0 www.allegro.id-knh58fj3.rest
 0.0.0.0 www.allegro.id-mbhfg7fh2f.buzz
+0.0.0.0 www.allegro.id-mkfghj3gf8.rest
 0.0.0.0 www.allegro.id-mwkgjh9hfg3.rest
 0.0.0.0 www.allegro.id-nfjg8gh3.rest
 0.0.0.0 www.allegro.id-ngj56j9f.rest
@@ -34001,7 +33956,6 @@
 0.0.0.0 www.allegro.pk-dostarczenie01854.cyou
 0.0.0.0 www.allegro.pk-dostawczkak726399.cyou
 0.0.0.0 www.allegro.pk-dowiezienie91573sx.cyou
-0.0.0.0 www.allegro.pk-dowioze638254.cyou
 0.0.0.0 www.allegro.pk-handlujemy82864.cyou
 0.0.0.0 www.allegro.pk-oferta95032.cyou
 0.0.0.0 www.allegro.pk-ofertanumer92625.cyou
@@ -34246,7 +34200,6 @@
 0.0.0.0 www.allegro.pl-oferta-prywatna92383.cfd
 0.0.0.0 www.allegro.pl-oferta-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.allegro.pl-offer5768.shop
-0.0.0.0 www.allegro.pl-ogloszenie142908.shop
 0.0.0.0 www.allegro.pl-ogloszenie219678516.sbs
 0.0.0.0 www.allegro.pl-ogloszenie279875016.cfd
 0.0.0.0 www.allegro.pl-ogloszenie697382133.shop
@@ -34260,7 +34213,6 @@
 0.0.0.0 www.allegro.pl-ogloszezenie1928041.shop
 0.0.0.0 www.allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 www.allegro.pl-ogloszezenie18924711.shop
-0.0.0.0 www.allegro.pl-ogloszezenle891241.shop
 0.0.0.0 www.allegro.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 www.allegro.pl-oqloszenie84379234523764.sbs
 0.0.0.0 www.allegro.pl-oqloszenie88567138288271.sbs
@@ -34299,12 +34251,10 @@
 0.0.0.0 www.allegro.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 www.allegro.pl-reservation89369262.cfd
 0.0.0.0 www.allegro.pl-rezerwacja-8738628.sbs
-0.0.0.0 www.allegro.pl-smart6495.sbs
 0.0.0.0 www.allegro.pl-statebuy838628684.cfd
 0.0.0.0 www.allegro.pl-superofferbuy79451842.sbs
 0.0.0.0 www.allegro.pl-team.top
 0.0.0.0 www.allegro.pl-twojaoferta5321313312.sbs
-0.0.0.0 www.allegro.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 www.allegro.pl-verifications247.sbs
 0.0.0.0 www.allegro.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.allegro.pl-xbox-series-x-1tb.shop
@@ -34323,7 +34273,6 @@
 0.0.0.0 www.allegro.pli00d9v7gn4rezerwacja.top
 0.0.0.0 www.allegro.pli00dv7gn4rezerwacja.top
 0.0.0.0 www.allegro.plkupteraz.shop
-0.0.0.0 www.allegro.pll453f0le34k2n.shop
 0.0.0.0 www.allegro.pll453fd32433sd30d234lm6.shop
 0.0.0.0 www.allegro.plll45543vd4392.click
 0.0.0.0 www.allegro.pln586.cfd
@@ -34515,6 +34464,7 @@
 0.0.0.0 www.allegro.swbssd.skin
 0.0.0.0 www.allegro.swpsw.sbs
 0.0.0.0 www.allegro.swsasps.shop
+0.0.0.0 www.allegro.swsjws.sbs
 0.0.0.0 www.allegro.swsws.skin
 0.0.0.0 www.allegro.swswss.shop
 0.0.0.0 www.allegro.swswsw.shop
@@ -34693,7 +34643,6 @@
 0.0.0.0 www.allegrolokalnie.035849235.sbs
 0.0.0.0 www.allegrolokalnie.39686502.cfd
 0.0.0.0 www.allegrolokalnie.45367294.cfd
-0.0.0.0 www.allegrolokalnie.53655495.cfd
 0.0.0.0 www.allegrolokalnie.54839583.cfd
 0.0.0.0 www.allegrolokalnie.55487635.cfd
 0.0.0.0 www.allegrolokalnie.74823479.sbs
@@ -34855,7 +34804,6 @@
 0.0.0.0 www.allegrolokalnie.com-numerbiletu812319931.sbs
 0.0.0.0 www.allegrolokalnie.com-numerbiletu831909123.sbs
 0.0.0.0 www.allegrolokalnie.com-numerbiletu1831239123.sbs
-0.0.0.0 www.allegrolokalnie.com-numerbiletu3821831923.sbs
 0.0.0.0 www.allegrolokalnie.com-numerbiletu8319239123.sbs
 0.0.0.0 www.allegrolokalnie.com-numerbiletu1323913093021.sbs
 0.0.0.0 www.allegrolokalnie.dbbdbdd.sbs
@@ -35488,7 +35436,6 @@
 0.0.0.0 www.allegrolokalnie.pk-dostarczenie01854.cyou
 0.0.0.0 www.allegrolokalnie.pk-dostawczkak726399.cyou
 0.0.0.0 www.allegrolokalnie.pk-dowiezienie91573sx.cyou
-0.0.0.0 www.allegrolokalnie.pk-dowioze638254.cyou
 0.0.0.0 www.allegrolokalnie.pk-handlujemy82864.cyou
 0.0.0.0 www.allegrolokalnie.pk-oferta95032.cyou
 0.0.0.0 www.allegrolokalnie.pk-ofertanumer92625.cyou
@@ -35693,6 +35640,7 @@
 0.0.0.0 www.allegrolokalnie.pl-56435634534564563629744345.xyz
 0.0.0.0 www.allegrolokalnie.pl-auctionhelpdigital795682.sbs
 0.0.0.0 www.allegrolokalnie.pl-aukcja910626.icu
+0.0.0.0 www.allegrolokalnie.pl-aut849ent838ic828.sbs
 0.0.0.0 www.allegrolokalnie.pl-autenticshop9497284.sbs
 0.0.0.0 www.allegrolokalnie.pl-auth908124.shop
 0.0.0.0 www.allegrolokalnie.pl-authenticbuy894629.sbs
@@ -35866,7 +35814,6 @@
 0.0.0.0 www.allegrolokalnie.pl-ofertah87dd52hsd9.cfd
 0.0.0.0 www.allegrolokalnie.pl-ofertah8715hasx332.cfd
 0.0.0.0 www.allegrolokalnie.pl-offer5768.shop
-0.0.0.0 www.allegrolokalnie.pl-ogloszenie142908.shop
 0.0.0.0 www.allegrolokalnie.pl-ogloszenie219678516.sbs
 0.0.0.0 www.allegrolokalnie.pl-ogloszenie279875016.cfd
 0.0.0.0 www.allegrolokalnie.pl-ogloszenie483926047.cfd
@@ -35883,7 +35830,6 @@
 0.0.0.0 www.allegrolokalnie.pl-ogloszezenie1928041.shop
 0.0.0.0 www.allegrolokalnie.pl-ogloszezenie12489187.shop
 0.0.0.0 www.allegrolokalnie.pl-ogloszezenie18924711.shop
-0.0.0.0 www.allegrolokalnie.pl-ogloszezenle891241.shop
 0.0.0.0 www.allegrolokalnie.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 www.allegrolokalnie.pl-oqloszenie88567138288271.sbs
 0.0.0.0 www.allegrolokalnie.pl-oqloszenie916591875219521.sbs
@@ -35925,11 +35871,9 @@
 0.0.0.0 www.allegrolokalnie.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 www.allegrolokalnie.pl-reservation89369262.cfd
 0.0.0.0 www.allegrolokalnie.pl-rezerwacja-8738628.sbs
-0.0.0.0 www.allegrolokalnie.pl-smart6495.sbs
 0.0.0.0 www.allegrolokalnie.pl-superofferbuy79451842.sbs
 0.0.0.0 www.allegrolokalnie.pl-team.top
 0.0.0.0 www.allegrolokalnie.pl-twojaoferta5321313312.sbs
-0.0.0.0 www.allegrolokalnie.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 www.allegrolokalnie.pl-verifications247.sbs
 0.0.0.0 www.allegrolokalnie.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.allegrolokalnie.pl-xbox-series-x-1tb.shop
@@ -35949,7 +35893,6 @@
 0.0.0.0 www.allegrolokalnie.pli00d9v7gn4rezerwacja.top
 0.0.0.0 www.allegrolokalnie.pli00dv7gn4rezerwacja.top
 0.0.0.0 www.allegrolokalnie.plkupteraz.shop
-0.0.0.0 www.allegrolokalnie.pll453f0le34k2n.shop
 0.0.0.0 www.allegrolokalnie.pll453fd32433sd30d234lm6.shop
 0.0.0.0 www.allegrolokalnie.pll453fds32433sd30d2378.shop
 0.0.0.0 www.allegrolokalnie.pln586.cfd
@@ -36063,6 +36006,7 @@
 0.0.0.0 www.allegrolokalnie.reservationpoland-pl.cfd
 0.0.0.0 www.allegrolokalnie.rezerw-id942198123.sbs
 0.0.0.0 www.allegrolokalnie.rezerwacja2048.sbs
+0.0.0.0 www.allegrolokalnie.rezerwacja50894.pl
 0.0.0.0 www.allegrolokalnie.rezerwacja75121.click
 0.0.0.0 www.allegrolokalnie.rezerwacja175798.click
 0.0.0.0 www.allegrolokalnie.rezerwacja242798.click
@@ -36130,6 +36074,7 @@
 0.0.0.0 www.allegrolokalnie.swieta-2026-85439.sbs
 0.0.0.0 www.allegrolokalnie.swpsw.sbs
 0.0.0.0 www.allegrolokalnie.swsasps.shop
+0.0.0.0 www.allegrolokalnie.swsjws.sbs
 0.0.0.0 www.allegrolokalnie.swsws.skin
 0.0.0.0 www.allegrolokalnie.swswss.shop
 0.0.0.0 www.allegrolokalnie.swswsw.shop
@@ -36739,6 +36684,7 @@
 0.0.0.0 www.atsrdw.cyou
 0.0.0.0 www.atsrvdz.cyou
 0.0.0.0 www.attacenglo.casa
+0.0.0.0 www.attenpendo.casa
 0.0.0.0 www.attenslybo.store
 0.0.0.0 www.atterlastr.store
 0.0.0.0 www.attircomte.store
@@ -37274,6 +37220,7 @@
 0.0.0.0 www.becegoeduo.store
 0.0.0.0 www.bedrock-monvex.top
 0.0.0.0 www.bedrockmonvex-ai.com
+0.0.0.0 www.bedspchaut.casa
 0.0.0.0 www.beechspindle.shop
 0.0.0.0 www.beegallerybd.com
 0.0.0.0 www.beetocoin.digital
@@ -37666,6 +37613,7 @@
 0.0.0.0 www.black.celioeu-vip.shop
 0.0.0.0 www.blackfriday-deals.homes
 0.0.0.0 www.blackfriday-event.store
+0.0.0.0 www.blackrosefinbitnexsoftware-com.pages.dev
 0.0.0.0 www.blagajnziskin.pro
 0.0.0.0 www.blank-andelense.live
 0.0.0.0 www.blank-andelense.online
@@ -38069,6 +38017,7 @@
 0.0.0.0 www.brnstzk.bond
 0.0.0.0 www.broadlightusa.online
 0.0.0.0 www.broadreturnifery.com
+0.0.0.0 www.broadreturnifery.pro
 0.0.0.0 www.broccuntru.store
 0.0.0.0 www.broken-violate-code-95676511a.pages.dev
 0.0.0.0 www.broncinces.store
@@ -38514,7 +38463,6 @@
 0.0.0.0 www.carmine-solleret.shop
 0.0.0.0 www.carmipseud.store
 0.0.0.0 www.carninonfl.casa
-0.0.0.0 www.carriecrawfordturner.com
 0.0.0.0 www.carry-lane.shop
 0.0.0.0 www.carteiraideal.com
 0.0.0.0 www.cartescapital.digital
@@ -38569,7 +38517,6 @@
 0.0.0.0 www.cavorqueno.sbs
 0.0.0.0 www.cawerohu.top
 0.0.0.0 www.cawogyatigy.pro
-0.0.0.0 www.cazmurevion.shop
 0.0.0.0 www.cbcless.pro
 0.0.0.0 www.cbcnewes.pro
 0.0.0.0 www.cbcnewis.pro
@@ -38738,6 +38685,7 @@
 0.0.0.0 www.changdeokgung.stonehevan.uk
 0.0.0.0 www.chaosgoneglobalstudio.shop
 0.0.0.0 www.chapadacreditovor-br.online
+0.0.0.0 www.chapadacreditovor-br.org
 0.0.0.0 www.chapadacreditovor.cfd
 0.0.0.0 www.chapadacreditovor.click
 0.0.0.0 www.chardonrandif.store
@@ -38930,6 +38878,7 @@
 0.0.0.0 www.claironnegocaison.digital
 0.0.0.0 www.clairtermelance.online
 0.0.0.0 www.clairtermlance.digital
+0.0.0.0 www.clara-contalia.cc
 0.0.0.0 www.clara-contalia.live
 0.0.0.0 www.clara-contalia.net
 0.0.0.0 www.clara-contalia.online
@@ -38977,6 +38926,7 @@
 0.0.0.0 www.classic.oyisho.com
 0.0.0.0 www.classicperch.shop
 0.0.0.0 www.claudegpt.pl
+0.0.0.0 www.claudetrader.org
 0.0.0.0 www.clawhacqua.casa
 0.0.0.0 www.clear-ripenholdry.org
 0.0.0.0 www.clear-ripenholdry.pro
@@ -39046,12 +38996,10 @@
 0.0.0.0 www.coachingbancario.it
 0.0.0.0 www.coachstad.digital
 0.0.0.0 www.coagualjof.casa
-0.0.0.0 www.coast24.shop
 0.0.0.0 www.coast24hours.shop
 0.0.0.0 www.coastnice.shop
 0.0.0.0 www.coastonline.shop
 0.0.0.0 www.coaststore.shop
-0.0.0.0 www.cobaltmoor-13.pages.dev
 0.0.0.0 www.cobaltyielode-ai.com
 0.0.0.0 www.cobbleharboraisle.shop
 0.0.0.0 www.cobblehaze.digital
@@ -39100,6 +39048,7 @@
 0.0.0.0 www.collacultr.casa
 0.0.0.0 www.colleenmarkets.com
 0.0.0.0 www.colline-bondoux.live
+0.0.0.0 www.collinebondoux.cloud
 0.0.0.0 www.collinebondoux.com
 0.0.0.0 www.collinebondoux.digital
 0.0.0.0 www.colliseumxl.com
@@ -39120,7 +39069,6 @@
 0.0.0.0 www.com-numerbiletu812319931.sbs
 0.0.0.0 www.com-numerbiletu831909123.sbs
 0.0.0.0 www.com-numerbiletu1831239123.sbs
-0.0.0.0 www.com-numerbiletu3821831923.sbs
 0.0.0.0 www.com-numerbiletu8319239123.sbs
 0.0.0.0 www.com.minustraline.com
 0.0.0.0 www.comfopentt.store
@@ -39206,7 +39154,6 @@
 0.0.0.0 www.console24pl.com
 0.0.0.0 www.consolepl.com
 0.0.0.0 www.consoleworld24.pl
-0.0.0.0 www.constinfar.store
 0.0.0.0 www.consulting-services.digital
 0.0.0.0 www.contact.e-mail-server.surf
 0.0.0.0 www.contactrelay.cyou
@@ -39471,7 +39418,6 @@
 0.0.0.0 www.cromodevit.casa
 0.0.0.0 www.cronetriumsystemsoftware.com
 0.0.0.0 www.cronetriumsystemtech.pro
-0.0.0.0 www.cronk-thrawn.shop
 0.0.0.0 www.croppmoda.com
 0.0.0.0 www.croppsale.shop
 0.0.0.0 www.crostz.eu.cc
@@ -39494,7 +39440,6 @@
 0.0.0.0 www.crwtszd.sbs
 0.0.0.0 www.crwtszk.sbs
 0.0.0.0 www.crxotzk.bond
-0.0.0.0 www.cryh1.u9m5x1q.cyou
 0.0.0.0 www.cryntamax-30-com.pages.dev
 0.0.0.0 www.cryntoris-heliatech.com
 0.0.0.0 www.cryplex-ai.live
@@ -39663,6 +39608,7 @@
 0.0.0.0 www.cyclogebbi.store
 0.0.0.0 www.cyfrovaturc.blog
 0.0.0.0 www.cyfrovaturc.cloud
+0.0.0.0 www.cyfrovaturc.live
 0.0.0.0 www.cyfrovaturc.my
 0.0.0.0 www.cyfrovazationindi.buzz
 0.0.0.0 www.cyfrovoturc.my
@@ -39951,7 +39897,6 @@
 0.0.0.0 www.derveluno.it
 0.0.0.0 www.derveluno.online
 0.0.0.0 www.derveluno.sbs
-0.0.0.0 www.dervexo.com
 0.0.0.0 www.dervixline.org
 0.0.0.0 www.deryanessentials.shop
 0.0.0.0 www.deryanmart.shop
@@ -39961,7 +39906,6 @@
 0.0.0.0 www.descontario.com
 0.0.0.0 www.descrschin.store
 0.0.0.0 www.desentupidoraemsaobernardo.srv.br
-0.0.0.0 www.desicspade.store
 0.0.0.0 www.designsupplyfit.com
 0.0.0.0 www.desiguales.top
 0.0.0.0 www.deskpulseai.com
@@ -41259,6 +41203,7 @@
 0.0.0.0 www.duneharborcorner.shop
 0.0.0.0 www.duneharborstore.shop
 0.0.0.0 www.dunepouch.top
+0.0.0.0 www.dunnhortenz-ai.com
 0.0.0.0 www.dunnhortenz.com
 0.0.0.0 www.dunrowick.net
 0.0.0.0 www.duodeburgr.store
@@ -41556,7 +41501,6 @@
 0.0.0.0 www.elorarivenav.com
 0.0.0.0 www.eloriquechantevaux.org
 0.0.0.0 www.elorvique.shop
-0.0.0.0 www.elqorandivo.shop
 0.0.0.0 www.elquast.com
 0.0.0.0 www.elsepathjournal.com
 0.0.0.0 www.elsisario.com
@@ -41651,7 +41595,6 @@
 0.0.0.0 www.eobpl.mc2it.shop
 0.0.0.0 www.eobuwie-eu.one
 0.0.0.0 www.eobuwie.shoofra-ileceertw.sbs
-0.0.0.0 www.eobuwieonline.com
 0.0.0.0 www.eofer234.sbs
 0.0.0.0 www.eofer245.cfd
 0.0.0.0 www.eofers23.cfd
@@ -42154,7 +42097,6 @@
 0.0.0.0 www.fenouradimu.info
 0.0.0.0 www.fenyesbecsermany.com
 0.0.0.0 www.fenyesbecsermany.digital
-0.0.0.0 www.fenzoravik.shop
 0.0.0.0 www.feraliksai-app.digital
 0.0.0.0 www.feraliksai.org
 0.0.0.0 www.feralyxai.digital
@@ -42208,7 +42150,6 @@
 0.0.0.0 www.festivalreutopia.com
 0.0.0.0 www.festivegiftcard.com
 0.0.0.0 www.festiwal.gda.pl
-0.0.0.0 www.festiwalonline.shop
 0.0.0.0 www.festmehrhaltung.com
 0.0.0.0 www.festofiton.store
 0.0.0.0 www.festrade.com
@@ -42348,7 +42289,6 @@
 0.0.0.0 www.filojeloaabfl.com
 0.0.0.0 www.filonanza-trade-spane.top
 0.0.0.0 www.filopglso24pl.shop
-0.0.0.0 www.fimorald.com
 0.0.0.0 www.fin73-linex11.live
 0.0.0.0 www.fin73-linex12.live
 0.0.0.0 www.fin81-linex11.live
@@ -42649,7 +42589,6 @@
 0.0.0.0 www.form.move025.com
 0.0.0.0 www.form.railwaychildrenmusical.com
 0.0.0.0 www.form.spadambiance.com
-0.0.0.0 www.form.ssfum.com
 0.0.0.0 www.form.sxqldlc.com
 0.0.0.0 www.form.sysdbgjj.com
 0.0.0.0 www.form.tianyunhuishou.com
@@ -42932,7 +42871,6 @@
 0.0.0.0 www.furnielevate.com
 0.0.0.0 www.furnigrit.com
 0.0.0.0 www.furniilume.com
-0.0.0.0 www.furnixzone.com
 0.0.0.0 www.furnnova.com
 0.0.0.0 www.furuizilang.shop
 0.0.0.0 www.fushion-totch.shop
@@ -43815,7 +43753,6 @@
 0.0.0.0 www.hiddenorchart.info
 0.0.0.0 www.hiderphila.casa
 0.0.0.0 www.hidugag.space
-0.0.0.0 www.highley-tech.com
 0.0.0.0 www.hikajega.digital
 0.0.0.0 www.hikoco.top
 0.0.0.0 www.hilltopcurl.shop
@@ -44195,6 +44132,7 @@
 0.0.0.0 www.immiscatal.store
 0.0.0.0 www.immobcraut.store
 0.0.0.0 www.immorantia.casa
+0.0.0.0 www.immusresil.casa
 0.0.0.0 www.immutable-corvexsystem.com
 0.0.0.0 www.imoveisthiagotorres.com
 0.0.0.0 www.imovinaxai.digital
@@ -44316,7 +44254,6 @@
 0.0.0.0 www.inforcheckaccount.verifybadge-bluestick.workers.dev
 0.0.0.0 www.informacja-pakiet.com
 0.0.0.0 www.infowavedump.info
-0.0.0.0 www.infreobtru.store
 0.0.0.0 www.infretrans.casa
 0.0.0.0 www.infrifrusc.store
 0.0.0.0 www.infrodsec.store
@@ -44423,6 +44360,7 @@
 0.0.0.0 www.insalmarn.casa
 0.0.0.0 www.inscriptiongratuitepourgagnerdelargent.digital
 0.0.0.0 www.insempiegh.casa
+0.0.0.0 www.insigdigra.casa
 0.0.0.0 www.insightfulbait.com
 0.0.0.0 www.insinunexp.store
 0.0.0.0 www.insipaccum.store
@@ -44650,7 +44588,6 @@
 0.0.0.0 www.ivlapoxrplatformia.com
 0.0.0.0 www.ivocast.digital
 0.0.0.0 www.ivorixa.com
-0.0.0.0 www.ivorqelanto.shop
 0.0.0.0 www.ivory-kapitmoor-platform.com
 0.0.0.0 www.ivory-kapitmoor.org
 0.0.0.0 www.ivoryandjade.vip
@@ -44837,7 +44774,6 @@
 0.0.0.0 www.jrsthz.eu.cc
 0.0.0.0 www.jsipeq.bastilleinfotech.com
 0.0.0.0 www.jsipeq.checkmateapplication.com
-0.0.0.0 www.jtef35.mfpropertyholdings.com
 0.0.0.0 www.jtjrwewsa.my.id
 0.0.0.0 www.jtyla.live
 0.0.0.0 www.juao.marcin.cfd
@@ -45032,7 +44968,6 @@
 0.0.0.0 www.kaudecto.sbs
 0.0.0.0 www.kavanethique.com
 0.0.0.0 www.kavenstead.net
-0.0.0.0 www.kavivaronexopexi.com
 0.0.0.0 www.kavorelvane.com
 0.0.0.0 www.kavovuvakaxerurure.life
 0.0.0.0 www.kavzelo.shop
@@ -45615,6 +45550,7 @@
 0.0.0.0 www.larepublicainsightol.com
 0.0.0.0 www.larepubmivivo.pro
 0.0.0.0 www.larepubqanews24.info
+0.0.0.0 www.larepubxenews.info
 0.0.0.0 www.larepujournal24.pro
 0.0.0.0 www.larg-profitarian.net
 0.0.0.0 www.largefondriveplateforme.click
@@ -45665,7 +45601,6 @@
 0.0.0.0 www.lavunorfr.com
 0.0.0.0 www.lawcoveika.pro
 0.0.0.0 www.lawgridika.pro
-0.0.0.0 www.laxinexotarizuno.com
 0.0.0.0 www.lazmenavia.live
 0.0.0.0 www.lazmenavia.net
 0.0.0.0 www.lazofevafifozikupamu.life
@@ -45899,6 +45834,7 @@
 0.0.0.0 www.lifecarcare.com.br
 0.0.0.0 www.liffeyjournal.space
 0.0.0.0 www.lifgny.skin
+0.0.0.0 www.liftandluxe.com
 0.0.0.0 www.lifyit.hair
 0.0.0.0 www.lightbulldozer.com
 0.0.0.0 www.lightcloud.pl
@@ -46513,7 +46449,6 @@
 0.0.0.0 www.majoreance-fr.com
 0.0.0.0 www.majoreance.com
 0.0.0.0 www.mak-wils.unllm.info
-0.0.0.0 www.malagsfrit.store
 0.0.0.0 www.malinowskivoss.com
 0.0.0.0 www.malinvexo-pro.com
 0.0.0.0 www.malivoxano-pro.com
@@ -46592,7 +46527,6 @@
 0.0.0.0 www.maropato1794438138295.2260322.meusitehostgator.com.br
 0.0.0.0 www.marrawick-ai.com
 0.0.0.0 www.marsademen.store
-0.0.0.0 www.marshytka24pl.shop
 0.0.0.0 www.martesonline.shop
 0.0.0.0 www.martisegui.store
 0.0.0.0 www.marvendra.top
@@ -46819,7 +46753,6 @@
 0.0.0.0 www.mezinaparts.com
 0.0.0.0 www.mezzaringa.casa
 0.0.0.0 www.mfgjy.eu.cc
-0.0.0.0 www.mfpropertyholdings.com
 0.0.0.0 www.mgo.xyno.online
 0.0.0.0 www.mgocv.com
 0.0.0.0 www.michelegianetti.com
@@ -47088,7 +47021,6 @@
 0.0.0.0 www.mortgcionn.casa
 0.0.0.0 www.morvelinck-ai-official.sbs
 0.0.0.0 www.morvelinck-ai.site
-0.0.0.0 www.morventoria.com
 0.0.0.0 www.morvexil-tarenox.es
 0.0.0.0 www.mos02.byethost12.com
 0.0.0.0 www.moshi-folkstead.sbs
@@ -47370,6 +47302,7 @@
 0.0.0.0 www.nanteparge.live
 0.0.0.0 www.nanteparge.me
 0.0.0.0 www.nanteparge.org
+0.0.0.0 www.nanteparge.win
 0.0.0.0 www.nantissoire.com
 0.0.0.0 www.nantivance.app
 0.0.0.0 www.nantivance.com
@@ -47939,7 +47872,6 @@
 0.0.0.0 www.noveeparvance.net
 0.0.0.0 www.novellio.top
 0.0.0.0 www.novionispatrimonix.com
-0.0.0.0 www.novirinomorivaroviro.com
 0.0.0.0 www.novizentonilo.digital
 0.0.0.0 www.novomijena-pt.online
 0.0.0.0 www.novomijena.com
@@ -48299,7 +48231,6 @@
 0.0.0.0 www.offer82885.shop
 0.0.0.0 www.offer0925015.shop
 0.0.0.0 www.offerguide.de
-0.0.0.0 www.offerlinai.store
 0.0.0.0 www.offerx.pro
 0.0.0.0 www.officeassistance.tranemidamerica.com
 0.0.0.0 www.ofghtk.eu.cc
@@ -48525,7 +48456,6 @@
 0.0.0.0 www.olx.com-numerbiletu812319931.sbs
 0.0.0.0 www.olx.com-numerbiletu831909123.sbs
 0.0.0.0 www.olx.com-numerbiletu1831239123.sbs
-0.0.0.0 www.olx.com-numerbiletu3821831923.sbs
 0.0.0.0 www.olx.com-numerbiletu8319239123.sbs
 0.0.0.0 www.olx.confirm8259901.shop
 0.0.0.0 www.olx.dbbdbdd.sbs
@@ -48650,6 +48580,7 @@
 0.0.0.0 www.olx.house-2023.sbs
 0.0.0.0 www.olx.httpsofficial-pl.sbs
 0.0.0.0 www.olx.id836j37df28jg327h326.sbs
+0.0.0.0 www.olx.id473588.shop
 0.0.0.0 www.olx.id-hjjfk5as78jg.rest
 0.0.0.0 www.olx.id-knh58fj3.rest
 0.0.0.0 www.olx.id-mbhfg7fh2f.buzz
@@ -49222,7 +49153,6 @@
 0.0.0.0 www.olx.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 www.olx.pl-oferta-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.olx.pl-offer5768.shop
-0.0.0.0 www.olx.pl-ogloszenie142908.shop
 0.0.0.0 www.olx.pl-ogloszenie219678516.sbs
 0.0.0.0 www.olx.pl-ogloszenie279875016.cfd
 0.0.0.0 www.olx.pl-ogloszenie697382133.shop
@@ -49235,7 +49165,6 @@
 0.0.0.0 www.olx.pl-ogloszezenie1928041.shop
 0.0.0.0 www.olx.pl-ogloszezenie12489187.shop
 0.0.0.0 www.olx.pl-ogloszezenie18924711.shop
-0.0.0.0 www.olx.pl-ogloszezenle891241.shop
 0.0.0.0 www.olx.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 www.olx.pl-oqloszenie84379234523764.sbs
 0.0.0.0 www.olx.pl-oqloszenie88567138288271.sbs
@@ -49286,11 +49215,9 @@
 0.0.0.0 www.olx.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 www.olx.pl-reservation89369262.cfd
 0.0.0.0 www.olx.pl-rezerwacja-8738628.sbs
-0.0.0.0 www.olx.pl-smart6495.sbs
 0.0.0.0 www.olx.pl-superofferbuy79451842.sbs
 0.0.0.0 www.olx.pl-team.top
 0.0.0.0 www.olx.pl-twojaoferta5321313312.sbs
-0.0.0.0 www.olx.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 www.olx.pl-verifications247.sbs
 0.0.0.0 www.olx.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.olx.pl-xbox-series-x-1tb.shop
@@ -49309,7 +49236,6 @@
 0.0.0.0 www.olx.pli00d9v7gn4rezerwacja.top
 0.0.0.0 www.olx.pli00dv7gn4rezerwacja.top
 0.0.0.0 www.olx.plkupteraz.shop
-0.0.0.0 www.olx.pll453f0le34k2n.shop
 0.0.0.0 www.olx.pll453fd32433sd30d234lm6.shop
 0.0.0.0 www.olx.plll45543vd4392.click
 0.0.0.0 www.olx.pln586.cfd
@@ -49371,7 +49297,6 @@
 0.0.0.0 www.olx.pswpss.sbs
 0.0.0.0 www.olx.pt-zamowione73018pm.cyou
 0.0.0.0 www.olx.pt-zapakowane83641.cyou
-0.0.0.0 www.olx.pv-oferta589423.sbs
 0.0.0.0 www.olx.pwpspwssws.sbs
 0.0.0.0 www.olx.pwpwpspwsps.sbs
 0.0.0.0 www.olx.pwpwwp.sbs
@@ -49449,6 +49374,7 @@
 0.0.0.0 www.olx.swbssd.skin
 0.0.0.0 www.olx.swpsw.sbs
 0.0.0.0 www.olx.swsasps.shop
+0.0.0.0 www.olx.swsjws.sbs
 0.0.0.0 www.olx.swsws.skin
 0.0.0.0 www.olx.swswss.shop
 0.0.0.0 www.olx.swswsw.shop
@@ -49531,7 +49457,9 @@
 0.0.0.0 www.one-group.homeinsuranc.com
 0.0.0.0 www.one-group.sportsbeech.com
 0.0.0.0 www.onebytex.pro
+0.0.0.0 www.onedayindigosvo.app
 0.0.0.0 www.onedayindigosvo.my
+0.0.0.0 www.onedayindigosvo.tech
 0.0.0.0 www.onedayindlgosvo.my
 0.0.0.0 www.onenenonebonain.cyou
 0.0.0.0 www.onetowaserwis.netlify.app
@@ -49562,7 +49490,6 @@
 0.0.0.0 www.onvincaent.shop
 0.0.0.0 www.onway24.lat
 0.0.0.0 www.onyxautoperformance.com
-0.0.0.0 www.oonide.com
 0.0.0.0 www.opalinefieldaisle.shop
 0.0.0.0 www.opalinefielddepot.shop
 0.0.0.0 www.opalinefieldshelf.shop
@@ -49582,7 +49509,6 @@
 0.0.0.0 www.opentraderai.pro
 0.0.0.0 www.operafocol.casa
 0.0.0.0 www.opggh.shop
-0.0.0.0 www.ophthimmis.store
 0.0.0.0 www.opinionesde-fagruvil.digital
 0.0.0.0 www.opinionesdelumirentvne.pro
 0.0.0.0 www.oplackoszyk.sbs
@@ -49648,7 +49574,6 @@
 0.0.0.0 www.oreazxn.bond
 0.0.0.0 www.orelacimeengine.shop
 0.0.0.0 www.orelyth.digital
-0.0.0.0 www.oremdasil.com
 0.0.0.0 www.orengalenaneth.com
 0.0.0.0 www.orenthiovector.digital
 0.0.0.0 www.orevance-ai.ca
@@ -49658,7 +49583,6 @@
 0.0.0.0 www.orginalkeys.pl
 0.0.0.0 www.orianaiovera.com
 0.0.0.0 www.oriethfiel.com
-0.0.0.0 www.originsbyalpinede.com
 0.0.0.0 www.orinasmagr.store
 0.0.0.0 www.oriserver.top
 0.0.0.0 www.orixaitrade.digital
@@ -49786,7 +49710,6 @@
 0.0.0.0 www.ostacextra.casa
 0.0.0.0 www.osteonovatech.digital
 0.0.0.0 www.osteoscris.store
-0.0.0.0 www.ostiit.carriecrawfordturner.com
 0.0.0.0 www.ostry-burzotrek.cfd
 0.0.0.0 www.ostryburzotrek.online
 0.0.0.0 www.ostzvra.bond
@@ -50047,7 +49970,6 @@
 0.0.0.0 www.patumufi.digital
 0.0.0.0 www.paupay-pl10.biz.id
 0.0.0.0 www.pauperisqu.store
-0.0.0.0 www.pawansutenterprise.in
 0.0.0.0 www.paweldolat.faktur9280-s8273dsnpls.cfd
 0.0.0.0 www.pay2me.pl
 0.0.0.0 www.paycore-delivery777.biz.id
@@ -50388,7 +50310,6 @@
 0.0.0.0 www.pitbullprime.shop
 0.0.0.0 www.pitbullraw.shop
 0.0.0.0 www.pitbullsklep.shop
-0.0.0.0 www.pitbulltactical.shop
 0.0.0.0 www.pitbulltitan.shop
 0.0.0.0 www.pitbullurban.shop
 0.0.0.0 www.pitbullwestshop.shop
@@ -50415,7 +50336,6 @@
 0.0.0.0 www.pk-dostarczenie01854.cyou
 0.0.0.0 www.pk-dostawczkak726399.cyou
 0.0.0.0 www.pk-dowiezienie91573sx.cyou
-0.0.0.0 www.pk-dowioze638254.cyou
 0.0.0.0 www.pk-handlujemy82864.cyou
 0.0.0.0 www.pk-oferta95032.cyou
 0.0.0.0 www.pk-ofertanumer92625.cyou
@@ -50682,7 +50602,6 @@
 0.0.0.0 www.pl-oferta-kupteraz6654.sbs
 0.0.0.0 www.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 www.pl-oferta-xbox-series-x-1tb-czarna.sbs
-0.0.0.0 www.pl-ogloszenie142908.shop
 0.0.0.0 www.pl-ogloszenie219678516.sbs
 0.0.0.0 www.pl-ogloszenie279875016.cfd
 0.0.0.0 www.pl-ogloszenie769087529.sbs
@@ -50696,7 +50615,6 @@
 0.0.0.0 www.pl-ogloszezenie1928041.shop
 0.0.0.0 www.pl-ogloszezenie12489187.shop
 0.0.0.0 www.pl-ogloszezenie18924711.shop
-0.0.0.0 www.pl-ogloszezenle891241.shop
 0.0.0.0 www.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 www.pl-oqloszenie84379234523764.sbs
 0.0.0.0 www.pl-oqloszenie88567138288271.sbs
@@ -50750,12 +50668,10 @@
 0.0.0.0 www.pl-reviewdsy.rest
 0.0.0.0 www.pl-rezerwacja-8738628.sbs
 0.0.0.0 www.pl-rozwiazaniacyfrowe.com
-0.0.0.0 www.pl-smart6495.sbs
 0.0.0.0 www.pl-statebuy838628684.cfd
 0.0.0.0 www.pl-superofferbuy79451842.sbs
 0.0.0.0 www.pl-team.top
 0.0.0.0 www.pl-twojaoferta5321313312.sbs
-0.0.0.0 www.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 www.pl-verifications247.sbs
 0.0.0.0 www.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.pl-xbox-series-x-1tb.shop
@@ -50855,7 +50771,6 @@
 0.0.0.0 www.plikson.pl
 0.0.0.0 www.plinko.com.pl
 0.0.0.0 www.plkupteraz.shop
-0.0.0.0 www.pll453f0le34k2n.shop
 0.0.0.0 www.pll453fd32433sd30d234lm6.shop
 0.0.0.0 www.plll45543vd4392.click
 0.0.0.0 www.pllp.gamerplanet.club
@@ -51430,6 +51345,7 @@
 0.0.0.0 www.prosnazew.pro
 0.0.0.0 www.prosperai.sbs
 0.0.0.0 www.prosperaouro-dinamica.com
+0.0.0.0 www.prosperaourodinamica.live
 0.0.0.0 www.prosperaourodinamica.pro
 0.0.0.0 www.prosperela-es.com
 0.0.0.0 www.prosperidadtica.digital
@@ -51903,6 +51819,7 @@
 0.0.0.0 www.quendronal-ai.com
 0.0.0.0 www.quendronal-es.com
 0.0.0.0 www.quenvarix.site
+0.0.0.0 www.queteempat.casa
 0.0.0.0 www.quetunvor.com
 0.0.0.0 www.quickacapital-shop.pages.dev
 0.0.0.0 www.quickbath.digital
@@ -51929,6 +51846,7 @@
 0.0.0.0 www.quntum-ai.net
 0.0.0.0 www.quorentilla-ai.com
 0.0.0.0 www.quorentilla.biz
+0.0.0.0 www.quorentilla.cloud
 0.0.0.0 www.quorixllm.com
 0.0.0.0 www.quorumbit.com
 0.0.0.0 www.quorzeline.digital
@@ -52082,6 +52000,7 @@
 0.0.0.0 www.rask-tellenaden.online
 0.0.0.0 www.raskelvo-platform.com
 0.0.0.0 www.raskelvo.digital
+0.0.0.0 www.raskevorix.net
 0.0.0.0 www.rasktellenaden.net
 0.0.0.0 www.rasktellenaden.org
 0.0.0.0 www.raspy-breeze-c50d.willflossie51583m4.workers.dev
@@ -52231,7 +52150,6 @@
 0.0.0.0 www.reignwertmere.store
 0.0.0.0 www.reignzinsode.store
 0.0.0.0 www.reikiinfinitehealer.com
-0.0.0.0 www.reimapolskaoutlet.com
 0.0.0.0 www.reinavaloriva.space
 0.0.0.0 www.reinbows.com
 0.0.0.0 www.reinefondange.click
@@ -52379,6 +52297,7 @@
 0.0.0.0 www.reservation.portal-guest-arrival.com
 0.0.0.0 www.reservationpoland-pl.cfd
 0.0.0.0 www.reserve-safegrove.digital
+0.0.0.0 www.reserve.laxuula.com
 0.0.0.0 www.reserve.tabstabs.com
 0.0.0.0 www.reservedstore.shop
 0.0.0.0 www.reservonce-ai.org
@@ -52426,7 +52345,6 @@
 0.0.0.0 www.revolutaiadvisor.biz
 0.0.0.0 www.revolutbitplatform.shop
 0.0.0.0 www.revolution-calculation-inkjet-edmonton.trycloudflare.com
-0.0.0.0 www.revolutionrace-bf.shop
 0.0.0.0 www.revolutionracevip.shop
 0.0.0.0 www.revspay-ai.com
 0.0.0.0 www.revstoiteio.pro
@@ -52512,7 +52430,6 @@
 0.0.0.0 www.riekavernova.store
 0.0.0.0 www.rielacarre.store
 0.0.0.0 www.rientrigal.store
-0.0.0.0 www.riepipause.store
 0.0.0.0 www.riesparran.store
 0.0.0.0 www.riestarms.store
 0.0.0.0 www.rifruplast.casa
@@ -52607,6 +52524,7 @@
 0.0.0.0 www.ritualseurope.com
 0.0.0.0 www.ritualshopls.shop
 0.0.0.0 www.ritualspl.homes
+0.0.0.0 www.rituaslnl.sopharmacybg.com
 0.0.0.0 www.riuscstric.store
 0.0.0.0 www.rivadrivenza.pro
 0.0.0.0 www.rivagepatrimif.store
@@ -53438,7 +53356,6 @@
 0.0.0.0 www.sinnreifwaltenz.com
 0.0.0.0 www.sinnwertmehrung.com
 0.0.0.0 www.sinoper-pantofle.shop
-0.0.0.0 www.sinopresee.store
 0.0.0.0 www.sinsay-online.com
 0.0.0.0 www.siralorosento.com
 0.0.0.0 www.sirentevedetta.top
@@ -54395,7 +54312,6 @@
 0.0.0.0 www.svit-vzrustonta.com
 0.0.0.0 www.svitzamenstvo.com
 0.0.0.0 www.svjetlobr-finlore.org
-0.0.0.0 www.svoglrisar.store
 0.0.0.0 www.svojz2.ronivufotezalute.info
 0.0.0.0 www.svt-nyheter.online
 0.0.0.0 www.svt-nyheter.pro
@@ -54444,6 +54360,7 @@
 0.0.0.0 www.swaptairefrancepro.com
 0.0.0.0 www.swaptairefrapp.pro
 0.0.0.0 www.swaptairend.com
+0.0.0.0 www.swaptairend.digital
 0.0.0.0 www.swaptairepro.com
 0.0.0.0 www.swaptairesystem.com
 0.0.0.0 www.swaptairis-app.fr
@@ -54501,6 +54418,7 @@
 0.0.0.0 www.swordautol.casa
 0.0.0.0 www.swpsw.sbs
 0.0.0.0 www.swsasps.shop
+0.0.0.0 www.swsjws.sbs
 0.0.0.0 www.swsws.skin
 0.0.0.0 www.swswss.shop
 0.0.0.0 www.swswsw.shop
@@ -54676,6 +54594,7 @@
 0.0.0.0 www.tarumedelsystem.pro
 0.0.0.0 www.tarvin-rustovna.cfd
 0.0.0.0 www.taryv.com
+0.0.0.0 www.tasavonza.click
 0.0.0.0 www.tasavonzaia.com
 0.0.0.0 www.tasteimbro.casa
 0.0.0.0 www.tasteofsilk.vip
@@ -54687,7 +54606,6 @@
 0.0.0.0 www.tavora-brunesia.site
 0.0.0.0 www.tavormexo.shop
 0.0.0.0 www.tavosentodexozentolaxi.digital
-0.0.0.0 www.tavosiraravosavizavo.com
 0.0.0.0 www.tavqenorix.shop
 0.0.0.0 www.tavqomelix.shop
 0.0.0.0 www.tavrelqumio.shop
@@ -54708,6 +54626,7 @@
 0.0.0.0 www.team-pow.com
 0.0.0.0 www.teatre-mstudio.site
 0.0.0.0 www.teatre-mstudio.top
+0.0.0.0 www.teatretiket.ink
 0.0.0.0 www.techiwant.com
 0.0.0.0 www.technovision-soft.com
 0.0.0.0 www.technowdays-08.space
@@ -54855,6 +54774,7 @@
 0.0.0.0 www.tenebrixkai.digital
 0.0.0.0 www.tenerazgo.com
 0.0.0.0 www.tenerazgo.net
+0.0.0.0 www.tenomlaps.casa
 0.0.0.0 www.tenonyoke.shop
 0.0.0.0 www.tenurellholdings.com
 0.0.0.0 www.tenvixo.live
@@ -54916,6 +54836,7 @@
 0.0.0.0 www.testo.5v.pl
 0.0.0.0 www.testshablon.pro
 0.0.0.0 www.testudisin.casa
+0.0.0.0 www.tetirudogiri.shop
 0.0.0.0 www.tetnaybu10ty.netlify.app
 0.0.0.0 www.tetpyag.club
 0.0.0.0 www.tetra-invest.co
@@ -55116,7 +55037,6 @@
 0.0.0.0 www.tikprofit-software.com
 0.0.0.0 www.timberbondmere.click
 0.0.0.0 www.timbercrestliving.com
-0.0.0.0 www.timberlya.com
 0.0.0.0 www.timbrancia.com
 0.0.0.0 www.timbrancia.site
 0.0.0.0 www.timbre-libranca.net
@@ -55163,6 +55083,7 @@
 0.0.0.0 www.tisworldglobal-mercyglobals.edgeone.dev
 0.0.0.0 www.titaniumylencan.top
 0.0.0.0 www.titolsnipp.store
+0.0.0.0 www.titraconva.casa
 0.0.0.0 www.titrance.digital
 0.0.0.0 www.titrasomme.com
 0.0.0.0 www.titravolure-ai.com
@@ -55462,6 +55383,7 @@
 0.0.0.0 www.trilhar-finvia.pro
 0.0.0.0 www.trilhocaudalio.store
 0.0.0.0 www.trilhotrocamenca.site
+0.0.0.0 www.triliaccio.casa
 0.0.0.0 www.trimoncezaw.info
 0.0.0.0 www.trinovalorio.store
 0.0.0.0 www.trioj.buzz
@@ -55528,6 +55450,7 @@
 0.0.0.0 www.truly0-aliquid46.cfd
 0.0.0.0 www.truly0-aspernatur5.cfd
 0.0.0.0 www.truly0-at4.cfd
+0.0.0.0 www.truly0-aut3.cfd
 0.0.0.0 www.truly0-aut71.cfd
 0.0.0.0 www.truly0-aut85.cfd
 0.0.0.0 www.truly0-aut86.cfd
@@ -55699,6 +55622,7 @@
 0.0.0.0 www.truly2-quisquam15.cfd
 0.0.0.0 www.truly2-reprehenderit2.cfd
 0.0.0.0 www.truly2-rerum11.cfd
+0.0.0.0 www.truly2-rerum74.cfd
 0.0.0.0 www.truly2-sit56.cfd
 0.0.0.0 www.truly2-sunt23.cfd
 0.0.0.0 www.truly2-tempore85.cfd
@@ -56003,6 +55927,7 @@
 0.0.0.0 www.truly8-aut28.cfd
 0.0.0.0 www.truly8-aut73.cfd
 0.0.0.0 www.truly8-aut75.cfd
+0.0.0.0 www.truly8-consequatur43.cfd
 0.0.0.0 www.truly8-corrupti4.cfd
 0.0.0.0 www.truly8-cum3.cfd
 0.0.0.0 www.truly8-debitis72.cfd
@@ -56079,6 +56004,7 @@
 0.0.0.0 www.truly9-ipsum70.cfd
 0.0.0.0 www.truly9-iste43.cfd
 0.0.0.0 www.truly9-molestiae48.cfd
+0.0.0.0 www.truly9-nemo20.cfd
 0.0.0.0 www.truly9-neque57.cfd
 0.0.0.0 www.truly9-non20.cfd
 0.0.0.0 www.truly9-non56.cfd
@@ -56631,7 +56557,6 @@
 0.0.0.0 www.vandexio.com
 0.0.0.0 www.vandexio.org
 0.0.0.0 www.vandreverdinaden-no.com
-0.0.0.0 www.vaneadisac.store
 0.0.0.0 www.vanekdohodova.digital
 0.0.0.0 www.vanguardbharatassetadvisorytech.digital
 0.0.0.0 www.vanguardhorology.shop
@@ -56747,7 +56672,6 @@
 0.0.0.0 www.vbklui.beauty
 0.0.0.0 www.vbnmx6cxer.cfd
 0.0.0.0 www.vccvirtualcard.shop
-0.0.0.0 www.vcniprem.store
 0.0.0.0 www.vd3pg.brightfuturedev.surf
 0.0.0.0 www.vd-zlato.online
 0.0.0.0 www.vealthanceai.live
@@ -56952,7 +56876,6 @@
 0.0.0.0 www.vertexinviolex.com
 0.0.0.0 www.vertexinviolex.digital
 0.0.0.0 www.vertexinviolexai.net
-0.0.0.0 www.vertexprime-app.org
 0.0.0.0 www.vertexprimeapp-ai.com
 0.0.0.0 www.vertexprimeapp.com
 0.0.0.0 www.vertexsilk.com
@@ -57198,7 +57121,6 @@
 0.0.0.0 www.vinted.com-numerbiletu812319931.sbs
 0.0.0.0 www.vinted.com-numerbiletu831909123.sbs
 0.0.0.0 www.vinted.com-numerbiletu1831239123.sbs
-0.0.0.0 www.vinted.com-numerbiletu3821831923.sbs
 0.0.0.0 www.vinted.com-numerbiletu8319239123.sbs
 0.0.0.0 www.vinted.deals-board.com
 0.0.0.0 www.vinted.dfghfgd.sbs
@@ -57313,6 +57235,7 @@
 0.0.0.0 www.vinted.id-nfjg8gh3.rest
 0.0.0.0 www.vinted.id-ngj56j9f.rest
 0.0.0.0 www.vinted.id-rbjh6ghf3j.rest
+0.0.0.0 www.vinted.id-tbdh4kf9.rest
 0.0.0.0 www.vinted.id-tkgfhjg4jf8.rest
 0.0.0.0 www.vinted.id-uhf6gfk90g.rest
 0.0.0.0 www.vinted.id-ungfjh4kf9zf.rest
@@ -57337,6 +57260,7 @@
 0.0.0.0 www.vinted.kup-aukcje2947.lol
 0.0.0.0 www.vinted.kup-aukcje9273.lol
 0.0.0.0 www.vinted.kup-aukcje92713.lol
+0.0.0.0 www.vinted.kup-teraz-431444.pl
 0.0.0.0 www.vinted.kup-teraz-913333.pl
 0.0.0.0 www.vinted.kupteraz.cfd
 0.0.0.0 www.vinted.kupteraz.web.id
@@ -57528,7 +57452,6 @@
 0.0.0.0 www.vinted.pk-dostarczenie01854.cyou
 0.0.0.0 www.vinted.pk-dostawczkak726399.cyou
 0.0.0.0 www.vinted.pk-dowiezienie91573sx.cyou
-0.0.0.0 www.vinted.pk-dowioze638254.cyou
 0.0.0.0 www.vinted.pk-handlujemy82864.cyou
 0.0.0.0 www.vinted.pk-oferta95032.cyou
 0.0.0.0 www.vinted.pk-ofertanumer92625.cyou
@@ -57769,7 +57692,6 @@
 0.0.0.0 www.vinted.pl-oferta-kupteraz6654.sbs
 0.0.0.0 www.vinted.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 www.vinted.pl-oferta-xbox-series-x-1tb-czarna.sbs
-0.0.0.0 www.vinted.pl-ogloszenie142908.shop
 0.0.0.0 www.vinted.pl-ogloszenie219678516.sbs
 0.0.0.0 www.vinted.pl-ogloszenie279875016.cfd
 0.0.0.0 www.vinted.pl-ogloszenie697382133.shop
@@ -57783,7 +57705,6 @@
 0.0.0.0 www.vinted.pl-ogloszezenie1928041.shop
 0.0.0.0 www.vinted.pl-ogloszezenie12489187.shop
 0.0.0.0 www.vinted.pl-ogloszezenie18924711.shop
-0.0.0.0 www.vinted.pl-ogloszezenle891241.shop
 0.0.0.0 www.vinted.pl-oqloszenie901ms192m4ld81n5fds81m24sla9125mdsz124fd7hgf.sbs
 0.0.0.0 www.vinted.pl-oqloszenie84379234523764.sbs
 0.0.0.0 www.vinted.pl-oqloszenie88567138288271.sbs
@@ -57821,11 +57742,9 @@
 0.0.0.0 www.vinted.pl-r25n868v838fd34f4a98zd37r9.lol
 0.0.0.0 www.vinted.pl-reservation89369262.cfd
 0.0.0.0 www.vinted.pl-rezerwacja-8738628.sbs
-0.0.0.0 www.vinted.pl-smart6495.sbs
 0.0.0.0 www.vinted.pl-statebuy838628684.cfd
 0.0.0.0 www.vinted.pl-team.top
 0.0.0.0 www.vinted.pl-twojaoferta5321313312.sbs
-0.0.0.0 www.vinted.pl-v83n378vx87d338ca98cd37r9.lol
 0.0.0.0 www.vinted.pl-verifications247.sbs
 0.0.0.0 www.vinted.pl-xbox-series-x-1tb-czarna.sbs
 0.0.0.0 www.vinted.pl-xbox-series-x-1tb.shop
@@ -57840,7 +57759,6 @@
 0.0.0.0 www.vinted.pli00d9v7gn4rezerwacja.top
 0.0.0.0 www.vinted.pli00dv7gn4rezerwacja.top
 0.0.0.0 www.vinted.plkupteraz.shop
-0.0.0.0 www.vinted.pll453f0le34k2n.shop
 0.0.0.0 www.vinted.pll453fd32433sd30d234lm6.shop
 0.0.0.0 www.vinted.plll45543vd4392.click
 0.0.0.0 www.vinted.pln586.cfd
@@ -57967,6 +57885,7 @@
 0.0.0.0 www.vinted.vudoferta.sbs
 0.0.0.0 www.vinted.zakup.click
 0.0.0.0 www.vinted.zamow-id985234.cfd
+0.0.0.0 www.vinted.zamowienie-id09421452.cfd
 0.0.0.0 www.vinted.zarezerwowane-buy-pl.sbs
 0.0.0.0 www.vintourahome.com
 0.0.0.0 www.vinylswap.digital
@@ -58031,6 +57950,7 @@
 0.0.0.0 www.vividmeritavance.com
 0.0.0.0 www.vividmeritavance.digital
 0.0.0.0 www.vivido-cuotancia.org
+0.0.0.0 www.vivido-fianzadura.live
 0.0.0.0 www.vividocuotancia.com
 0.0.0.0 www.vividoprovendanca.com
 0.0.0.0 www.vividovalimenca.com
@@ -58189,7 +58109,6 @@
 0.0.0.0 www.vuwecu.top
 0.0.0.0 www.vuxelyamoi.pro
 0.0.0.0 www.vvbzijby.shop
-0.0.0.0 www.vvsdle.carriecrawfordturner.com
 0.0.0.0 www.vvsdle.kdppublishingofficials.com
 0.0.0.0 www.vvssderrd.eu.cc
 0.0.0.0 www.vvssderree.eu.cc
@@ -58541,6 +58460,7 @@
 0.0.0.0 www.wpadkowo.pl
 0.0.0.0 www.wpkonto-48f0a.wasmer.app
 0.0.0.0 www.wposahrseco.lovable.app
+0.0.0.0 www.wrangracim.casa
 0.0.0.0 www.wrenforda.org
 0.0.0.0 www.wrenfordia.net
 0.0.0.0 www.wrensinharbor.com
@@ -58816,7 +58736,6 @@
 0.0.0.0 www.ypf-invierte.live
 0.0.0.0 www.ypf-tradeai.com
 0.0.0.0 www.ypo32w.jdrcs.com
-0.0.0.0 www.ypptdh.mfpropertyholdings.com
 0.0.0.0 www.yq18s7.coachingbancario.it
 0.0.0.0 www.yrbquhpgkcfa.digital
 0.0.0.0 www.yriier.weebly.com
@@ -59476,7 +59395,6 @@
 0.0.0.0 ypf-invierte.live
 0.0.0.0 ypf-tradeai.com
 0.0.0.0 ypo32w.jdrcs.com
-0.0.0.0 ypptdh.mfpropertyholdings.com
 0.0.0.0 yq18s7.coachingbancario.it
 0.0.0.0 yrbquhpgkcfa.digital
 0.0.0.0 yriier.weebly.com
