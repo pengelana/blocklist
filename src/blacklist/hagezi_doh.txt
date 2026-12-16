@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 15 Dec 2026 23:14 UTC
-# Version: 2026.1215.2314.03
+# Last modified: 16 Dec 2026 03:14 UTC
+# Version: 2026.1216.0314.36
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4013
+# Number of entries: 4014
 #
 ss.0001.xyz
 003153.xyz
@@ -2742,7 +2742,6 @@ us-chi-w-p-1.nashkan.net
 us-dal-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-lax-w-f-1.nashkan.net
 us-nyc-w-f-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 us-saj-w-f-1.nashkan.net
@@ -3097,9 +3096,12 @@ ny.pramanik.com
 office.pramanik.org
 dns2.prima-solusindo.com
 agh.printk.info
+hungary.privacy-dns.pw
+india.privacy-dns.pw
 las-vegas.privacy-dns.pw
 luxembourg.privacy-dns.pw
 romania.privacy-dns.pw
+sweden.privacy-dns.pw
 switzerland.privacy-dns.pw
 united-arab-emirates.privacy-dns.pw
 dns.privado.ovh
@@ -3444,7 +3446,6 @@ myprivityvpn.softether.net
 softpirws.space
 dns.sogemoge.art
 solaxy.live
-ns.solutics.ec
 ns.solutionsbest.de
 388024.vm.spacecore.network
 spacedns.org
