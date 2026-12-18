@@ -1,9 +1,9 @@
-! Checksum: o5SrItZA+9uXX9rq/VzRGg
-! Diff-Path: ../patches/15/15-s-1797592159-3600.patch
+! Checksum: yZ08NxztiSBGuKc6dSWT4Q
+! Diff-Path: ../patches/15/15-s-1797599439-3600.patch
 ! Title: AdGuard DNS filter
 ! Description: Filter composed of several other filters (AdGuard Base filter, Social Media filter, Tracking Protection filter, Mobile Ads filter, EasyList and EasyPrivacy) and simplified specifically to be better compatible with DNS-level ad blocking.
-! Version: 2.1.45.75
-! TimeUpdated: 2026-12-18T11:07:54+00:00
+! Version: 2.1.45.76
+! TimeUpdated: 2026-12-18T13:08:39+00:00
 ! Expires: 10 days (update frequency)
 !
 !
@@ -11,7 +11,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-18T10:08:43.159Z
+! Last modified: 2026-12-18T12:12:37.872Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -4251,7 +4251,6 @@
 ||jssdk.ciwylywyvycazo.com^
 ||jssdk.cysyjucymudity.com^
 ||jssdk.dezacibesodexi.com^
-||jssdk.fogavokygysypa.com^
 ||jssdk.fubavavibosuta.com^
 ||jssdk.gogukypynijoxy.com^
 ||jssdk.gukimibapasifu.com^
@@ -10952,6 +10951,7 @@ vkcdnservice.appspot.com^
 ! Bad: ||adssubdomain.legitwebsite.com^ (should be in adservers_firstparty.txt)
 !
 !
+||loader.gutefrage.net^
 ||sqrt-5041.de^
 ||tizofvtuqo.com^
 ||ads.goldbach-germany.de^
@@ -11574,6 +11574,15 @@ vkcdnservice.appspot.com^
 !
 !NOTE: Regular rules
 !
+||ontontors.com^
+||pavirobe.run^
+||nvskydaro.run^
+||sober.hely.tech^
+||api.fanzz.tech^
+||nuyila-nvp.maraz.tech^
+||manartrol.online^
+||res.xmoky.tech^
+||bridge.beteen.tech^
 ||meta.rtb.hurelax.com^
 ||api.haobird.site^
 ||promo.psvgamestudio.com^
@@ -22558,7 +22567,7 @@ dlsdk.appsflyersdk.com^
 ||*launches.appsflyersdk.com^
 ||*conversions.appsflyersdk.com^
 ||*register.appsflyersdk.com^
-||lklfwu-inapps.appsflyersdk.com^
+-inapps.appsflyersdk.com^
 ||adrevenue.appsflyer.com^
 ||api.appsflyer.com^
 ||api2.appsflyer.com^
@@ -22612,6 +22621,7 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
+||hermes-api.learnings.ai^
 ||log.elementagames.com^
 ||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
@@ -143107,6 +143117,7 @@ dlsdk.appsflyer.com^
 ||airbornvolente.cfd^
 ||airconditionstrodefist.com^
 ||aircraftairliner.com^
+||airdatecully.com^
 ||aireencurl.com^
 ||airersalkyls.cfd^
 ||airlesscalmnesssuppose.com^
@@ -144613,6 +144624,7 @@ dlsdk.appsflyer.com^
 ||awweaxylfdhcv.website^
 ||awwlihjur.in^
 ||awwzfykitvtbv.online^
+||awympsijsqtew.website^
 ||awzpvorsyltel.website^
 ||axabpelvjfqav.site^
 ||axaiinrahtpzv.space^
@@ -146087,6 +146099,7 @@ dlsdk.appsflyer.com^
 ||bnr.sys.lv^
 ||bnrdom.com^
 ||bnrhzqmmenger.site^
+||bnrotrulbejmt.space^
 ||bnrs.it^
 ||bnrsis.com^
 ||bnrslks.com^
@@ -146198,6 +146211,7 @@ dlsdk.appsflyer.com^
 ||bonnettaking.com^
 ||bonnilyfurnish.qpon^
 ||bonnneranli.qpon^
+||bonnneschirker.com^
 ||bonokeepubylu.site^
 ||bonosbevvy.com^
 ||bonsaigoolstrees.cyou^
@@ -146371,6 +146385,7 @@ dlsdk.appsflyer.com^
 ||bqbwvfofginwp.online^
 ||bqenzxdijbdov.space^
 ||bqerwdkiqxxdm.online^
+||bqgknrxo981g7w.cfd^
 ||bqglwzsuxvfsr.space^
 ||bqguxfqlaerbi.site^
 ||bqifheyrsbgqa.site^
@@ -147736,6 +147751,7 @@ dlsdk.appsflyer.com^
 ||cgcshlpzacjjg.site^
 ||cgebxqfxgsjew.space^
 ||cgfiipllyfvmk.space^
+||cggihaajpjecj.website^
 ||cggtknnhmjedo.website^
 ||cggzzfkqfozyz.online^
 ||cgiaiptgdasfi.site^
@@ -154711,6 +154727,7 @@ dlsdk.appsflyer.com^
 ||fofauctddfpfo.website^
 ||foflf.com^
 ||fofwpusk.com^
+||fogavokygysypa.com^
 ||fogegtcddjlsi.site^
 ||foghorndash.com^
 ||foghug.site^
@@ -154880,6 +154897,7 @@ dlsdk.appsflyer.com^
 ||fpiqxdyxxouwy.space^
 ||fpiwyyjsdxpph.online^
 ||fpjkarweguqyo.online^
+||fpjlioriwdleo.site^
 ||fpjsfkktueiwt.online^
 ||fplaqxdydhluw.site^
 ||fplotsyrup.com^
@@ -155299,6 +155317,7 @@ dlsdk.appsflyer.com^
 ||fwgoogxackrqd.online^
 ||fwhiygzlhmklt.website^
 ||fwhpmbyhxazcj.space^
+||fwimuevmitnib.site^
 ||fwiynlqbypfmt.site^
 ||fwlpazuvbhmkg.online^
 ||fwlyluvwhurli.space^
@@ -157866,6 +157885,7 @@ dlsdk.appsflyer.com^
 ||hjxajf.com^
 ||hjyhqbgodfdzg.website^
 ||hjyhvxdzawlwv.site^
+||hjyidtdtpxhan.space^
 ||hjyqemsysixzs.site^
 ||hjyumtm65zzv4pc5bytjf.rest^
 ||hjzfncxfojt.com^
@@ -159822,6 +159842,7 @@ dlsdk.appsflyer.com^
 ||isariabong.qpon^
 ||isawthenews.com^
 ||isazoxyeshin.com^
+||isbcnxwhogfqj.site^
 ||isbdgundjlqjy.site^
 ||isboost.co.jp^
 ||ischarmusicotarn.cfd^
@@ -160487,6 +160508,7 @@ dlsdk.appsflyer.com^
 ||jfzcoyulqblry.space^
 ||jfzgxkkgnpilo.online^
 ||jfzobolqyt.com^
+||jfzzoysbkgbyb.space^
 ||jg43iqqd.xyz^
 ||jgafrwlycdgtv.site^
 ||jgaxcxbbdbsuy.space^
@@ -163180,6 +163202,7 @@ dlsdk.appsflyer.com^
 ||libsunakite.cfd^
 ||libtl.com^
 ||licfmjuqoatiz.website^
+||licuplhrpbvsc.online^
 ||lidburger.com^
 ||lidtcctobkneu.website^
 ||liduvxoyivocr.space^
@@ -167052,6 +167075,7 @@ dlsdk.appsflyer.com^
 ||nqn7la7.de^
 ||nqnugcetgswly.online^
 ||nqoahhrkxtvsp.website^
+||nqonxwnnbnegi.site^
 ||nqoqrotklafsb.space^
 ||nqqqnyyceaypa.online^
 ||nqrmfxfrclxyx.space^
@@ -168278,6 +168302,7 @@ dlsdk.appsflyer.com^
 ||oojujwhcatqfq.site^
 ||oojwuhhcdhvwb.space^
 ||ooktgltucmhnf.site^
+||oolchymeuypvs.space^
 ||oolongmatlow.com^
 ||oolqjvvrxrlqt.website^
 ||oomaugnaps.net^
@@ -169278,6 +169303,7 @@ dlsdk.appsflyer.com^
 ||patacajabia.com^
 ||patekral.cfd^
 ||patencyviddhal.com^
+||pateraacaleph.com^
 ||paternitypassengersift.com^
 ||patesihobbet.com^
 ||patesizink.cfd^
@@ -170069,6 +170095,7 @@ dlsdk.appsflyer.com^
 ||pjxzzuqucxsdg.site^
 ||pjyibsavpisod.space^
 ||pjytestjhxkuc.site^
+||pk8uvtbyilohjvb68.rest^
 ||pk910324e.com^
 ||pkbknfzpmzutw.space^
 ||pkcdyenajogbh.space^
@@ -171341,6 +171368,7 @@ dlsdk.appsflyer.com^
 ||pvuznrtadztxu.space^
 ||pvvdfvwyytmpi.com^
 ||pvvkigebunabd.site^
+||pvvyagnkdzmjc.site^
 ||pvwranjflcsmj.online^
 ||pvyaezptceaba.website^
 ||pvzesryoifiit.online^
@@ -171394,6 +171422,7 @@ dlsdk.appsflyer.com^
 ||pxnzwgdyvcaqd.online^
 ||pxoceymjcvkzc.com^
 ||pxointr.com^
+||pxokckpyttxdc.website^
 ||pxokvikszztpf.online^
 ||pxp9.com^
 ||pxpmnthwmqzcf.site^
@@ -173106,6 +173135,7 @@ dlsdk.appsflyer.com^
 ||reshipscopolar.qpon^
 ||reshoestimo.cyou^
 ||reshootsoget.rest^
+||reshowsstoopshosiers.cyou^
 ||reshutgobio.com^
 ||resideour.com^
 ||resideyawney.qpon^
@@ -176598,6 +176628,7 @@ dlsdk.appsflyer.com^
 ||stelaewhittaw.com^
 ||stella-nova.click^
 ||stemboastfulrattle.com^
+||stemletlikenedimbalm.cyou^
 ||stemmiqwycap.in^
 ||stenogrelodge.qpon^
 ||stenozpanawoc.website^
@@ -178654,6 +178685,7 @@ dlsdk.appsflyer.com^
 ||tradeadexchange.com^
 ||traditionalboycottflung.com^
 ||traditionblindness.com^
+||traesryjrwjpl.online^
 ||traffdaq.com^
 ||traffective.cloud^
 ||traffic.club^
@@ -180857,8 +180889,10 @@ dlsdk.appsflyer.com^
 ||vbmxorkseftlr.online^
 ||vbnji2n837hiogntp6t.cfd^
 ||vbnritbsiqqar.online^
+||vbputwkixmbhw.space^
 ||vbrwcskfihyeg.site^
 ||vbsrpojnzuktp.online^
+||vbtiorreimfsp.space^
 ||vbtrax.com^
 ||vbtshsllbrftg.space^
 ||vbtwegnwgvhpr.site^
@@ -182212,6 +182246,7 @@ dlsdk.appsflyer.com^
 ||wdgqejreywujj.online^
 ||wdgqhgmczfdrb.website^
 ||wdhmuogajihlw.site^
+||wdikfhmelxuto.com^
 ||wdiylvapyzygy.website^
 ||wdjfssxeirdoa.space^
 ||wdjpyrldiqgwe.online^
@@ -182589,6 +182624,7 @@ dlsdk.appsflyer.com^
 ||wickedsetup.com^
 ||wickiupacidify.qpon^
 ||wicktilled.cyou^
+||wiclutbci.in^
 ||wicmdokqlpdso.space^
 ||wicquokgawd.com^
 ||widcxrmwusqhe.online^
@@ -183019,6 +183055,7 @@ dlsdk.appsflyer.com^
 ||worrelfunis.rest^
 ||worried-advantage.com^
 ||worrisomegold.com^
+||worrisomepractice.com^
 ||worrycuriositymafia.com^
 ||worryephodszetas.cyou^
 ||worse-industry.pro^
@@ -183812,6 +183849,7 @@ dlsdk.appsflyer.com^
 ||xjssvmqlyreua.space^
 ||xjuasynfqqqcz.site^
 ||xjuoopnalaycv.site^
+||xjvucoorsbmrw.site^
 ||xjvuluvmtluxt.online^
 ||xjwkmuaaleotc.space^
 ||xjwtaasbbrhyv.site^
@@ -185117,6 +185155,7 @@ dlsdk.appsflyer.com^
 ||ysmdgkfncqxko.online^
 ||ysmzgkqchwtkf.online^
 ||ysoarfptqslwc.website^
+||yswkllfhkyhih.site^
 ||yswrwlzzbhqjs.site^
 ||ysxbgquecngah.site^
 ||ytccvtdtsfocf.online^
