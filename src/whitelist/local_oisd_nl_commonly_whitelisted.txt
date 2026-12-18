@@ -1,5 +1,5 @@
 # Source: https://discourse.pi-hole.net/t/commonly-whitelisted-domains/212
-# Updated: 2026-12-17T02:03:52+00:00
+# Updated: 2026-12-18T02:04:33+00:00
 
 106c06cd218b007d-b1e8a1331f68446599e96a4b46a050f5.ams.plex.services
 79423.analytics.edgekey.net
@@ -102,7 +102,6 @@ geo-prod.do.dsp.mp.microsoft.com
 gfwsl.geforce.com
 giphy-proxy-production.whispersystems.org
 google-analytics.com
-googleapis.com
 googleapis.l.google.com
 graph.facebook.com
 gravatar.com
@@ -239,6 +238,7 @@ weeklyad.target.com
 weeklyad.target.com.edgesuite.net
 whispersystems-textsecure-attachments.s3-accelerate.amazonaws.com
 widget-cdn.rpxnow.com
+www.googleapis.com
 xbox.ipv6.microsoft.com
 xboxexperiencesprod.experimentation.xboxlive.com
 xboxlive.com
