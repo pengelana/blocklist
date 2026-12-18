@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 17 Dec 2026 07:18 UTC
-# Version: 2026.1217.0718.49
+# Last modified: 18 Dec 2026 07:20 UTC
+# Version: 2026.1218.0720.38
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1847
+# Number of entries: 1845
 #
 1-aclk.net
 1aurl.io
@@ -560,6 +560,7 @@ open.convertkit-mail4.com
 24b80035.open.convertkit-mail4.com
 364e31b5.open.convertkit-mail4.com
 51ce15f1.open.convertkit-mail4.com
+59b90e10.open.convertkit-mail4.com
 6198ed19.open.convertkit-mail4.com
 788d5701.open.convertkit-mail4.com
 8419577a.open.convertkit-mail4.com
@@ -821,7 +822,6 @@ image.s10.exacttarget.com
 mc.s10.exacttarget.com
 members.s10.exacttarget.com
 pub.s10.exacttarget.com
-reply.s10.exacttarget.com
 virt.s10.exacttarget.com
 click.virt.s10.exacttarget.com
 pages.virt.s10.exacttarget.com
@@ -925,7 +925,6 @@ cl.exct.net
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
-cl.s13.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
 cl.s6.exct.net
@@ -1121,6 +1120,7 @@ group0.sites.hscoscdn-na2.net
 242255106.group0.sites.hscoscdn-na2.net
 245807992.group0.sites.hscoscdn-na2.net
 246820792.group0.sites.hscoscdn-na2.net
+sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 group0.sites.hscoscdn00.net
 group1.sites.hscoscdn00.net
@@ -1352,7 +1352,6 @@ mkto-ab240112.com
 mkto-ab250115.com
 mkto-ab250167.com
 mkto-ab300154.com
-mkto-ab350042.com
 mkto-ab390033.com
 mkto-ab410098.com
 mkto-ab420198.com
@@ -1362,7 +1361,6 @@ mkto-ab440026.com
 mkto-ab440036.com
 mkto-ab450015.com
 mkto-ab460165.com
-mkto-ab530057.com
 mkto-ab550140.com
 mkto-ab550184.com
 mkto-ab560068.com
@@ -1408,7 +1406,6 @@ mkto-sj070214.com
 mkto-sj080251.com
 mkto-sj090132.com
 mkto-sj130243.com
-mkto-sj140007.com
 mkto-sj170174.com
 mkto-sj180011.com
 mkto-sj200201.com
@@ -1416,6 +1413,7 @@ mkto-sj210057.com
 mkto-sj210111.com
 mkto-sj210170.com
 mkto-sj240021.com
+mkto-sj250062.com
 mkto-sj270080.com
 mkto-sj290040.com
 mkto-sj290167.com
@@ -1445,7 +1443,7 @@ api-03.moengage.com
 api-04.moengage.com
 moe-16ag.api-04.moengage.com
 moe-4rqr.api-04.moengage.com
-moe-j58s.api-04.moengage.com
+bapi-01.moengage.com
 bapi-02.moengage.com
 mayflower.bapi-02.moengage.com
 meet5.bapi-02.moengage.com
