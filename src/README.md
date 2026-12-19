@@ -11,7 +11,7 @@
 [ OK ]   298,178 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   228,529 src/blacklist/Cats-Team_dns.txt
-[ OK ]   812,633 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   813,497 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -77,7 +77,7 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,648 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    50,430 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,431 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   262,586 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,118 src/blacklist/someonewhocares_hosts.txt
@@ -495,7 +495,7 @@
 [ OK ]         4 src/blacklist/stamparm/malware/android_repane.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_residentbat.txt
 [ OK ]        47 src/blacklist/stamparm/malware/android_riltok.txt
-[ OK ]    25,249 src/blacklist/stamparm/malware/android_roamingmantis.txt
+[ OK ]    25,297 src/blacklist/stamparm/malware/android_roamingmantis.txt
 [ OK ]        12 src/blacklist/stamparm/malware/android_rocinante.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_roidsec.txt
 [ OK ]        19 src/blacklist/stamparm/malware/android_rokarolla.txt
@@ -898,7 +898,7 @@
 [ OK ]       206 src/blacklist/stamparm/malware/apt_unc5976.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_unc6293.txt
 [ OK ]     7,685 src/blacklist/stamparm/malware/apt_unc6353.txt
-[ OK ]    61,618 src/blacklist/stamparm/malware/apt_unc6691-1.txt
+[ OK ]    61,630 src/blacklist/stamparm/malware/apt_unc6691-1.txt
 [ OK ]     8,590 src/blacklist/stamparm/malware/apt_unc6691.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_unc6692.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_unc961.txt
@@ -3410,23 +3410,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 11,124,570
-Filter Duplicates   : 8,770,661
-External Whitelist  : 8,430,758
-Filter Whitelist    : 8,430,675
-Import Blacklist    : 8,431,380
-Compressed          : 7,666,727
+Total Blacklist     : 11,125,495
+Filter Duplicates   : 8,771,336
+External Whitelist  : 8,431,433
+Filter Whitelist    : 8,431,349
+Import Blacklist    : 8,432,054
+Compressed          : 7,667,253
 
    LENGTH     COUNT
-        2 6,179,976
-        3   997,828
-        4   426,015
-        5    48,719
-        6     6,602
-        7     2,474
-        8     1,379
-        9     2,801
-       10       806
+        2 6,180,398
+        3   997,915
+        4   426,116
+        5    48,666
+        6     6,593
+        7     2,456
+        8     1,371
+        9     2,806
+       10       805
        11        12
        12         5
        13        92
@@ -3437,7 +3437,7 @@ Compressed          : 7,666,727
        18         9
        19         3
 
-Total Blocklist     : 7,666,727
+Total Blocklist     : 7,667,253
 
 ~~~
 
