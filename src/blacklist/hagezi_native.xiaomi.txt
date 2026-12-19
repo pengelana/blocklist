@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 11 Dec 2026 22:19 UTC
-# Version: 2026.1211.2219.00
+# Last modified: 19 Dec 2026 17:58 UTC
+# Version: 2026.1219.1758.58
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 500
+# Number of entries: 506
 #
 traffic-media.co.uk
 www.traffic-media.co.uk
@@ -104,6 +104,12 @@ za.tv.global.mi.com
 a.hl.mi.com
 idm.iot.mi.com
 api.jr.mi.com
+nr.mi.com
+atlas.nr.mi.com
+eu-atlas.nr.mi.com
+in-atlas.nr.mi.com
+ru-atlas.nr.mi.com
+sg-atlas.nr.mi.com
 pandora.mi.com
 adx.tv.mi.com
 h5.tv.mi.com
