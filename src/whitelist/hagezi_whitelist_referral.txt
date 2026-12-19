@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 18 Dec 2026 07:20 UTC
-# Version: 2026.1218.0720.38
+# Last modified: 19 Dec 2026 07:21 UTC
+# Version: 2026.1219.0721.25
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1845
+# Number of entries: 1843
 #
 1-aclk.net
 1aurl.io
@@ -158,7 +158,6 @@ aax-events-cell02-cf.us-east.3px.axp.amazon-adsystem.com
 aax-events-cell01-cf.us-west.3px.axp.amazon-adsystem.com
 aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com
 aax-events-pdns-wt.us-west.3px.axp.amazon-adsystem.com
-aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell02-cf.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell02-wt.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell01.eu-west.aps.axp.amazon-adsystem.com
@@ -822,6 +821,7 @@ image.s10.exacttarget.com
 mc.s10.exacttarget.com
 members.s10.exacttarget.com
 pub.s10.exacttarget.com
+reply.s10.exacttarget.com
 virt.s10.exacttarget.com
 click.virt.s10.exacttarget.com
 pages.virt.s10.exacttarget.com
@@ -925,17 +925,17 @@ cl.exct.net
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
+cl.s13.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
 cl.s6.exct.net
 cl.s7.exct.net
 click.e.usa.experian.com
+alx-cdn.exponea.com
 cdn.exponea.com
 dgl-cdn.exponea.com
-cdn.e-pfg.exponea.com
 els-cdn.exponea.com
 cdn.eu1.exponea.com
-cdn.ftspecialist.exponea.com
 hpt-cdn.exponea.com
 khb-cdn.exponea.com
 cdn.mie.exponea.com
@@ -1099,6 +1099,7 @@ group0.sites.hscoscdn-eu1.net
 146351148.group0.sites.hscoscdn-eu1.net
 146447957.group0.sites.hscoscdn-eu1.net
 146514334.group0.sites.hscoscdn-eu1.net
+147054965.group0.sites.hscoscdn-eu1.net
 147239819.group0.sites.hscoscdn-eu1.net
 147400866.group0.sites.hscoscdn-eu1.net
 147450528.group0.sites.hscoscdn-eu1.net
@@ -1121,6 +1122,7 @@ group0.sites.hscoscdn-na2.net
 245807992.group0.sites.hscoscdn-na2.net
 246820792.group0.sites.hscoscdn-na2.net
 sites.hscoscdn-na3.net
+group0.sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 group0.sites.hscoscdn00.net
 group1.sites.hscoscdn00.net
@@ -1370,7 +1372,6 @@ mkto-ab580004.com
 mkto-ab630042.com
 mkto-ab680085.com
 mkto-ab690132.com
-mkto-abm0229.com
 mkto-cs0007.com
 mkto-d0071.com
 mkto-h0163.com
@@ -1413,7 +1414,6 @@ mkto-sj210057.com
 mkto-sj210111.com
 mkto-sj210170.com
 mkto-sj240021.com
-mkto-sj250062.com
 mkto-sj270080.com
 mkto-sj290040.com
 mkto-sj290167.com
@@ -1518,7 +1518,6 @@ telefork.app1f.outreach.io
 app2a.outreach.io
 telefork.app2a.outreach.io
 app2c.outreach.io
-telefork.app2c.outreach.io
 app1a.gateway.portal.outreach.io
 app1c.gateway.portal.outreach.io
 app1e.gateway.portal.outreach.io
@@ -1728,7 +1727,6 @@ data.email.tangerine.ca
 click.taobao.com
 s.click.taobao.com
 ud.click.taobao.com
-click.simba.taobao.com
 click.world.taobao.com
 tapfiliate.com
 tapper.ai
