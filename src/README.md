@@ -11,7 +11,6 @@
 [ OK ]   298,178 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   228,529 src/blacklist/Cats-Team_dns.txt
-[ OK ]   813,497 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -70,7 +69,7 @@
 [ OK ]     1,633 src/blacklist/marco-acorte_antispam-it.txt
 [ OK ]     2,355 src/blacklist/matomo_org_spammers.txt
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
-[ OK ]    69,408 src/blacklist/oisd_small.txt
+[ OK ]    69,409 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
 [ OK ]   150,795 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
@@ -429,7 +428,7 @@
 [ OK ]     5,635 src/blacklist/stamparm/malware/android_hydra.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_ibanking.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_iconosys.txt
-[ OK ]     4,968 src/blacklist/stamparm/malware/android_joker.txt
+[ OK ]     4,974 src/blacklist/stamparm/malware/android_joker.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_jsmshider.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_kbuster.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_kemoge.txt
@@ -653,7 +652,7 @@
 [ OK ]       519 src/blacklist/stamparm/malware/apt_dnspionage.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_docless.txt
 [ OK ]        23 src/blacklist/stamparm/malware/apt_domestickitten.txt
-[ OK ]       940 src/blacklist/stamparm/malware/apt_donot.txt
+[ OK ]       943 src/blacklist/stamparm/malware/apt_donot.txt
 [ OK ]        10 src/blacklist/stamparm/malware/apt_downex.txt
 [ OK ]        14 src/blacklist/stamparm/malware/apt_dragonok.txt
 [ OK ]         4 src/blacklist/stamparm/malware/apt_driftingcloud.txt
@@ -753,7 +752,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/apt_motorbeacon.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_moustachedbouncer.txt
 [ OK ]        66 src/blacklist/stamparm/malware/apt_mudcarp.txt
-[ OK ]    36,517 src/blacklist/stamparm/malware/apt_muddywater.txt
+[ OK ]    36,523 src/blacklist/stamparm/malware/apt_muddywater.txt
 [ OK ]         4 src/blacklist/stamparm/malware/apt_murenshark.txt
 [ OK ]       315 src/blacklist/stamparm/malware/apt_mustangpanda.txt
 [ OK ]        64 src/blacklist/stamparm/malware/apt_naikon.txt
@@ -3410,34 +3409,30 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 11,125,495
-Filter Duplicates   : 8,771,336
-External Whitelist  : 8,431,433
-Filter Whitelist    : 8,431,349
-Import Blacklist    : 8,432,054
-Compressed          : 7,667,253
+Total Blacklist     : 10,312,014
+Filter Duplicates   : 8,449,041
+External Whitelist  : 8,111,622
+Filter Whitelist    : 8,111,541
+Import Blacklist    : 8,112,247
+Compressed          : 7,382,336
 
    LENGTH     COUNT
-        2 6,180,398
-        3   997,915
-        4   426,116
-        5    48,666
-        6     6,593
-        7     2,456
-        8     1,371
-        9     2,806
-       10       805
-       11        12
-       12         5
-       13        92
-       14         1
+        2 6,063,779
+        3   868,949
+        4   398,906
+        5    44,960
+        6     4,464
+        7       924
+        8       172
+        9        91
+       10        79
+       11         6
+       12         3
        15         1
-       16         3
        17         1
-       18         9
-       19         3
+       18         1
 
-Total Blocklist     : 7,667,253
+Total Blocklist     : 7,382,336
 
 ~~~
 
