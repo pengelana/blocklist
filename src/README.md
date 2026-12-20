@@ -76,7 +76,7 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,648 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    50,683 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,651 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   192,590 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,118 src/blacklist/someonewhocares_hosts.txt
@@ -3410,19 +3410,19 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,272,967
-Filter Duplicates   : 8,404,803
-External Whitelist  : 8,067,845
-Filter Whitelist    : 8,067,764
-Import Blacklist    : 8,068,470
-Compressed          : 7,328,861
+Total Blacklist     : 10,272,935
+Filter Duplicates   : 8,404,805
+External Whitelist  : 8,067,847
+Filter Whitelist    : 8,067,765
+Import Blacklist    : 8,068,471
+Compressed          : 7,328,862
 
    LENGTH     COUNT
         2 6,010,249
         3   868,935
         4   398,941
         5    44,987
-        6     4,471
+        6     4,472
         7       924
         8       173
         9        90
@@ -3433,7 +3433,7 @@ Compressed          : 7,328,861
        17         1
        18         1
 
-Total Blocklist     : 7,328,861
+Total Blocklist     : 7,328,862
 
 ~~~
 
