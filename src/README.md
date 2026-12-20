@@ -14,7 +14,7 @@
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
-[ OK ]    54,998 src/blacklist/KADhosts.txt
+[ OK ]    54,848 src/blacklist/KADhosts.txt
 [ OK ]     1,621 src/blacklist/LanikSJ_getadmiral-domains.txt.txt
 [ OK ]         2 src/blacklist/LanikSJ_popads-domains.txt
 [ OK ]     1,479 src/blacklist/MajkiIT_polish-pihole-filters_hostfile.txt
@@ -33,7 +33,7 @@
 [ OK ]     2,148 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   206,847 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   206,871 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,662 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -62,8 +62,8 @@
 [ OK ]       399 src/blacklist/jameswt_t.txt
 [ OK ]     3,847 src/blacklist/judol_t.txt
 [ OK ]     1,150 src/blacklist/lassekongo83_Frellwits-Swedish-Hosts-File.txt
-[ OK ]       645 src/blacklist/malware-filter_urlhaus-filter-hosts-online.txt
-[ OK ]    15,559 src/blacklist/malware_filter_phishing-filter-hosts.txt
+[ OK ]       653 src/blacklist/malware-filter_urlhaus-filter-hosts-online.txt
+[ OK ]    15,574 src/blacklist/malware_filter_phishing-filter-hosts.txt
 [ OK ]         6 src/blacklist/malwarebytes_t.txt
 [ OK ]        89 src/blacklist/malwarhunterteam_t.txt
 [ OK ]     1,633 src/blacklist/marco-acorte_antispam-it.txt
@@ -71,12 +71,12 @@
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
 [ OK ]    69,515 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   150,126 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   149,624 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,648 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    50,633 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,724 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   499,262 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,118 src/blacklist/someonewhocares_hosts.txt
@@ -3410,19 +3410,19 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,583,382
-Filter Duplicates   : 8,713,766
-External Whitelist  : 8,376,936
-Filter Whitelist    : 8,376,855
-Import Blacklist    : 8,377,561
-Compressed          : 7,637,622
+Total Blacklist     : 10,582,868
+Filter Duplicates   : 8,713,657
+External Whitelist  : 8,376,878
+Filter Whitelist    : 8,376,797
+Import Blacklist    : 8,377,503
+Compressed          : 7,637,722
 
    LENGTH     COUNT
-        2 6,311,792
-        3   876,087
-        4   399,017
+        2 6,311,857
+        3   876,106
+        4   399,031
         5    44,980
-        6     4,465
+        6     4,467
         7       925
         8       174
         9        91
@@ -3433,7 +3433,7 @@ Compressed          : 7,637,622
        17         1
        18         1
 
-Total Blocklist     : 7,637,622
+Total Blocklist     : 7,637,722
 
 ~~~
 
