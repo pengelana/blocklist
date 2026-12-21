@@ -6,15 +6,16 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 20 Dec 2026 19:17 UTC
-# Version: 2026.1220.1917.13
+# Last modified: 21 Dec 2026 08:02 UTC
+# Version: 2026.1221.0802.18
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 3995
+# Number of entries: 4012
 #
 ss.0001.xyz
 003153.xyz
 ns.00dani.me
 dns.010812.xyz
+adguard.0325.ru
 adg.041312.xyz
 cc.075555.xyz
 dns.080590.xyz
@@ -108,6 +109,7 @@ dns.3dcapitaltrust.net
 adg.3k.work
 dns.3wv.de
 dns.4-the.win
+contact.40spb.uk
 doh.42l.fr
 as-1.tyo.jp.a.443.mx
 ns1.4netguides.org
@@ -313,6 +315,7 @@ resolvers-cn.httpdns.aliyuncs.com
 httpdns-api.aliyuncs.com
 httpdns-sc.aliyuncs.com
 aliyunhttpdns.com
+dns.alkhateb.de
 alleesph.online
 dns.alloxr.info
 micro.alloxr.info
@@ -1035,6 +1038,7 @@ vm.delfini.online
 delgombe.be
 dns.deltain.ru
 adg.delton.site
+adg-s1.delton.site
 adg-s2.delton.site
 adg-s3.delton.site
 dns.demon-inc.tw
@@ -1045,6 +1049,7 @@ adguard.lege.despagne.net
 adguard.rennes.despagne.net
 adguard.dessoi.cloud
 doh-primary-pool.detoxifypornblocker.com
+dns.deuzenne.net
 dns.dev-umbrellagov.com
 adguard.devel.win
 adguard.ext.devkon.org
@@ -1478,6 +1483,7 @@ rexdns.duckdns.org
 rsanchez88.duckdns.org
 sabeendns.duckdns.org
 salvadoserver.duckdns.org
+secdnsencr.duckdns.org
 site-2.duckdns.org
 site-3.duckdns.org
 soporte-premium.duckdns.org
@@ -1492,6 +1498,7 @@ tungdnsne.duckdns.org
 tupah421.duckdns.org
 uhomelab.duckdns.org
 unixfox.duckdns.org
+vasya-dns.duckdns.org
 vdskn.duckdns.org
 wanttolearndns3.duckdns.org
 wired-guardian.duckdns.org
@@ -1729,6 +1736,7 @@ fr37c1.ovh
 memos.fr37c1.ovh
 pigallery2.fr37c1.ovh
 dns.family.fraiss.at
+adguard.fraiss-kollmanitsch.at
 resolver.frank-ruan.com
 wandana.franklinfamily.au
 agent.frankutils.xyz
@@ -2315,6 +2323,7 @@ dns2.klcd.eu
 rally.kllevr.com
 adguard.kngnet.de
 knight1.de
+nd.knnomsk.ru
 dns.knyfie.com
 ko-18948-tr.xyz
 dns.kobo.dev
@@ -2440,6 +2449,7 @@ n5.lsasss.com
 dns.lsho.top
 lslnyjq.uk
 dns1.luan.contact
+adguard.lubchenkoys.ru
 adguard.lucarius.nl
 dns.luismm2311.com
 doh.lujiacai.top
@@ -2499,6 +2509,7 @@ home.marcrnt.de
 ag.marschi.de
 dns.marschi.de
 ddns.martinmore.online
+adblock.mask.ad
 extra.mask.ad
 standard.mask.ad
 doh.maskab.com
@@ -2710,6 +2721,9 @@ najiakeji.top
 dns.nako.kr
 chungocoai.name.vn
 www.chungocoai.name.vn
+adg1.minhtuan.name.vn
+p30.adg1.minhtuan.name.vn
+s10.adg1.minhtuan.name.vn
 adguard.quydang.name.vn
 dns.narl.app
 dns.nas-server.ru
@@ -3231,6 +3245,7 @@ dns.rgnv.dev
 dns.rhscz.eu
 dns1.rhscz.eu
 dns2.rhscz.eu
+dns.rhz.bid
 adguard.richardapplegate.io
 richardo.net
 www.richardo.net
@@ -3350,6 +3365,8 @@ korridor.semia-infra.net
 adguard.senthil.us
 forzalaquila.servebeer.com
 privatnas.servebeer.com
+dns-filter.serverforge.org
+dns-filter.fmt-2.serverforge.org
 doh.serverhost.no
 adguard.servernation.xyz
 node9.servernode.store
