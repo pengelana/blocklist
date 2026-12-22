@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 21 Dec 2026 14:37 UTC
-# Version: 2026.1221.1437.14
+# Last modified: 22 Dec 2026 07:20 UTC
+# Version: 2026.1222.0720.17
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1829
+# Number of entries: 1850
 #
 1-aclk.net
 1aurl.io
@@ -332,6 +332,7 @@ seu2.cleverreach.com
 138657.seu2.cleverreach.com
 139093.seu2.cleverreach.com
 139803.seu2.cleverreach.com
+140539.seu2.cleverreach.com
 141266.seu2.cleverreach.com
 144412.seu2.cleverreach.com
 144533.seu2.cleverreach.com
@@ -351,6 +352,7 @@ seu2.cleverreach.com
 198265.seu2.cleverreach.com
 201830.seu2.cleverreach.com
 209755.seu2.cleverreach.com
+218669.seu2.cleverreach.com
 219699.seu2.cleverreach.com
 222270.seu2.cleverreach.com
 223014.seu2.cleverreach.com
@@ -749,7 +751,6 @@ suite59.emarsys.net
 suite6.emarsys.net
 suite60.emarsys.net
 suite63.emarsys.net
-suite67-cf.emarsys.net
 suite7.emarsys.net
 suite7-cf.emarsys.net
 suite8.emarsys.net
@@ -820,6 +821,7 @@ bounce.s10.exacttarget.com
 click.s10.exacttarget.com
 image.s10.exacttarget.com
 mc.s10.exacttarget.com
+members.s10.exacttarget.com
 pub.s10.exacttarget.com
 virt.s10.exacttarget.com
 click.virt.s10.exacttarget.com
@@ -828,6 +830,7 @@ view.virt.s10.exacttarget.com
 s11.exacttarget.com
 bounce.s11.exacttarget.com
 mc.s11.exacttarget.com
+members.s11.exacttarget.com
 pub.s11.exacttarget.com
 virt.s11.exacttarget.com
 click.virt.s11.exacttarget.com
@@ -837,6 +840,7 @@ s12.exacttarget.com
 bounce.s12.exacttarget.com
 click.s12.exacttarget.com
 mc.s12.exacttarget.com
+members.s12.exacttarget.com
 pages.s12.exacttarget.com
 pub.s12.exacttarget.com
 view.s12.exacttarget.com
@@ -845,6 +849,7 @@ click.virt.s12.exacttarget.com
 pages.virt.s12.exacttarget.com
 view.virt.s12.exacttarget.com
 s13.exacttarget.com
+bounce.s13.exacttarget.com
 click.s13.exacttarget.com
 mc.s13.exacttarget.com
 pages.s13.exacttarget.com
@@ -872,6 +877,7 @@ s50.exacttarget.com
 bounce.s50.exacttarget.com
 click.s50.exacttarget.com
 mc.s50.exacttarget.com
+members.s50.exacttarget.com
 pub.s50.exacttarget.com
 virt.s50.exacttarget.com
 click.virt.s50.exacttarget.com
@@ -896,6 +902,8 @@ click.virt.s6.exacttarget.com
 pages.virt.s6.exacttarget.com
 view.virt.s6.exacttarget.com
 s7.exacttarget.com
+bounce.s7.exacttarget.com
+image.s7.exacttarget.com
 inbound.s7.exacttarget.com
 inbound-reply.s7.exacttarget.com
 mc.s7.exacttarget.com
@@ -918,11 +926,11 @@ cl.exct.net
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
+cl.s13.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
 cl.s6.exct.net
 cl.s7.exct.net
-click.idprotect.experian.com
 click.e.usa.experian.com
 alx-cdn.exponea.com
 cdn.exponea.com
@@ -1182,7 +1190,9 @@ hubspotlinks.com
 c.hubz.pl
 ssl.hurra.com
 imp.i104546.net
+imp.i116503.net
 imp.i154272.net
+imp.i215020.net
 imp.i254217.net
 imp.i305175.net
 imp.i319830.net
@@ -1354,6 +1364,7 @@ mkto-ab440026.com
 mkto-ab440036.com
 mkto-ab450015.com
 mkto-ab460165.com
+mkto-ab550140.com
 mkto-ab550184.com
 mkto-ab560068.com
 mkto-ab570052.com
@@ -1362,6 +1373,7 @@ mkto-ab580004.com
 mkto-ab630042.com
 mkto-ab680085.com
 mkto-ab690132.com
+mkto-abm0229.com
 mkto-cs0007.com
 mkto-d0071.com
 mkto-h0163.com
@@ -1435,6 +1447,7 @@ api-03.moengage.com
 api-04.moengage.com
 moe-16ag.api-04.moengage.com
 moe-4rqr.api-04.moengage.com
+bapi-01.moengage.com
 bapi-02.moengage.com
 mayflower.bapi-02.moengage.com
 meet5.bapi-02.moengage.com
@@ -1499,15 +1512,22 @@ onenetworkdirect.net
 openinapp.link
 opticksprotection.com
 l.ouest-france.fr
+app1a.outreach.io
+telefork.app1a.outreach.io
 app1c.outreach.io
 telefork.app1c.outreach.io
 app1e.outreach.io
 telefork.app1e.outreach.io
+app1f.outreach.io
+telefork.app1f.outreach.io
 app2a.outreach.io
 telefork.app2a.outreach.io
+app2c.outreach.io
+telefork.app2c.outreach.io
 app1a.gateway.portal.outreach.io
 app1c.gateway.portal.outreach.io
 app1e.gateway.portal.outreach.io
+app1f.gateway.portal.outreach.io
 app2a.gateway.portal.outreach.io
 app2c.gateway.portal.outreach.io
 ct.paidmediatrk.com
@@ -1713,6 +1733,7 @@ data.email.tangerine.ca
 click.taobao.com
 s.click.taobao.com
 ud.click.taobao.com
+click.simba.taobao.com
 click.world.taobao.com
 tapfiliate.com
 tapper.ai

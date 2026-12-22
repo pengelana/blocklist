@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 21 Dec 2026 23:16 UTC
-# Version: 2026.1221.2316.14
+# Last modified: 22 Dec 2026 07:59 UTC
+# Version: 2026.1222.0759.55
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4014
+# Number of entries: 4028
 #
 ss.0001.xyz
 003153.xyz
@@ -514,6 +514,7 @@ dns.bitservices.io
 adguard.bitteeinbyte.de
 dns.bitup.de
 dns-tls.bitwiseshift.net
+jp1.dns.biuwk.com
 sgp1.dns.biuwk.com
 ytta.localhostaddr.biz.id
 resolver.blackaeros.ru
@@ -1106,6 +1107,7 @@ dns.dns-heimdall.com
 dns.dns-over-https.com
 dns.dns-vanhuynh.click
 dns0.eu
+dns.dns214412.com
 pub.am.dns24.online
 doh.dns4all.eu
 doh64.dns4all.eu
@@ -1483,6 +1485,7 @@ rexdns.duckdns.org
 rsanchez88.duckdns.org
 sabeendns.duckdns.org
 salvadoserver.duckdns.org
+sanopen.duckdns.org
 secdnsencr.duckdns.org
 site-2.duckdns.org
 site-3.duckdns.org
@@ -1500,6 +1503,7 @@ uhomelab.duckdns.org
 unixfox.duckdns.org
 vasya-dns.duckdns.org
 vdskn.duckdns.org
+voxda-dns2.duckdns.org
 wanttolearndns3.duckdns.org
 wired-guardian.duckdns.org
 workcavestl.duckdns.org
@@ -1957,6 +1961,7 @@ home-server.store
 home34.su
 pi.homeanywhere.org
 isolacje.homeip.net
+ts-dns.homeip.net
 adguard01.homepeter.de
 dns.hopsken.com
 2wired.hopto.org
@@ -2416,6 +2421,7 @@ us.libost.xyz
 doh.libredns.gr
 dot.libredns.gr
 lifeisa.live
+nxs.likeoo.xyz
 dns.lildinosaur.com
 dns.lilith.cloud
 dns.limitlessas.no
@@ -2496,6 +2502,7 @@ malanser.ru
 dns.malanser.ru
 dns.malhuda.com
 dns.mandre.dev
+adguardhome.mangowreath.fun
 adguard.manmademagic.com
 dns.maolaohei.xyz
 dns.maomaovpn.com
@@ -2910,6 +2917,7 @@ dns.olpploiopkuyhiopsfrt.info
 dns.omada.cafe
 dns.omee4.ru
 one.one.one.one
+brazil.one-telecom.ru
 doh.onedns.net
 doh-pure.onedns.net
 adns.onlinetools.rocks
@@ -2989,6 +2997,7 @@ wg.pastorov.ru
 nas.patrick-antoine.fr
 dns.paxavemedia.com
 vps-ovh.pb2004.pl
+dns2.pc-assist.ru
 dns.pccoach.nl
 rpz-public-resolver1.rrdns.pch.net
 pdnssrvagh.online
@@ -3044,6 +3053,7 @@ pluton.plan9-dns.com
 hydra.plan9-ns1.com
 draco.plan9-ns2.com
 door.plasmadancer.ru
+dns.plasx.win
 secure-dns.pleumkungz.com
 thanos.pleumkungz.com
 dns.pleymor.com
@@ -3215,6 +3225,7 @@ www.rd-service.moscow
 adguard.rdekuyper.nl
 1.rdnls.ru
 hk.reaticle.com
+dns.redlinelabs.io
 dns.redroot.cc
 dns.redvau.lt
 cdn.refined.pro
@@ -3759,6 +3770,7 @@ ad.viet.date
 dns.vietdns.vn
 kids.vietdns.vn
 adsl.viettel.vn
+vihoma.name
 vik.ro
 adguard.vik.ro
 mail.vik.ro
@@ -3852,6 +3864,7 @@ wikimedia-dns.org
 wikimediadns.org
 dns-1.wil.cloud
 dns-2.wil.cloud
+adguard.wildvideozoo.com
 adguard.willhotard.com
 dns.wincservices.com
 tls.windyvale.net
@@ -3955,10 +3968,10 @@ com.you-seen.fr
 adguard.youler.com
 dns.youni.win
 your-dns.run
+fei.youtop.top
 yovbak.com
 ys4.de
 dus.ysbs.uk
-doh.yspv.ru
 dns.ytpom.ru
 dns2.ytpom.ru
 dns.yu.dev
@@ -4007,6 +4020,7 @@ dns.zky666.fun
 xyz2.zmjflow.com
 xyz3.zmjflow.com
 dns.zmobiletech.com
+dns2.zmobiletech.com
 dns.zombire.ru
 online.zotio.ru
 zougloub.eu
