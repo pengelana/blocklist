@@ -77,7 +77,6 @@
 # Reference: https://www.virustotal.com/gui/file/b19f1eb30638f1f4695fe0741a1ccdb8ce0aa78b6ea343b4799a64ca1f1b1971/detection
 # Reference: https://www.virustotal.com/gui/file/aea22bdf30f2b5ece1f867d4193ddbf48a5e8ebf812d9b7586db4aa54f1abf5d/detection
 
-http://146.190.48.229
 146.190.48.229:2323
 146.190.48.229:3939
 146.190.48.229:6963
@@ -118,10 +117,6 @@ http://146.190.48.229
 
 81.161.229.121:8080
 
-# Reference: https://twitter.com/drb_ra/status/1653109032226283543
-
-http://3.105.246.81
-
 # Reference: https://twitter.com/drb_ra/status/1653109056112844804
 
 13.41.55.238:443
@@ -137,10 +132,6 @@ http://3.105.246.81
 # Reference: https://twitter.com/drb_ra/status/1653109118775746580
 
 185.239.225.17:8443
-
-# Reference: https://twitter.com/drb_ra/status/1653109134575689752
-
-http://192.99.223.135
 
 # Reference: https://twitter.com/drb_ra/status/1653109137385873422
 
@@ -160,10 +151,6 @@ http://192.99.223.135
 85.209.135.74:443
 91.107.130.122:443
 stingray.gay
-
-# Reference: https://twitter.com/drb_ra/status/1653833821219856399
-
-http://13.246.26.24
 
 # Reference: https://twitter.com/drb_ra/status/1653833832926158864
 
@@ -203,14 +190,11 @@ http://13.246.26.24
 
 # Reference: https://twitter.com/MichalKoczwara/status/1655994573280116756
 
-http://51.68.148.55
-http://51.83.182.155
 51.83.182.155:443
 
 # Reference: https://twitter.com/drb_ra/status/1656008250775543808
 # Reference: https://twitter.com/drb_ra/status/1656008254307147783
 
-http://3.249.31.242
 3.249.31.242:443
 
 # Reference: https://twitter.com/drb_ra/status/1656008271600263190
@@ -261,10 +245,6 @@ http://3.249.31.242
 
 114.117.244.233:443
 
-# Reference: https://twitter.com/drb_ra/status/1656733250180481037
-
-http://165.22.21.249
-
 # Reference: https://twitter.com/drb_ra/status/1657095463651139605
 
 3.26.1.74:443
@@ -299,33 +279,6 @@ http://165.22.21.249
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/
 
-http://108.177.235.233
-http://128.199.207.220
-http://13.213.147.86
-http://13.246.26.24
-http://135.181.254.184
-http://142.93.45.33
-http://149.28.207.18
-http://165.22.21.249
-http://177.67.71.17
-http://188.191.106.251
-http://190.135.176.171
-http://192.99.223.135
-http://193.43.94.63
-http://194.4.51.90
-http://195.123.241.72
-http://20.109.45.183
-http://20.126.20.79
-http://3.105.246.81
-http://3.249.31.242
-http://3.85.21.250
-http://45.12.253.239
-http://5.188.87.39
-http://51.158.77.242
-http://64.227.130.238
-http://66.55.65.150
-http://74.207.237.246
-http://82.223.64.37
 100.26.241.235:445
 101.42.246.105:443
 101.42.246.105:4433
@@ -595,7 +548,6 @@ http://82.223.64.37
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-07-30)
 
-http://95.164.47.3
 13.39.237.2:443
 16.171.60.36:443
 45.81.34.65:11443
@@ -606,7 +558,6 @@ http://95.164.47.3
 139.99.66.96:443
 185.39.204.47:447
 64.227.79.229:10025
-http://146.70.145.212
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (#2023-08-01)
 
@@ -626,13 +577,11 @@ http://146.70.145.212
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-08-03)
 
-http://185.246.189.72
 109.106.255.148:8443
 109.106.255.148:40055
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-08-05)
 
-http://54.211.1.105
 151.236.216.137:443
 163.172.140.159:443
 206.189.143.81:443
@@ -652,10 +601,6 @@ mott54874.b-cdn.net
 54.238.83.76:3306
 54.238.83.76:443
 
-# Reference: https://threatfox.abuse.ch/ioc/1149181/
-
-http://85.206.172.192
-
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-08-09)
 
 13.48.45.227:443
@@ -664,8 +609,6 @@ http://85.206.172.192
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-08-11)
 
-http://146.190.29.203
-http://176.31.163.140
 106.55.228.192:8080
 13.214.204.113:443
 167.56.66.27:443
@@ -686,7 +629,6 @@ havoc718.ddns.net
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-08-16)
 
-http://52.88.128.181
 134.209.147.35:443
 185.158.248.34:443
 34.231.34.198:443
@@ -696,10 +638,6 @@ http://52.88.128.181
 81.161.229.45:443
 90.212.33.49:8443
 
-# Reference: https://threatfox.abuse.ch/ioc/1150423/
-
-http://34.231.34.198
-
 # Reference: https://threatfox.abuse.ch/ioc/1150556/
 
 64.227.130.114:443
@@ -707,10 +645,6 @@ http://34.231.34.198
 # Reference: https://threatfox.abuse.ch/ioc/1150868/
 
 52.76.227.205:443
-
-# Reference: https://threatfox.abuse.ch/ioc/1150887/
-
-http://77.91.68.133
 
 # Reference: https://twitter.com/drb_ra/status/1693334655540363746
 
@@ -734,17 +668,12 @@ http://77.91.68.133
 # Reference: https://search.censys.io/hosts/78.135.73.140
 # Reference: https://www.deepinstinct.com/blog/operation-rusty-flag-a-malicious-campaign-against-azerbaijanian-targets
 
-http://159.203.122.205
 38.47.107.170:8443
 77.91.68.133:443
 78.135.73.140:10443
 78.135.73.140:35667
 78.135.73.140:47878
 94.128.22.194:443
-
-# Reference: https://twitter.com/drb_ra/status/1694421398062506302
-
-http://47.100.30.74
 
 # Reference: https://twitter.com/drb_ra/status/1694965057107468557
 
@@ -756,14 +685,6 @@ http://47.100.30.74
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-09-01)
 
-http://100.25.164.220
-http://158.247.243.219
-http://164.215.103.105
-http://164.92.134.166
-http://2.56.10.6
-http://207.244.226.182
-http://34.100.240.82
-http://47.245.126.218
 100.25.164.220:443
 109.228.61.245:443
 109.63.232.77:443
@@ -790,19 +711,12 @@ http://47.245.126.218
 78.157.163.36:443
 94.131.112.139:443
 
-# Reference: https://twitter.com/drb_ra/status/1696958168209772953
-
-http://164.215.103.173
-
 # Reference: https://twitter.com/drb_ra/status/1696958171774877936
 
 164.215.103.173:443
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-09-06)
 
-http://159.223.205.33
-http://46.101.97.100
-http://73.196.213.146
 117.50.178.24:8088
 139.180.212.188:443
 167.172.86.3:443
@@ -830,8 +744,6 @@ http://73.196.213.146
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-09-12)
 
-http://165.232.151.90
-http://64.176.211.167
 168.100.10.213:443
 139.180.158.92:443
 139.180.158.92:7443
@@ -848,12 +760,6 @@ http://64.176.211.167
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-09-19)
 
-http://103.101.205.215
-http://164.90.162.240
-http://172.233.67.65
-http://3.215.181.98
-http://52.202.108.119
-http://52.194.222.149
 103.101.205.215:443
 124.156.167.196:4433
 128.199.88.129:443
@@ -876,8 +782,6 @@ http://52.194.222.149
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-09-21)
 
-http://172.105.139.42
-http://51.210.243.250
 101.33.116.17:10249
 16.171.237.4:443
 175.27.146.212:443
@@ -897,10 +801,6 @@ http://51.210.243.250
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-09-25)
 
-http://134.122.54.122
-http://164.215.103.86
-http://198.148.112.58
-http://47.96.174.148
 104.248.149.186:443
 146.190.67.179:443
 16.170.217.78:443
@@ -912,7 +812,6 @@ http://47.96.174.148
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-09-29)
 
-http://8.217.13.6
 101.99.91.224:443
 103.214.157.66:4443
 134.195.198.40:443
@@ -946,8 +845,6 @@ http://8.217.13.6
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-10-07)
 
-http://172.105.183.87
-http://172.105.190.170
 111.90.148.125:443
 178.128.111.190:443
 178.128.216.62:443
@@ -956,8 +853,6 @@ http://172.105.190.170
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-10-09)
 
-http://185.235.138.63
-http://54.146.112.196
 139.180.195.227:443
 51.142.94.204:443
 98.66.139.133:8443
@@ -1035,7 +930,6 @@ yinksoft-update.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-10-13)
 
-http://163.172.234.31
 16.171.65.50:443
 163.172.234.31:443
 164.92.168.80:443
@@ -1051,7 +945,6 @@ wapprod.stellantis-service.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-10-16)
 
-http://194.180.49.251
 104.233.140.137:8088
 16.171.54.181:8443
 164.92.168.80:40056
@@ -1063,9 +956,6 @@ search-online.workers.dev
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-10-19)
 
-http://172.233.192.25
-http://216.128.180.160
-http://95.92.201.169
 13.53.84.163:443
 130.51.20.136:5900
 134.195.198.40:40056
@@ -1101,7 +991,6 @@ vip.cesig8.online
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-10-25)
 
-http://66.219.103.8
 141.105.71.141:443
 157.230.124.53:443
 158.160.74.251:8443
@@ -1132,8 +1021,6 @@ wapprod.stellantis-invite.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-10-29)
 
-http://146.70.79.19
-http://83.212.96.62
 136.243.185.107:443
 139.84.144.181:443
 161.142.78.158:8080
@@ -1173,11 +1060,6 @@ apix.mircofots.online
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-11-04)
 
-http://172.208.90.130
-http://176.126.113.164
-http://212.71.238.198
-http://40.76.55.180
-http://8.208.95.78
 128.140.47.106:443
 13.215.191.59:4444
 139.28.36.5:443
@@ -1265,7 +1147,6 @@ pusd.fi
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-11-25)
 
-http://172.208.97.188
 104.237.11.5:443
 172.105.66.217:23966
 198.176.59.64:443
@@ -1283,14 +1164,6 @@ vpn-eu.dsikw.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-12-03)
 
-http://13.42.17.180
-http://167.71.38.111
-http://172.191.67.230
-http://18.191.149.233
-http://188.116.22.65
-http://198.176.59.64
-http://64.176.164.102
-http://80.211.208.51
 108.51.80.70:443
 124.220.224.87:8888
 124383.msk.web.highserver.ru
@@ -1332,10 +1205,6 @@ wiipo.com.ht-hldrotermica.com.br
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-12-05)
 
-http://113.52.134.114
-http://141.94.69.198
-http://207.180.215.36
-http://35.92.41.20
 104.248.15.194:443
 113.52.134.114:443
 113.52.134.114:4433
@@ -1362,8 +1231,6 @@ worker-jolly-unit-e3af.jacobnero11.workers.dev
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-12-17)
 
-http://172.232.123.21
-http://37.221.197.42
 107.174.115.43:8443
 138.68.123.125:40065
 138.68.123.125:443
@@ -1415,11 +1282,6 @@ youtube.nolog.no
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2023-12-24)
 
-http://13.209.21.1
-http://139.196.241.226
-http://18.116.150.89
-http://20.107.115.8
-http://206.237.23.155
 103.174.114.187:443
 124.222.63.238:8020
 13.213.218.169:45923
@@ -1456,8 +1318,6 @@ crm.salesatelier.at
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-01)
 
-http://109.206.246.130
-http://207.174.28.42
 109.206.246.130:30003
 109.206.246.130:443
 18.216.147.202:443
@@ -1482,7 +1342,6 @@ cdn.authenticateoffice.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-05)
 
-http://45.61.187.244
 103.59.94.45:443
 13.235.254.216:443
 146.190.236.181:443
@@ -1501,9 +1360,6 @@ walbuschgruppe.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-06)
 
-http://20.61.52.34
-http://34.239.255.86
-http://91.92.251.215
 120.26.241.141:8443
 139.84.172.20:8443
 139.84.172.248:443
@@ -1546,8 +1402,6 @@ vpn.cy-security.de
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-15)
 
-http://13.235.248.157
-http://193.222.96.163
 107.172.57.92:443
 125.229.208.221:8080
 13.235.248.157:443
@@ -1572,9 +1426,6 @@ whoami.cy-security.de
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-17)
 
-http://167.172.80.227
-http://172.172.163.9
-http://52.66.109.117
 138.197.4.123:443
 16.62.217.129:443
 172.172.163.9:443
@@ -1583,9 +1434,6 @@ http://52.66.109.117
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-23)
 
-http://206.237.1.36
-http://34.123.166.220
-http://98.71.223.72
 103.149.91.138:443
 13.235.247.85:443
 137.184.9.46:443
@@ -1621,8 +1469,6 @@ tradeplayz.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-28)
 
-http://52.136.223.233
-http://89.245.139.188
 116.203.129.118:443
 141.144.233.60:443
 146.70.155.203:443
@@ -1640,10 +1486,6 @@ http://89.245.139.188
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-01-31)
 
-http://34.244.129.215
-http://79.137.226.104
-http://91.92.252.217
-http://91.92.253.160
 141.136.44.219:4443
 34.244.129.215:443
 38.242.209.51:443
@@ -1658,12 +1500,6 @@ pgad.emkd.ru
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-02-04)
 
-http://103.195.6.58
-http://104.248.249.135
-http://122.114.8.164
-http://192.46.228.106
-http://20.38.38.37
-http://54.199.117.47
 104.238.60.14:443
 13.235.8.98:443
 138.197.134.200:8443
@@ -1696,13 +1532,6 @@ www-12.eekal.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-02-12)
 
-http://121.127.33.246
-http://122.114.156.104
-http://136.54.125.106
-http://141.98.168.243
-http://18.117.144.139
-http://40.90.255.165
-http://49.13.149.129
 104.236.67.20:443
 114.29.237.119:443
 124.220.235.28:1002
@@ -1759,16 +1588,6 @@ zqpvr01.sandcats.io
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-02-24)
 
-http://13.233.144.170
-http://165.227.122.136
-http://173.237.206.178
-http://178.62.57.69
-http://185.236.234.129
-http://195.78.220.27
-http://35.177.215.200
-http://35.178.199.73
-http://35.178.199.78
-http://45.59.118.25
 107.173.118.89:443
 138.124.180.245:443
 139.84.137.249:443
@@ -1825,40 +1644,12 @@ reneesellers.autos
 smtracking.suparamining.swp23.com
 wapt.dgcs.cloud
 
-# Reference: https://twitter.com/1ZRR4H/status/1764907546324656458
-
-http://24.199.107.91
-
 # Reference: https://twitter.com/1ZRR4H/status/1767775296441221163
 
-http://124.106.197.167
 124.106.197.167:443
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-03-17)
 
-http://103.139.93.20
-http://122.114.10.11
-http://122.114.156.47
-http://122.114.192.234
-http://122.114.192.32
-http://122.114.197.147
-http://122.114.225.100
-http://139.162.36.86
-http://193.178.147.164
-http://23.95.48.151
-http://3.88.102.160
-http://3.94.102.197
-http://45.137.10.34
-http://45.138.157.4
-http://47.236.84.82
-http://54.221.151.132
-http://65.1.107.60
-http://69.30.249.147
-http://69.30.249.148
-http://78.129.165.233
-http://81.69.242.185
-http://82.67.60.21
-http://89.23.107.13
 103.113.68.85:443
 103.113.68.85:81
 103.139.93.20:3306
@@ -1978,8 +1769,6 @@ www2.laboratoriodiagnosticoescobar.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-03-24)
 
-http://114.130.36.121
-http://8.219.183.36
 103.81.38.242:443
 124.106.197.167:4242
 139.162.51.167:443
@@ -2022,13 +1811,6 @@ http://8.219.183.36
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-03-31)
 
-http://16.16.187.254
-http://165.232.68.248
-http://185.239.209.56
-http://3.86.233.198
-http://52.173.131.28
-http://54.84.224.146
-http://77.232.143.114
 101.33.35.171:10000
 110.40.133.81:443
 140.246.157.86:4433
@@ -2056,14 +1838,6 @@ http://77.232.143.114
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-04-07)
 
-http://104.236.70.31
-http://110.40.133.81
-http://141.164.57.125
-http://161.35.138.53
-http://193.124.205.100
-http://3.83.189.245
-http://37.114.41.230
-http://45.156.85.187
 101.33.35.171:8081
 103.20.60.248:443
 104.236.70.31:443
@@ -2105,28 +1879,6 @@ http://45.156.85.187
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-04-10)
 
-http://13.82.179.86
-http://137.220.197.178
-http://147.45.136.226
-http://15.222.252.34
-http://154.12.179.67
-http://165.227.223.174
-http://167.172.246.65
-http://167.71.105.169
-http://18.206.197.222
-http://18.253.226.108
-http://185.150.26.240
-http://195.35.16.247
-http://3.250.35.163
-http://34.142.80.46
-http://39.106.250.105
-http://45.156.85.187
-http://45.32.100.118
-http://68.183.56.211
-http://8.137.171.164
-http://80.78.22.18
-http://94.156.65.156
-http://95.217.210.118
 101.43.211.59:443
 101.99.94.224:4433
 103.195.6.58:443
@@ -2275,37 +2027,6 @@ http://95.217.210.118
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-06-15)
 
-http://103.152.255.69
-http://103.245.39.231
-http://104.248.223.131
-http://107.175.115.199
-http://107.175.115.91
-http://13.51.174.30
-http://138.197.37.104
-http://146.190.122.253
-http://155.138.144.27
-http://159.100.29.70
-http://159.203.143.205
-http://159.223.0.103
-http://159.65.114.122
-http://159.65.12.129
-http://172.172.150.146
-http://185.140.12.198
-http://193.149.189.27
-http://195.123.225.88
-http://20.83.27.106
-http://20.93.16.228
-http://200.234.232.64
-http://202.169.39.4
-http://43.138.25.26
-http://45.32.233.38
-http://47.101.67.119
-http://47.236.36.46
-http://47.243.185.50
-http://47.76.120.184
-http://54.157.194.229
-http://93.123.39.194
-http://98.64.127.186
 1.34.91.90:8080
 100.27.0.53:443
 103.151.111.138:443
@@ -2490,10 +2211,6 @@ http://98.64.127.186
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-06-22)
 
-http://149.28.147.99
-http://149.28.153.80
-http://195.123.219.150
-http://45.32.128.142
 110.175.49.3:443
 121.45.71.8:443
 139.59.161.102:443
@@ -2524,12 +2241,6 @@ http://45.32.128.142
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-07-07)
 
-http://144.24.16.54
-http://164.90.128.199
-http://185.236.78.56
-http://51.158.70.117
-http://92.118.112.10
-http://98.66.155.188
 103.252.116.243:443
 104.238.57.234:443
 141.98.233.72:443
@@ -2617,21 +2328,6 @@ t11.ca
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s.csv
 
-http://101.42.21.172
-http://104.208.90.240
-http://104.248.0.193
-http://146.70.71.176
-http://154.64.253.182
-http://20.243.212.181
-http://20.3.244.24
-http://210.2.169.247
-http://27.32.139.82
-http://34.253.213.248
-http://52.136.201.239
-http://54.255.248.29
-http://8.138.98.254
-http://80.82.77.211
-http://94.232.249.73
 101.42.21.172:443
 103.185.44.231:443
 107.191.57.153:443
@@ -2717,8 +2413,6 @@ http://94.232.249.73
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-03)
 
-http://159.223.11.215
-http://94.156.65.211
 104.209.44.61:443
 104.248.0.193:443
 104.248.131.123:1337
@@ -2755,9 +2449,6 @@ http://94.156.65.211
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-08-10)
 
-http://194.87.69.245
-http://52.166.219.203
-http://8.220.219.76
 103.193.178.32:443
 108.160.128.66:443
 154.216.20.40:443
@@ -2786,17 +2477,6 @@ http://8.220.219.76
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-18)
 
-http://108.143.97.221
-http://111.229.35.187
-http://13.231.179.125
-http://13.49.225.100
-http://138.201.163.183
-http://142.93.65.165
-http://149.248.79.228
-http://159.203.168.216
-http://165.227.177.7
-http://20.188.119.195
-http://54.202.144.36
 103.175.221.174:443
 103.29.190.28:443
 104.248.207.116:443
@@ -2840,7 +2520,6 @@ http://54.202.144.36
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-24)
 
-http://162.55.40.203
 121.127.33.23:443
 122.51.240.117:6379
 154.26.210.97:8080
@@ -2865,11 +2544,6 @@ http://162.55.40.203
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-08-25)
 
-http://172.214.182.168
-http://40.116.101.15
-http://45.61.137.232
-http://52.233.199.88
-http://75.119.136.117
 192.169.6.122:40056
 20.109.43.28:8080
 75.119.136.117:443
@@ -2879,21 +2553,8 @@ http://75.119.136.117
 
 nginx-imfi.fcv3.1197883384467965.cn-hangzhou.fc.devsapp.net
 
-# Reference: https://blog.talosintelligence.com/threat-actors-using-macropack/
-
-http://122.114.166.92
-
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-08)
 
-http://13.81.120.19
-http://137.184.244.10
-http://143.198.143.45
-http://165.232.130.11
-http://18.197.128.230
-http://20.109.43.28
-http://3.79.146.22
-http://45.61.137.180
-http://52.58.188.221
 102.135.199.82:443
 106.75.226.114:9001
 106.75.226.114:9010
@@ -2945,9 +2606,6 @@ http://52.58.188.221
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2024-09-08)
 
-http://122.51.240.117
-http://172.236.19.11
-http://185.198.234.7
 101.42.21.172:8080
 143.198.143.45:443
 194.156.98.150:443
@@ -2956,7 +2614,6 @@ http://185.198.234.7
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.havoc/ (# 2025-09-09)
 
-http://23.88.32.34
 172.232.142.127:443
 194.165.16.32:443
 47.76.26.254:443
@@ -2975,8 +2632,6 @@ http://23.88.32.34
 # Reference: https://x.com/banthisguy9349/status/1846945986435830037
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-22)
 
-http://13.93.69.87
-http://169.1.16.29
 100.42.189.154:443
 146.190.230.162:443
 15.161.134.59:443
@@ -3170,13 +2825,11 @@ z8h.lex.fo
 # Reference: https://www.virustotal.com/gui/file/1be047069ed08063ba280dccc9fb13af6856e08f50f1ce52236bff434b0a4f4b/detection
 # Reference: https://www.virustotal.com/gui/file/5eae4826346083deff47bbac8db86f3c1fd3deaaadf051d85e07a97388dcaa66/detection
 
-http://181.215.135.141
 181.215.135.141:443
 
 # Reference: https://www.virustotal.com/gui/file/482a86391842a2b869ffd38af0dbfa96de7501a92986e644b54d8ae731bdaf64/detection
 # Reference: https://www.virustotal.com/gui/file/ab963f165c5269b14b0275a2b25f2e1110a7e3ca903324e106701a4167026270/detection
 
-http://84.201.150.223
 84.201.150.223:443
 84.201.150.223:8443
 
@@ -3253,28 +2906,6 @@ zynntzy.putrahostingxzzx.xyz
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-11-10)
 
-http://13.251.3.88
-http://136.144.220.174
-http://164.90.141.45
-http://167.99.197.178
-http://170.64.239.90
-http://172.211.39.141
-http://172.86.75.51
-http://173.46.80.38
-http://178.32.106.144
-http://198.46.190.142
-http://212.56.32.90
-http://23.21.86.233
-http://3.38.251.220
-http://34.146.88.47
-http://34.238.110.222
-http://35.230.85.16
-http://40.114.246.167
-http://46.101.85.96
-http://47.253.151.200
-http://5.255.118.31
-http://62.68.75.16
-http://67.217.228.206
 1.94.148.96:443
 1.94.254.230:8080
 103.75.180.125:8080
@@ -3413,33 +3044,10 @@ investments-management.com
 # Reference: https://x.com/karol_paciorek/status/1859241811941752899
 # Reference: https://www.virustotal.com/gui/file/9c2f38ff50e06b43727c0e61b0fb112c7a623d448f4eb213a68d46362ba9f5a6/detection
 
-http://62.60.239.58
 87.121.61.80:443
 
 # Reference: https://app.validin.com/detail?find=f0003fecc5f9c8c2cbac&type=hash&ref_id=9acf05bd401#tab=host_pairs (# 2024-11-20)
 
-http://136.144.166.132
-http://138.197.105.230
-http://141.147.89.33
-http://143.244.191.43
-http://145.239.43.135
-http://154.216.17.161
-http://159.89.182.136
-http://167.71.140.220
-http://180.188.179.113
-http://181.215.134.108
-http://185.196.11.26
-http://185.255.179.150
-http://195.123.233.245
-http://195.200.30.173
-http://199.193.153.16
-http://20.49.161.16
-http://44.199.252.247
-http://44.208.162.116
-http://46.38.233.113
-http://80.78.24.206
-http://87.120.116.153
-http://87.121.61.80
 136.144.166.132:443
 138.197.105.230:443
 141.147.89.33:443
@@ -3524,27 +3132,6 @@ wonderful-cannon.193-239-86-216.plesk.page
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2024-12-15)
 
-http://104.238.189.4
-http://106.14.148.143
-http://134.3.182.224
-http://164.92.216.215
-http://18.220.30.121
-http://185.196.9.125
-http://189.1.245.145
-http://20.234.196.254
-http://20.73.47.175
-http://3.138.181.50
-http://34.146.231.125
-http://34.146.54.108
-http://38.180.37.230
-http://43.202.62.102
-http://43.246.208.193
-http://45.77.46.13
-http://5.78.85.47
-http://52.166.98.58
-http://72.145.5.203
-http://74.207.233.116
-http://78.141.210.179
 101.126.149.119:443
 101.34.217.130:9999
 103.29.189.125:443
@@ -3682,14 +3269,6 @@ http://78.141.210.179
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-01-02)
 
-http://188.68.229.55
-http://195.133.51.144
-http://3.226.113.51
-http://45.141.177.4
-http://45.79.221.12
-http://62.60.238.194
-http://77.105.161.192
-http://77.105.161.202
 104.248.123.182:4443
 121.36.198.211:443
 121.41.130.182:443
@@ -3740,7 +3319,6 @@ http://77.105.161.202
 # Reference: https://x.com/G60930953/status/1880712135980073320
 # Reference: https://www.virustotal.com/gui/file/207b27f4f17802dc951b6300eaeeaed181ee7567526325f940e66242f54d3add/detection
 
-https://47.250.118.131
 47.250.118.131:443
 army-mil.b-cdn.net
 army-mil.zapto.org
@@ -3860,7 +3438,6 @@ z996.xyz
 # Reference: https://x.com/NullPwner/status/1915467035037061578
 # Reference: https://www.virustotal.com/gui/file/8e56af917cb649665d57b6b8a19ddaa5c814039e42c9e19e4464a0565e6c5450/detection
 
-http://96.126.124.158
 barrysploitbucket.s3.us-west-2.amazonaws.com
 
 # Reference: https://x.com/smica83/status/1933222651964674377
@@ -3871,68 +3448,7 @@ onedrive.login-sync.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-06-14)
 
-http://124.222.111.244
-http://13.60.202.169
-http://14.225.33.238
-http://146.70.113.188
-http://147.45.78.188
-http://15.204.95.228
-http://15.223.185.126
-http://159.223.73.228
-http://159.65.230.103
-http://16.171.253.150
-http://165.22.248.142
-http://167.172.244.201
-http://172.111.148.131
-http://172.174.239.189
-http://172.86.110.217
-http://18.132.191.71
-http://185.130.213.219
-http://185.39.207.117
-http://188.166.174.146
-http://188.166.205.148
-http://192.142.18.32
-http://192.236.177.2
-http://194.164.93.107
-http://20.124.80.116
-http://20.124.86.1
-http://20.255.61.139
-http://20.3.249.45
-http://20.55.31.188
-http://212.192.12.110
-http://212.224.86.165
-http://23.95.247.249
-http://27.102.128.199
-http://3.135.219.5
-http://3.148.223.152
-http://3.35.26.26
-http://3.86.154.189
-http://3.91.134.143
-http://34.134.221.76
-http://34.9.238.133
-http://35.159.245.137
-http://35.183.37.202
-http://35.202.0.75
-http://35.87.10.168
-http://37.252.19.120
-http://37.27.89.195
-http://4.236.186.94
-http://40.127.74.195
-http://40.68.206.54
-http://44.211.135.190
-http://45.129.3.177
-http://5.181.159.73
-http://51.81.171.234
-http://52.14.71.8
-http://52.169.163.36
-http://52.224.246.136
-http://54.227.80.194
 http://54.95.208.190
-http://79.72.19.74
-http://79.72.70.85
-http://85.23.46.61
-http://88.218.0.194
-http://96.9.125.165
 1.15.106.229:443
 101.200.159.69:3389
 101.33.81.86:443
@@ -4509,10 +4025,6 @@ http://96.9.125.165
 
 djlmwd9b-80.euw.devtunnels.ms
 
-# Reference: https://x.com/skocherhan/status/1942045447515668972
-
-http://178.62.48.123
-
 # Reference: https://app.validin.com/detail?type=hash&find=f0003fecc5f9c8c2cbac#tab=host_pairs (# 2025-07-20)
 
 112.ip-37-59-108.eu
@@ -4989,19 +4501,6 @@ zips.duckdns.org
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-07-26)
 
-http://113.45.177.81
-http://145.223.69.2
-http://188.226.220.215
-http://194.69.162.205
-http://213.218.212.100
-http://34.100.150.65
-http://34.219.200.70
-http://34.44.118.54
-http://35.244.112.145
-http://35.244.127.70
-http://4.213.161.104
-http://52.23.67.10
-http://54.188.179.41
 1.12.248.6:8082
 102.209.118.14:443
 106.52.179.150:4433
@@ -5192,29 +4691,6 @@ eternalpeaceflame.org
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-10-05)
 
-http://107.158.128.36
-http://13.62.136.145
-http://135.181.41.9
-http://138.68.169.109
-http://143.244.138.159
-http://152.42.220.255
-http://172.201.216.161
-http://176.103.63.246
-http://18.207.109.66
-http://181.174.164.116
-http://185.202.236.143
-http://196.251.73.223
-http://20.169.181.39
-http://206.189.80.194
-http://38.54.12.47
-http://38.60.216.184
-http://44.215.46.4
-http://44.244.111.160
-http://52.215.25.229
-http://54.165.195.193
-http://68.183.183.150
-http://90.48.210.177
-http://95.85.34.215
 1.94.65.81:48956
 103.235.75.42:443
 103.235.75.42:8080
@@ -5432,21 +4908,6 @@ http://95.85.34.215
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-11-08)
 
-http://107.191.60.202
-http://108.181.115.242
-http://108.181.115.243
-http://141.164.49.253
-http://152.42.189.132
-http://165.232.168.59
-http://18.117.9.82
-http://18.178.163.94
-http://195.123.240.47
-http://198.252.109.34
-http://34.170.176.93
-http://37.114.41.229
-http://40.66.42.246
-http://44.244.204.235
-http://91.217.90.45
 103.49.239.100:8443
 104.194.214.6:443
 104.200.73.167:443

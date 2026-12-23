@@ -81,36 +81,8 @@ digitalhealthrecord.live
 # Reference: https://github.com/conexioninversa/MalwareIntel/blob/main/C2_All.csv
 # Reference: https://github.com/conexioninversa/MalwareIntel/blob/main/C2_BruteRatel.txt
 
-http://13.113.188.183
-http://13.114.203.227
-http://13.115.214.254
-http://149.28.251.203
-http://159.65.114.157
-http://170.254.185.1
-http://175.41.221.5
-http://18.163.6.122
-http://18.176.11.157
-http://18.178.100.187
-http://18.182.126.252
-http://18.198.216.248
-http://3.114.23.145
-http://3.127.118.115
-http://35.156.199.19
-http://35.74.220.117
-http://35.77.140.201
-http://45.137.117.219
-http://52.194.85.123
-http://52.198.179.162
-http://54.168.127.93
-http://54.178.240.29
-http://54.238.217.34
-http://54.249.104.32
-http://54.249.138.251
-http://54.92.22.199
-http://54.92.4.22
 107.148.27.54:443
 107.148.27.54:8443
-13.114.203.227
 13.79.28.122:443
 13.82.141.216:443
 146.190.225.79:443
@@ -182,10 +154,6 @@ systemresync.com
 193.149.180.84:443
 31.42.189.61:443
 46.101.107.95:443
-
-# Reference: https://twitter.com/drb_ra/status/1651296543960334336
-
-http://13.114.78.162
 
 # Reference: https://twitter.com/drb_ra/status/1652383717187256320
 
@@ -347,14 +315,6 @@ http://13.114.78.162
 
 18.188.54.77:443
 
-# Reference: https://twitter.com/drb_ra/status/1653108501936234514
-
-http://52.198.193.213
-
-# Reference: https://twitter.com/drb_ra/status/1653470915592634387
-
-http://18.177.226.88
-
 # Reference: https://twitter.com/drb_ra/status/1653470955807621122
 
 139.59.169.19:443
@@ -379,17 +339,9 @@ http://18.177.226.88
 
 107.148.9.252:443
 
-# Reference: https://twitter.com/drb_ra/status/1656007624150663169
-
-http://54.199.58.143
-
 # Reference: https://twitter.com/drb_ra/status/1656732418592604173
 
 16.16.162.142:443
-
-# Reference: https://twitter.com/drb_ra/status/1656732437462777866
-
-http://54.150.80.3
 
 # Reference: https://twitter.com/MichalKoczwara/status/1656593586568282114
 # Reference: https://www.virustotal.com/gui/file/11fce5929abdc82579e655e1dad28f06c26d53c177bca46543a3706095083a7a/detection
@@ -401,56 +353,6 @@ feedbackform.mooo.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/
 
-http://118.107.43.100
-http://118.107.43.96
-http://118.107.43.98
-http://13.112.226.27
-http://13.114.48.174
-http://13.230.243.50
-http://18.176.20.234
-http://18.176.35.161
-http://18.178.161.19
-http://18.178.244.246
-http://3.115.144.47
-http://35.72.0.113
-http://35.72.100.201
-http://35.72.94.12
-http://35.73.220.65
-http://35.75.220.206
-http://35.75.27.89
-http://35.75.94.192
-http://35.76.16.247
-http://35.78.13.37
-http://35.79.109.52
-http://43.207.23.110
-http://43.207.8.102
-http://52.192.109.110
-http://52.192.166.233
-http://52.193.175.78
-http://52.193.185.144
-http://52.193.2.2
-http://52.193.203.8
-http://52.194.178.19
-http://52.196.36.24
-http://52.196.50.60
-http://52.196.8.3
-http://52.197.222.201
-http://52.197.43.5
-http://52.198.154.115
-http://52.68.31.77
-http://54.168.95.3
-http://54.178.188.94
-http://54.238.220.105
-http://54.248.200.60
-http://54.249.130.36
-http://54.249.158.59
-http://54.249.200.119
-http://54.249.216.44
-http://54.249.26.2
-http://54.65.93.113
-http://54.92.24.114
-http://54.95.222.110
-http://8.222.133.105
 103.25.188.178:443
 107.148.27.54:8441
 107.148.27.54:8445
@@ -523,7 +425,6 @@ wsibc.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2023-08-05)
 
-http://52.193.188.236
 140.82.46.164:443
 179.43.144.250:443
 179.43.144.250:8443
@@ -537,13 +438,11 @@ instrumentation-database-fc-lows.trycloudflare.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2023-08-07)
 
-http://18.181.114.13
 139.59.211.172:443
 83.97.73.90:2563
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2023-08-08)
 
-http://18.181.114.13
 54.171.30.223:443
 
 # Reference: https://threatfox.abuse.ch/ioc/1149177/
@@ -552,8 +451,6 @@ http://18.181.114.13
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2023-08-11)
 
-http://13.231.24.246
-http://35.74.154.31
 104.168.59.22:443
 146.190.219.130:443
 20.212.219.56:8443
@@ -574,35 +471,17 @@ http://35.74.154.31
 
 88.218.61.244:8053
 
-# Reference: https://threatfox.abuse.ch/ioc/1150627/
-
-http://54.248.102.18
-
 # Reference: https://twitter.com/drb_ra/status/1694420794208612717
 
 193.149.190.194:443
-
-# Reference: https://threatfox.abuse.ch/ioc/1152229/
-
-http://54.65.8.67
 
 # Reference: https://twitter.com/drb_ra/status/1695507953745334494
 
 5.188.87.50:443
 5.188.87.50:8443
 
-# Reference: https://threatfox.abuse.ch/ioc/1152719/
-
-http://13.114.110.144
-
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2023-10-01)
 
-http://13.113.45.138
-http://18.180.64.43
-http://3.112.185.142
-http://54.238.135.178
-http://54.238.220.242
-http://54.248.35.92
 104.37.184.181:37971
 146.190.219.130:12023
 18.219.153.204:443
@@ -625,17 +504,6 @@ http://54.248.35.92
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2023-10-09)
 
-http://103.15.186.10
-http://13.113.204.244
-http://13.114.224.91
-http://13.115.223.29
-http://13.230.94.200
-http://18.176.27.91
-http://196.51.37.139
-http://35.73.40.176
-http://52.196.213.220
-http://54.150.47.200
-http://54.92.112.126
 103.15.186.10:443
 161.35.170.123:443
 161.97.130.22:443
@@ -655,15 +523,6 @@ http://54.92.112.126
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2023-12-17)
 
-http://13.112.86.223
-http://13.113.86.16
-http://35.72.81.251
-http://35.79.47.244
-http://43.206.199.216
-http://52.197.96.6
-http://54.150.226.102
-http://54.249.68.233
-http://54.250.116.148
 2.34.147.152:9002
 211.76.170.240:443
 5.42.65.45:50000
@@ -677,10 +536,6 @@ http://54.250.116.148
 
 azureclouder.com
 
-# Reference: https://twitter.com/drb_ra/status/1754395948233437187
-
-http://35.73.145.106
-
 # Reference: https://twitter.com/jaydinbas/status/1758492116366377193
 # Reference: https://www.virustotal.com/gui/file/b90a7868c72e76d5a750f9d5a049c8b9ff3dac9c2895a1c238b9ba96c94644fd/detection
 # Reference: https://www.virustotal.com/gui/file/8165798fec8294523f25aedfc6699faad0c5d75f60bc7cefcbb2fa13dbc656e3/detection
@@ -689,11 +544,6 @@ vinci-onedrive.azurewebsites.net
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2024-03-31)
 
-http://13.113.189.83
-http://18.181.61.11
-http://3.112.78.101
-http://3.115.218.3
-http://52.193.137.127
 138.124.183.209:8443
 157.230.247.198:443
 185.250.151.246:8443
@@ -711,11 +561,6 @@ http://52.193.137.127
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2024-06-22)
 
-http://18.177.14.165
-http://3.115.31.102
-http://52.68.210.54
-http://54.249.228.34
-http://54.95.170.58
 118.107.7.146:443
 31.27.187.236:9002
 45.135.232.38:8443
@@ -743,11 +588,6 @@ splunkapi.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s.csv
 
-http://13.112.130.229
-http://13.115.70.76
-http://176.34.50.52
-http://18.180.118.60
-http://35.76.131.174
 104.129.181.195:443
 106.14.122.162:5000
 143.92.42.200:8443
@@ -773,9 +613,6 @@ haileigh-oakes.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-24)
 
-http://18.177.226.4
-http://43.206.47.12
-http://54.65.7.247
 103.234.72.154:50000
 114.132.183.203:443
 158.247.250.152:50000
@@ -814,7 +651,6 @@ systematictld.com
 
 # Reference: https://blog.talosintelligence.com/threat-actors-using-macropack/
 
-http://122.114.10.239
 s-logistics.net
 dns1.s-logistics.net
 dns2.s-logistics.net
@@ -827,8 +663,6 @@ d3qrqtfazjdt5i.cloudfront.net
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-07)
 
-http://35.79.171.237
-http://54.248.85.250
 104.248.7.160:443
 104.248.7.160:8443
 161.35.73.220:443
@@ -844,8 +678,6 @@ http://54.248.85.250
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-14)
 
-http://13.231.40.125
-http://35.73.247.226
 77.221.149.199:8443
 92.118.112.193:443
 
@@ -856,7 +688,6 @@ plantytime.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-22)
 
-http://54.178.38.136
 157.230.63.141:443
 164.90.144.91:443
 185.106.176.250:8443
@@ -890,10 +721,6 @@ sosachwaffen.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-10-13)
 
-http://52.198.166.185
-http://54.178.8.63
-http://54.248.167.251
-http://57.180.68.148
 120.26.97.135:23333
 143.198.123.32:8443
 18.201.190.57:443
@@ -934,12 +761,6 @@ xomamox.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-11-10)
 
-http://13.115.99.135
-http://52.69.75.103
-http://54.249.240.178
-http://54.249.244.152
-http://54.250.147.219
-http://57.180.74.95
 104.207.132.109:443
 159.89.105.196:443
 164.90.146.24:443
@@ -979,7 +800,6 @@ samomol.com
 # Reference: https://x.com/malwrhunterteam/status/1861747344770843000
 # Reference: https://www.virustotal.com/gui/file/196b4d327d8cc1fab8d801c19872c0b084d7485aeb1a103396652ff40fae45e1/detection
 
-http://147.45.124.228
 147.45.124.228:443
 
 # Reference: https://github.com/pr0xylife/Latrodectus/blob/main/Latrodectus_02.12.2024.txt
@@ -1013,11 +833,6 @@ assetmanagement.azureedge.net
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-01-02)
 
-http://13.113.63.238
-http://13.230.79.217
-http://52.193.97.60
-http://52.68.181.183
-http://54.250.141.217
 104.207.132.109:1443
 107.174.0.170:8443
 167.179.104.231:443
@@ -1078,28 +893,6 @@ administrative-manufacturer-gw.aws-usw2.cloud-ara.tyk.io
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-05-04)
 
-http://13.112.11.137
-http://18.176.122.97
-http://18.177.187.233
-http://18.178.51.37
-http://18.180.239.207
-http://35.79.81.8
-http://43.206.86.29
-http://52.193.158.188
-http://52.195.138.226
-http://52.197.164.145
-http://52.198.46.216
-http://52.68.26.242
-http://52.69.244.101
-http://54.178.158.125
-http://54.249.53.66
-http://54.250.0.227
-http://54.64.181.201
-http://54.65.69.99
-http://54.95.221.112
-http://57.180.194.188
-http://57.180.221.59
-http://57.181.102.240
 111.196.128.217:8443
 111.196.132.41:8443
 111.90.151.162:8443
@@ -1128,13 +921,6 @@ http://57.181.102.240
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-06-14)
 
-http://13.114.64.131
-http://13.115.238.27
-http://18.177.128.103
-http://18.178.98.166
-http://18.181.128.244
-http://43.207.26.109
-http://54.238.60.218
 13.59.118.129:443
 161.35.238.129:443
 3.255.173.2:443
@@ -1144,12 +930,6 @@ http://54.238.60.218
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-07-26)
 
-http://13.115.124.159
-http://52.197.160.186
-http://54.168.191.225
-http://54.178.93.60
-http://54.65.227.196
-http://54.95.193.41
 104.164.55.75:4443
 165.227.163.243:31337
 2.37.23.207:9002
@@ -1165,24 +945,6 @@ http://54.95.193.41
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-10-05)
 
-http://13.115.109.98
-http://18.182.173.57
-http://35.75.149.18
-http://35.75.178.12
-http://35.79.147.99
-http://35.79.211.69
-http://52.194.178.241
-http://52.194.63.154
-http://52.197.117.100
-http://52.68.99.67
-http://52.69.230.91
-http://54.238.45.243
-http://54.65.57.175
-http://54.92.35.242
-http://54.95.36.98
-http://57.182.172.83
-http://57.182.176.173
-http://57.182.82.20
 144.91.103.204:8080
 178.16.55.52:9090
 207.180.216.244:8443
@@ -1191,10 +953,6 @@ http://57.182.82.20
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-08-11)
 
-http://18.181.52.48
-http://3.115.56.24
-http://35.76.36.180
-http://52.68.211.55
 135.125.107.53:443
 135.125.107.53:9443
 138.197.223.39:443

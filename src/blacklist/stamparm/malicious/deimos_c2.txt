@@ -371,9 +371,6 @@ peterkinsadvil.ptr1.ru
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.deimos/ (# 2023-09-29)
 
-http://222.88.56.101
-http://222.88.56.105
-http://5.161.225.160
 103.11.1.147:443
 103.11.3.170:443
 103.113.100.99:443
@@ -513,8 +510,6 @@ deimosc2.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.deimos/ (# 2024-03-17)
 
-http://218.28.172.11
-http://218.28.172.4
 103.150.208.227:443
 113.25.150.234:10250
 131.186.22.89:443
@@ -539,7 +534,6 @@ http://218.28.172.4
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.deimos/ (# 2024-03-31)
 
-http://218.28.172.25
 103.137.27.83:443
 103.169.126.238:44447
 103.99.178.207:443
@@ -582,8 +576,6 @@ http://218.28.172.25
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.deimos/ (# 2024-06-12)
 
-http://167.86.85.34
-http://5.189.152.51
 101.226.27.179:4505
 101.75.251.49:4505
 103.134.144.225:29903
@@ -1107,18 +1099,6 @@ alic1.eastasia.cloudapp.azure.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.deimos_c2/ (# 2025-05-04)
 
-http://129.187.125.15
-http://13.75.71.8
-http://134.60.76.192
-http://136.144.176.192
-http://141.138.136.102
-http://168.119.49.202
-http://185.194.236.52
-http://208.93.103.252
-http://213.108.110.219
-http://52.178.68.157
-http://54.69.132.108
-http://62.128.222.130
 103.154.55.82:22317
 103.74.93.242:8443
 103.79.186.245:443
@@ -1490,7 +1470,6 @@ lanhub.dreamhack-leipzig.de
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-07-26)
 
-http://20.8.246.4
 101.75.234.48:4506
 103.190.232.199:46110
 104.238.255.142:8080
@@ -1608,7 +1587,6 @@ http://20.8.246.4
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-10-05)
 
-http://103.25.126.27
 100.25.238.232:443
 103.190.232.198:31564
 103.190.232.199:46109
@@ -2135,8 +2113,6 @@ http://103.25.126.27
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-11-08)
 
-http://176.120.17.181
-http://188.36.27.2
 103.161.255.216:20493
 104.140.154.102:30244
 104.140.154.102:30254

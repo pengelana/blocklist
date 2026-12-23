@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 23 Dec 2026 08:02 UTC
-# Version: 2026.1223.0802.08
+# Last modified: 23 Dec 2026 19:16 UTC
+# Version: 2026.1223.1916.15
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4027
+# Number of entries: 4028
 #
 ss.0001.xyz
 003153.xyz
@@ -240,6 +240,7 @@ family.adguard-dns.com
 unfiltered.adguard-dns.com
 adguard-home.de
 adguardaaron.com
+dns.adguarddns.com
 family.adguarddns.com
 admir21.ru
 dns.adnull.com

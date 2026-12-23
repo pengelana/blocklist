@@ -6,38 +6,9 @@
 
 45.83.176.85:7443
 
-# Reference: https://twitter.com/bryceabdo/status/1352017243547250689
-# Reference: https://www.virustotal.com/gui/file/1faee2229324a40a4d36e7bf0bcd2ceebe40915878d406efa4dd82b0ec1ee965/detection
-# Reference: https://www.virustotal.com/gui/file/d776cdeb7432a2dafdc8d9f1255c278f8ae12051b8538e2a285f6255042f0a5d/detection
-
-http://46.101.251.25
-
-# Reference: https://twitter.com/TheDFIRReport/status/1374024318640742402
-
-http://144.126.209.100
-http://3.19.242.30
-
-# Reference: https://twitter.com/TheDFIRReport/status/1372574766851231745
-
-http://195.123.239.170
-http://47.94.20.209
-
-# Reference: https://twitter.com/TheDFIRReport/status/1375418278856822788
-
-http://143.110.213.159
-http://198.211.96.96
-http://45.77.248.89
-http://52.247.27.44
-
-# Reference: https://twitter.com/TheDFIRReport/status/1377232960676577280
-
-http://143.110.228.146
-http://185.203.117.6
-
 # Reference: https://twitter.com/TheDFIRReport/status/1379388421014122502
 # Reference: https://beta.shodan.io/host/138.68.62.253
 
-http://138.68.62.253
 138.68.62.253:22
 138.68.62.253:443
 138.68.62.253:7443
@@ -55,41 +26,35 @@ http://138.68.62.253
 # Reference: https://twitter.com/TheDFIRReport/status/1379388421014122502
 # Reference: https://beta.shodan.io/host/173.232.146.167
 
-http://173.232.146.167
 173.232.146.167:22
 173.232.146.167:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1379388421014122502
 # Reference: https://beta.shodan.io/host/185.186.244.84
 
-http://185.186.244.84
 185.186.244.84:22
 185.186.244.84:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1379388421014122502
 # Reference: https://beta.shodan.io/host/185.206.144.192
 
-http://185.206.144.192
 185.206.144.192:22
 185.206.144.192:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1381636980040159234
 # Reference: https://beta.shodan.io/host/165.232.131.109
 
-http://165.232.131.109
 165.232.131.109:7443
 165.232.131.109:81
 
 # Reference: https://twitter.com/TheDFIRReport/status/1381636980040159234
 # Reference: https://beta.shodan.io/host/185.205.209.249
 
-http://185.205.209.249
 185.205.209.249:22
 185.205.209.249:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1381636980040159234
 # Reference: https://beta.shodan.io/host/45.32.29.78
-http://45.32.29.78
 45.32.29.78:22
 45.32.29.78:7443
 45.32.29.78:8443
@@ -97,14 +62,12 @@ http://45.32.29.78
 # Reference: https://twitter.com/TheDFIRReport/status/1381636980040159234
 # Reference: https://beta.shodan.io/host/47.243.14.171
 
-http://47.243.14.171
 47.243.14.171:443
 47.243.14.171:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1384853172175392772
 # Reference: https://beta.shodan.io/host/172.105.65.243
 
-http://172.105.65.243
 172.105.65.243:22
 172.105.65.243:7443
 
@@ -122,7 +85,6 @@ http://172.105.65.243
 # Reference: https://beta.shodan.io/host/139.59.231.248
 # Reference: https://beta.shodan.io/host/192.46.234.174
 
-http://192.46.234.174
 139.59.231.248:22
 139.59.231.248:3306
 139.59.231.248:7443
@@ -132,13 +94,11 @@ http://192.46.234.174
 # Reference: https://twitter.com/TheDFIRReport/status/1387070281987108865
 # Reference: https://beta.shodan.io/host/3.140.190.218
 
-http://3.140.190.218
 3.140.190.218:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1387070281987108865
 # Reference: https://beta.shodan.io/host/35.211.206.132
 
-http://35.211.206.132
 35.211.206.132:22
 35.211.206.132:443
 35.211.206.132:7443
@@ -146,20 +106,17 @@ http://35.211.206.132
 # Reference: https://twitter.com/TheDFIRReport/status/1389595672635183109
 # Reference: https://beta.shodan.io/host/185.186.244.84
 
-http://185.186.244.84
 185.186.244.84:22
 185.186.244.84:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1389595672635183109
 # Reference: https://beta.shodan.io/host/185.206.144.192
 
-http://185.206.144.192
 185.206.144.192:22
 
 # Reference: https://twitter.com/TheDFIRReport/status/1390652638513926144
 # Reference: https://beta.shodan.io/host/195.161.62.228
 
-http://195.161.62.228
 195.161.62.228:22
 195.161.62.228:7443
 195.161.62.228:8834
@@ -167,7 +124,6 @@ http://195.161.62.228
 # Reference: https://twitter.com/TheDFIRReport/status/1392089649984774146
 # Reference: https://beta.shodan.io/host/195.123.247.143
 
-http://195.123.247.143
 195.123.247.143:7443
 195.123.247.143:8834
 
@@ -187,7 +143,6 @@ http://195.123.247.143
 # Reference: https://twitter.com/TheDFIRReport/status/1405151926640168964
 # Reference: https://beta.shodan.io/host/206.189.0.12
 
-http://206.189.0.12
 206.189.0.12:22
 206.189.0.12:443
 206.189.0.12:7443
@@ -208,7 +163,6 @@ http://206.189.0.12
 # Reference: https://twitter.com/TheDFIRReport/status/1407752816362405895
 # Reference: https://beta.shodan.io/host/149.28.131.88
 
-http://149.28.131.88
 149.28.131.88:22
 149.28.131.88:443
 149.28.131.88:8000
@@ -240,14 +194,12 @@ http://149.28.131.88
 # Reference: https://twitter.com/TheDFIRReport/status/1423331717117579268
 # Reference: https://beta.shodan.io/host/157.245.192.237
 
-http://157.245.192.237
 157.245.192.237:500
 157.245.192.237:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1423331717117579268
 # Reference: https://beta.shodan.io/host/195.133.52.108
 
-http://195.133.52.108
 195.133.52.108:7443
 195.133.52.108:8081
 
@@ -260,7 +212,6 @@ http://195.133.52.108
 # Reference: https://twitter.com/TheDFIRReport/status/1423331717117579268
 # Reference: https://beta.shodan.io/host/43.129.69.172
 
-http://43.129.69.172
 43.129.69.172:111
 43.129.69.172:22
 43.129.69.172:445
@@ -270,21 +221,18 @@ http://43.129.69.172
 # Reference: https://twitter.com/TheDFIRReport/status/1423331717117579268
 # Reference: https://beta.shodan.io/host/73.34.80.127
 
-http://73.34.80.127
 73.34.80.127:21
 73.34.80.127:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1467860126077911043
 # Reference: https://beta.shodan.io/host/3.98.205.30
 
-http://3.98.205.30
 3.98.205.30:443
 3.98.205.30:7443
 
 # Reference: https://twitter.com/TheDFIRReport/status/1461733507324162056
 # Reference: https://beta.shodan.io/host/165.227.132.17
 
-http://165.227.132.17
 165.227.132.17:21
 165.227.132.17:443
 165.227.132.17:7443
@@ -292,7 +240,6 @@ http://165.227.132.17
 
 # Reference: https://twitter.com/TheDFIRReport/status/1520043978812493824
 
-http://207.148.118.169
 207.148.118.169:21
 207.148.118.169:443
 207.148.118.169:7443
@@ -729,10 +676,6 @@ opusmedical.info
 94.237.50.44:7443
 94.237.56.207:7443
 
-# Reference: https://www.virustotal.com/gui/file/e8a680635d01de1f753dae851b2a31b9e2c0699e8fb0771b727ebde23a70a214/detection
-
-http://154.202.59.124
-
 # Reference: https://threatfox.abuse.ch/browse/tag/Covenant/ (# 2024-05-18)
 
 102.44.180.221:7443
@@ -783,7 +726,6 @@ http://154.202.59.124
 # Reference: https://www.virustotal.com/gui/file/39cc01fd4dc5a45d6d32b26528a6d655c408f40e6d8f7fbb2db0a36c91ecaf45/detection
 # Reference: https://www.virustotal.com/gui/file/3016222e1dadd91229abf6bba6f5c47f48dc88503876df91be19817124296c1c/detection
 
-http://185.141.26.116
 185.141.26.116:8443
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s.csv (# 2024-08-18)

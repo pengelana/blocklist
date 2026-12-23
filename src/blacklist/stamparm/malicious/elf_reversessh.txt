@@ -4,18 +4,6 @@
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv
 # Reference: https://www.virustotal.com/gui/file/58f312371c51abaa8b1fc48826b30ea0238d4b023e89fe3fb60ab1b7c92a1a94/detection
 
-http://101.126.39.149
-http://106.75.26.183
-http://106.75.28.54
-http://107.172.8.49
-http://107.173.111.26
-http://124.223.63.236
-http://149.28.150.214
-http://154.22.127.117
-http://175.197.65.135
-http://38.54.57.118
-http://38.60.203.171
-http://66.42.113.183
 1.13.195.134:3232
 101.133.172.90:3232
 101.32.37.92:3232
@@ -368,7 +356,6 @@ http://66.42.113.183
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-03)
 
-http://18.162.96.1
 101.133.224.149:3232
 101.43.162.6:3232
 103.232.213.19:3232
@@ -393,7 +380,6 @@ http://18.162.96.1
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-18)
 
-http://154.12.60.192
 101.201.153.25:3232
 101.34.228.140:3232
 101.35.228.105:3232
@@ -452,8 +438,6 @@ http://154.12.60.192
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-24)
 
-http://154.12.62.30
-http://47.103.217.230
 101.200.160.159:3232
 101.34.254.202:3232
 103.218.240.156:443
@@ -477,9 +461,6 @@ http://47.103.217.230
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 20204-09-08)
 
-http://119.45.132.253
-http://120.55.168.178
-http://166.88.95.112
 1.92.68.76:3232
 101.43.62.241:3232
 107.173.111.26:443
@@ -531,12 +512,6 @@ http://166.88.95.112
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-15)
 
-http://1.13.255.20
-http://110.42.247.84
-http://156.224.27.182
-http://192.248.181.208
-http://38.58.188.98
-http://8.154.35.6
 103.97.179.174:3232
 106.13.185.246:3232
 106.54.193.152:3232
@@ -573,9 +548,6 @@ http://8.154.35.6
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-22)
 
-http://172.86.80.27
-http://172.86.82.58
-http://89.213.51.15
 101.200.63.188:3232
 103.212.49.88:3232
 107.173.118.149:3232
@@ -590,9 +562,6 @@ http://89.213.51.15
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-10-13)
 
-http://104.238.158.123
-http://120.26.64.126
-http://47.98.254.233
 1.94.175.252:3232
 101.201.37.74:3232
 101.37.32.248:3232
@@ -618,9 +587,6 @@ http://47.98.254.233
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-11-10)
 
-http://101.99.91.239
-http://107.173.118.149
-http://172.235.28.184
 103.106.202.21:3232
 103.163.208.7:3232
 103.163.208.83:3232
@@ -680,9 +646,6 @@ http://172.235.28.184
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2024-12-15)
 
-http://121.43.234.150
-http://149.30.247.164
-http://95.179.157.77
 1.94.22.254:3232
 1.94.238.169:3232
 1.94.97.56:3232
@@ -776,8 +739,6 @@ kfpt-stud.oss-cn-hangzhou.aliyuncs.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-05-04)
 
-http://150.109.63.104
-http://47.122.120.19
 1.15.62.170:3232
 1.94.125.195:3232
 103.12.148.112:443
@@ -929,7 +890,6 @@ http://47.122.120.19
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-06-15)
 
-http://106.14.53.177
 1.117.77.166:3232
 1.14.104.62:3232
 101.43.89.114:3232
@@ -995,7 +955,6 @@ http://106.14.53.177
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-07-26)
 
-http://47.96.125.204
 101.201.174.160:3232
 103.147.14.89:3232
 103.253.40.152:3232
@@ -1053,8 +1012,6 @@ http://47.96.125.204
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-10-05)
 
-http://103.140.239.174
-http://104.129.28.201
 1.13.164.149:3232
 101.126.148.104:3789
 101.126.151.38:3232

@@ -14,29 +14,6 @@ letshack.ddns.net
 # Reference: https://www.malware-traffic-analysis.net/2021/10/20/index.html
 # Reference: https://www.proofpoint.com/us/blog/security-briefs/ta551-uses-sliver-red-team-tool-new-activity
 
-http://101.35.159.51
-http://104.236.118.101
-http://104.236.43.106
-http://106.12.207.117
-http://111.90.147.236
-http://135.181.104.26
-http://157.245.14.195
-http://157.245.93.17
-http://161.97.142.232
-http://164.90.232.157
-http://176.223.165.145
-http://18.163.111.123
-http://182.92.189.18
-http://185.10.68.232
-http://206.72.200.121
-http://3.239.175.166
-http://35.192.9.111
-http://45.79.202.162
-http://51.178.46.134
-http://52.24.190.27
-http://62.171.184.87
-http://64.52.111.48
-http://85.93.2.78
 101.35.159.51:443
 104.236.118.101:443
 104.236.43.106:443
@@ -103,7 +80,6 @@ ruwejo.com
 # Reference: https://www.virustotal.com/gui/file/4cc4d170209897ce52093a13e2b5a27405efaeb9be1f8e1aaf93226e3451d110/detection
 # Reference: https://www.virustotal.com/gui/file/29bb22553c16b32057b30c240b30e2f4fe107d9ccfb6b2d0dbece6f41a2419d6/detection
 
-http://46.137.201.254
 46.137.201.254:8001
 46.137.201.254:8888
 
@@ -134,11 +110,6 @@ vomonavopo.com
 # Reference: https://twitter.com/MichalKoczwara/status/1580643176188350465
 
 195.211.198.113:31337
-
-# Reference: https://twitter.com/MichalKoczwara/status/1580683916939530240
-# Reference: https://www.virustotal.com/gui/file/17df554651962ebb1424a549ddc43f2a7e0e25a571ddfe454393b4f413261296/detection
-
-http://44.201.81.167
 
 # Reference: https://twitter.com/r3dbU7z/status/1582932022859026432
 
@@ -172,7 +143,6 @@ kmatv.com
 # Reference: https://twitter.com/MichalKoczwara/status/1603709696405225472
 # Reference: https://www.virustotal.com/gui/file/92876bc30ecc2493710d8e0f714a8d12277a3208139d26bc85e12839129fd4f1/detection
 
-http://13.48.204.226
 13.48.204.226:443
 13.48.204.226:8082
 
@@ -1766,7 +1736,6 @@ xyz.hackersdog.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2023-07-31)
 
-http://172.105.125.49
 172.105.125.49:21
 47.242.51.151:31337
 47.242.51.151:8888
@@ -1811,12 +1780,6 @@ status.devq.workers.dev
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2023-08-11)
 
-http://118.25.158.13
-http://140.82.6.222
-http://144.22.135.107
-http://194.87.68.191
-http://194.87.68.68
-http://5.255.120.28
 100.36.21.114:31337
 100.36.21.114:8888
 104.225.129.137:31337
@@ -1866,7 +1829,6 @@ http://5.255.120.28
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2023-09-19)
 # Reference: https://twitter.com/IronNetTR/status/1777393539044757842
 
-http://92.118.39.25
 114.55.58.137:59317
 118.25.142.205:31337
 118.25.142.205:6553
@@ -1925,7 +1887,6 @@ http://92.118.39.25
 # Reference: https://twitter.com/KorbenD_Intel/status/1702379016877948972
 # Reference: https://www.virustotal.com/gui/file/6f78ea9e8979708d7fd0f449777aa8d2bc334fef17b94b2a03b16e68ae6e3a26/detection
 
-http://5.255.126.139
 5.255.126.139:31337
 5.255.126.139:443
 devicereporter.com
@@ -1937,7 +1898,6 @@ nl.devicereporter.com
 # Reference: https://www.virustotal.com/gui/file/c1b0acfd36a9caa242e14f8ce50d32a5a19a0fe3158e3a96cf09496982502b38/detection
 # Reference: https://www.virustotal.com/gui/file/3e14b93fb266bad63fbc1e8c22f95b3ec8830182564ca365c44b38604d7fb79f/detection
 
-http://137.184.96.202
 13.245.183.173:8999
 137.184.96.202:8080
 137.184.96.202:8085
@@ -1950,7 +1910,6 @@ diagnostics.microsoftapi.net
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2023-09-22)
 
-http://43.133.231.48
 114.118.5.136:50051
 114.118.5.136:9443
 118.184.186.182:42937
@@ -1960,7 +1919,6 @@ http://43.133.231.48
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2023-09-24)
 
-http://43.133.231.48
 104.197.117.123:443
 104.198.157.56:8083
 113.4.19.28:2376
@@ -2382,13 +2340,11 @@ sliver4.onlinenoticeservice.online
 # Reference: https://www.fortinet.com/blog/threat-research/gotitan-botnet-exploitation-on-apache-activemq
 # Reference: https://www.virustotal.com/gui/file/bfce7938591dd9fa3e1368d7eb86fc7f11e935349437fc11de4f124bbbc16dee/detection
 
-http://91.92.240.41
 91.92.240.41:443
 91.92.240.41:8080
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2023-12-03)
 
-http://8.220.195.135
 103.185.249.231:31337
 103.185.249.231:9999
 104.238.60.14:31337
@@ -2719,7 +2675,6 @@ agent.hacktics.net
 # Reference: https://www.virustotal.com/gui/file/e12f105c99535c11ee6865c3283cab7b03c78879ababf236c1119e642f48973b/detection
 # Reference: https://www.virustotal.com/gui/file/e9affb1839bc0869b9c2c58e3db908edf23f22e9d30e967b0a2d37a0892c343e/detection
 
-http://91.92.253.217
 91.92.253.217:443
 91.92.253.217:888
 375232.com
@@ -2730,7 +2685,6 @@ http://91.92.253.217
 
 # Reference: https://embee-research.ghost.io/threat-intel-queries-with-fofabot/
 
-http://35.245.72.15
 1.12.254.32:31337
 101.33.205.73:31337
 101.42.236.245:31337
@@ -3174,7 +3128,6 @@ baakbrynuwka.login.esethelpdesk.info
 # Reference: https://twitter.com/malwrhunterteam/status/1760744806219960329
 # Reference: https://www.virustotal.com/gui/file/4d3c94dea622c1bf3c203c6c558be9a95913a3e6f80b7881576dbb8a11433540/detection
 
-http://3.77.201.228
 3.77.201.228:443
 
 # Reference: https://twitter.com/IronNetTR/status/1767991130652626995
@@ -3183,8 +3136,6 @@ http://3.77.201.228
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2024-03-17)
 
-http://15.235.166.83
-http://185.196.9.214
 103.193.176.76:443
 103.193.176.76:8080
 103.214.173.80:20000
@@ -3288,22 +3239,15 @@ http://185.196.9.214
 # Reference: https://urlhaus.abuse.ch/browse.php?search=c826366b8c6a2ef391de6b4a45e117ed3ee27d6aca500e8dd31711e4cc1c890b
 # Reference: https://www.virustotal.com/gui/file/c826366b8c6a2ef391de6b4a45e117ed3ee27d6aca500e8dd31711e4cc1c890b/detection
 
-http://13.58.175.120
-http://13.58.203.5
-http://3.142.54.234
-http://3.144.254.156
 3.22.53.161:19743
 
 # Reference: https://urlhaus.abuse.ch/browse/tag/Sliver/
 
-http://3.142.54.234
-http://5.252.176.77
 209.145.51.44:443
 vmi1159541.contaboserver.net
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2024-03-23)
 
-http://172.96.137.224
 161.132.38.47:31337
 185.194.140.225:8888
 198.252.107.164:31337
@@ -3313,7 +3257,6 @@ http://172.96.137.224
 # Reference: https://twitter.com/malwrhunterteam/status/1772978864144236746
 # Reference: https://www.virustotal.com/gui/file/75d6c6cfe02b33adf293154abd4f07bd554fe025ac00914d94573923489c783f/detection
 
-http://16.162.238.67
 16.162.238.67:443
 
 # Reference: https://twitter.com/malpulse/status/1775286426529087754
@@ -3451,8 +3394,6 @@ cas2.loophole.site
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2024-06-11)
 
-http://103.85.25.168
-http://185.130.46.229
 103.207.68.204:31337
 103.207.68.25:31337
 103.56.16.31:31337
@@ -4887,7 +4828,6 @@ http://185.130.46.229
 # Reference: https://www.virustotal.com/gui/file/99803c845d71b28a20e9dc852379a1897a1523d40db9838c50bce0284f8640c3/detection
 # Reference: https://www.virustotal.com/gui/file/3d1d469d7b6706a500cf3089f5f5a0f7114a89562abe8f169ac28bf05b8993c2/detection
 
-http://15.206.127.215
 15.206.127.215:443
 
 # Reference: https://x.com/malwrhunterteam/status/1816205945271136458
@@ -5099,9 +5039,6 @@ redslv25sf166bdf98.eurotechconnect.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-08)
 
-http://194.15.216.113
-http://84.252.94.179
-http://94.23.84.20
 141.255.164.98:8888
 149.248.78.30:31337
 149.248.78.30:443
@@ -5190,7 +5127,6 @@ http://94.23.84.20
 # Reference: https://www.virustotal.com/gui/file/2b1e7c36c42eac0d698ddbbebd53f017dab92fe4fabc570ed02b91c3ad89165e/detection
 # Reference: https://www.virustotal.com/gui/file/cdfb1afbd30b1eb484cc0e13caf2dd791429d8e9fbaedee77dce2a5a8e31e540/detection
 
-http://52.156.24.251
 52.156.24.251:8888
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-15)
@@ -5204,7 +5140,6 @@ http://52.156.24.251
 # Reference: https://www.virustotal.com/gui/file/95514e07be55f4af0069fe428bd2b8b537359e56b5c3e70733117b3e21ab75b1/detection
 # Reference: https://www.virustotal.com/gui/file/d371d17f0d890c8ea10b0dc85e8da12f29c64125e3e066435d482e7a0a33f735/detection
 
-http://167.99.0.168
 vulturescan.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-22)
@@ -5233,7 +5168,6 @@ vulturescan.com
 # Reference: https://www.virustotal.com/gui/file/47486ec6627fced4663d52c408f85f6a74cb9f256b4ef111c66e2bc990b271f9/detection
 # Reference: https://www.virustotal.com/gui/file/ff16334c4cbbfed4bfca23436493397d0465c643cce6cbe41426067bb1ce14ff/detection
 
-http://213.183.54.123
 213.183.54.123:443
 213.183.54.123:8444
 techitzone.ru
@@ -5286,8 +5220,6 @@ rtxcore.ru
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-11-10)
 
-http://38.54.88.181
-http://43.138.184.91
 121.127.33.63:31337
 121.127.33.63:443
 124.156.200.15:42387
@@ -5331,7 +5263,6 @@ ycombinator.serveblog.net
 
 # Reference: https://www.virustotal.com/gui/file/d6b7b1234e2380235db197a1924a738b464e87b4fe749348c5662e33fc6aff77/detection
 
-http://45.82.254.63
 45.82.254.63:443
 
 # Reference: https://x.com/banthisguy9349/status/1864265163429261720
@@ -5341,7 +5272,6 @@ http://45.82.254.63
 # Reference: https://x.com/banthisguy9349/status/1869090545542537549
 # Reference: https://www.virustotal.com/gui/file/134081c798fb3eb235d65cc456e1791edf42e44cfaa2156a16c486181299ac75/detection
 
-http://148.66.61.83
 148.66.61.83:31337
 
 # Reference: https://x.com/banthisguy9349/status/1869092864816554132
@@ -5355,7 +5285,6 @@ http://148.66.61.83
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-01-02)
 
-http://185.130.46.36
 103.176.145.162:443
 103.176.145.23:31337
 103.87.10.156:8888
@@ -5535,7 +5464,6 @@ soctrainingdelivery.blob.core.windows.net
 # Reference: https://app.any.run/tasks/1bdc54a2-5927-48a7-a2f7-194fbec65fc6
 # Reference: https://www.virustotal.com/gui/file/28352bf63321ac1eed742b44f54037a6ef3b8db56788a82e9479807cdf793d67/detection
 
-http://45.79.43.128
 45.79.43.128:31337
 45.79.43.128:8443
 45.79.43.128:8888
@@ -5554,36 +5482,6 @@ cdn1.pakistancode.com
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2025-06-29)
 
-http://104.36.229.213
-http://110.41.44.100
-http://13.229.224.94
-http://13.60.233.186
-http://140.238.178.68
-http://141.164.46.195
-http://144.172.110.133
-http://145.223.68.184
-http://15.235.37.196
-http://150.158.9.124
-http://165.22.37.20
-http://18.200.221.191
-http://185.146.232.169
-http://185.225.69.182
-http://213.139.50.179
-http://34.118.27.53
-http://34.150.58.184
-http://34.45.231.202
-http://40.78.177.154
-http://43.131.5.83
-http://45.33.99.89
-http://45.55.98.63
-http://45.76.251.42
-http://47.117.146.230
-http://5.181.156.158
-http://51.83.133.9
-http://64.52.80.103
-http://85.215.173.244
-http://86.123.49.75
-http://9.169.156.105
 1.197.72.242:40000
 101.201.106.213:31337
 101.201.76.1:443
@@ -6535,11 +6433,6 @@ http://9.169.156.105
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.sliver/ (# 2025-07-13)
 
-http://178.172.244.120
-http://18.215.241.71
-http://192.3.255.103
-http://208.123.119.210
-http://217.195.153.118
 1.197.72.113:40000
 1.197.72.42:40000
 103.56.19.86:31337
@@ -6678,9 +6571,6 @@ http://217.195.153.118
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-07-26)
 
-http://119.91.56.217
-http://194.32.142.52
-http://194.87.254.162
 100.42.182.237:31337
 100.42.182.237:443
 101.32.7.104:443
@@ -7142,12 +7032,10 @@ http://194.87.254.162
 # Reference: https://x.com/midnight_comms/status/1961409525052813461
 # Reference: https://urlscan.io/result/0198f5d9-b7a3-7519-a1d5-0480c6581be2/
 
-http://181.223.9.36
 181.223.9.36:9000
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-90day.csv (# 2025-10-05)
 
-http://45.201.216.131
 102.135.95.5:31337
 103.103.21.230:31337
 103.140.194.245:31337
