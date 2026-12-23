@@ -14,7 +14,7 @@
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
-[ OK ]    54,475 src/blacklist/KADhosts.txt
+[ OK ]    54,385 src/blacklist/KADhosts.txt
 [ OK ]     1,622 src/blacklist/LanikSJ_getadmiral-domains.txt.txt
 [ OK ]         2 src/blacklist/LanikSJ_popads-domains.txt
 [ OK ]     1,481 src/blacklist/MajkiIT_polish-pihole-filters_hostfile.txt
@@ -76,9 +76,9 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,649 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    51,027 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,998 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
-[ OK ]   553,133 src/blacklist/smet_cz_nrd_today.txt
+[ OK ]   557,141 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,119 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/404_tds.txt
@@ -918,7 +918,6 @@
 [ OK ]         7 src/blacklist/stamparm/malware/apt_volatilecedar.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_weakestlink.txt
 [ OK ]         7 src/blacklist/stamparm/malware/apt_webky.txt
-[NOK ]         0 src/blacklist/stamparm/malware/apt_webworm.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_whitecompany.txt
 [ OK ]         2 src/blacklist/stamparm/malware/apt_wickedpanda.txt
 [ OK ]         3 src/blacklist/stamparm/malware/apt_windshift.txt
@@ -2912,7 +2911,6 @@
 [ OK ]         1 src/blacklist/stamparm/malware/sirius.txt
 [ OK ]         2 src/blacklist/stamparm/malware/sirkeira.txt
 [ OK ]         4 src/blacklist/stamparm/malware/skeeyah.txt
-[NOK ]         0 src/blacklist/stamparm/malware/skitnet.txt
 [NOK ]         0 src/blacklist/stamparm/malware/skynet.txt
 [ OK ]        26 src/blacklist/stamparm/malware/skyper.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sleekhook.txt
@@ -3403,18 +3401,18 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,612,005
-Filter Duplicates   : 8,712,172
-External Whitelist  : 8,373,633
-Filter Whitelist    : 8,373,554
-Import Blacklist    : 8,374,259
-Compressed          : 7,647,742
+Total Blacklist     : 10,615,894
+Filter Duplicates   : 8,716,027
+External Whitelist  : 8,377,488
+Filter Whitelist    : 8,377,409
+Import Blacklist    : 8,378,114
+Compressed          : 7,651,512
 
    LENGTH     COUNT
-        2 6,334,823
-        3   864,378
-        4   397,934
-        5    44,972
+        2 6,338,559
+        3   864,411
+        4   397,933
+        5    44,974
         6     4,387
         7       890
         8       176
@@ -3426,7 +3424,7 @@ Compressed          : 7,647,742
        17         1
        18         1
 
-Total Blocklist     : 7,647,742
+Total Blocklist     : 7,651,512
 
 ~~~
 
