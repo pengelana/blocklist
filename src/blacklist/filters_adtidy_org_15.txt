@@ -1,9 +1,9 @@
-! Checksum: hhx4QRdxVAEF4uX7o1hj2w
-! Diff-Path: ../patches/15/15-s-1797973724-3600.patch
+! Checksum: ujsaEH12/EoBSPY+ZZtXHQ
+! Diff-Path: ../patches/15/15-s-1797980984-3600.patch
 ! Title: AdGuard DNS filter
 ! Description: Filter composed of several other filters (AdGuard Base filter, Social Media filter, Tracking Protection filter, Mobile Ads filter, EasyList and EasyPrivacy) and simplified specifically to be better compatible with DNS-level ad blocking.
-! Version: 2.1.46.23
-! TimeUpdated: 2026-12-22T21:07:19+00:00
+! Version: 2.1.46.24
+! TimeUpdated: 2026-12-22T23:08:04+00:00
 ! Expires: 10 days (update frequency)
 !
 !
@@ -11,7 +11,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-12-22T20:09:08.142Z
+! Last modified: 2026-12-22T22:08:31.726Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -23819,7 +23819,6 @@ dlsdk.appsflyer.com^
 ||nmgassets.com^
 ||bids.ws^
 ||pv-track.venatus.com^
-||cdn.diginetica.net^
 ||adcanvas.com^
 ||ingest.statdive.com^
 ||clerk-telemetry.com^
@@ -143789,6 +143788,7 @@ dlsdk.appsflyer.com^
 ||anodalbested.com^
 ||anoianeeders.rest^
 ||anomaloustinge.com^
+||anomitelipides.cfd^
 ||anonymousads.com^
 ||anopiasbeguine.qpon^
 ||anopportunitytost.info^
@@ -144432,6 +144432,7 @@ dlsdk.appsflyer.com^
 ||atrocegeezers.click^
 ||atrophychumpreentry.com^
 ||atrunjgdjfyku.space^
+||atrypaelohism.rest^
 ||atsg.me^
 ||atsnisdwrubdu.space^
 ||attaccoopinion.com^
@@ -146641,6 +146642,7 @@ dlsdk.appsflyer.com^
 ||brewagestylersbyline.cfd^
 ||brewingeasel.com^
 ||brgnthxurfpzf.space^
+||brhbuqutroprw.website^
 ||bribeesioni.click^
 ||bridalehurkle.com^
 ||bridesoveractboart.cfd^
@@ -147603,6 +147605,7 @@ dlsdk.appsflyer.com^
 ||catawbacalling.com^
 ||catchedegyptcoccyx.cyou^
 ||catchesbaiza.com^
+||cateredinsea.com^
 ||caterlearnt.qpon^
 ||catfvjtimrvt.com^
 ||catharreslide.com^
@@ -147886,6 +147889,7 @@ dlsdk.appsflyer.com^
 ||cerylsuscalque.cfd^
 ||ces2007.org^
 ||cesioussweats.cyou^
+||cesiumcauld.com^
 ||cestibegster.com^
 ||cestonknobhippian.cyou^
 ||cesurapratap.click^
@@ -152044,6 +152048,7 @@ dlsdk.appsflyer.com^
 ||dsyfrh.com^
 ||dsygrxfwrlatx.online^
 ||dsyhha.com^
+||dsyloljtpfhsj.website^
 ||dsyqua.com^
 ||dsysuf.com^
 ||dsyypg.com^
@@ -152224,6 +152229,7 @@ dlsdk.appsflyer.com^
 ||dvsyugrgliybb.site^
 ||dvtwbxgckgnmb.site^
 ||dvvjmkuxpjrlc.site^
+||dvwotgehcmhei.site^
 ||dvwovxmqzrnsb.space^
 ||dvwrcpmeeozgq.site^
 ||dvwswfnjcntgz.online^
@@ -152378,6 +152384,7 @@ dlsdk.appsflyer.com^
 ||e765b97f5b.com^
 ||e7cod.com^
 ||e7d104c4f5.com^
+||e7mbjepw1guexoit.rest^
 ||e8370630f3.com^
 ||e86ee537fe.com^
 ||e8976d7841.com^
@@ -154613,6 +154620,7 @@ dlsdk.appsflyer.com^
 ||fhvfd.com^
 ||fhvfsitoizvah.online^
 ||fhvgpbmarnsjv.website^
+||fhwtqmkkxqxfq.online^
 ||fhxolhfopegyp.site^
 ||fhxyofvlnthdu.site^
 ||fhyatbab.in^
@@ -155243,6 +155251,7 @@ dlsdk.appsflyer.com^
 ||forvayburlaps.com^
 ||forworksyconus.com^
 ||forzhemen.com^
+||fosjbopwndlgd.space^
 ||foskbohuqbwbe.site^
 ||fotwupmfmlace.space^
 ||foudebfbfvsom.space^
@@ -161317,6 +161326,7 @@ dlsdk.appsflyer.com^
 ||jmcoffbbhjvny.website^
 ||jmdreenduebqz.site^
 ||jmfbfjcsyqqth.online^
+||jmfihsxofcjut.website^
 ||jmforfxoetndf.online^
 ||jmfpvytgjzdba.site^
 ||jmhxjywrpeegd.site^
@@ -163337,6 +163347,7 @@ dlsdk.appsflyer.com^
 ||lannerstaurinicarree.qpon^
 ||lanpeatced.com^
 ||lansingregush.com^
+||lansingspaviet.rest^
 ||lansingtirlingkations.cyou^
 ||lantodomirus.com^
 ||lanxtkacpucpc.site^
@@ -163437,6 +163448,7 @@ dlsdk.appsflyer.com^
 ||laxativethem.com^
 ||laxsikcp.in^
 ||laxsqiibtpijk.site^
+||layawayyowling.cyou^
 ||laybiaxaway.com^
 ||laydownfaunist.com^
 ||layer-ad.org^
@@ -164882,6 +164894,7 @@ dlsdk.appsflyer.com^
 ||macczgoczjdyh.space^
 ||macecuttyscallom.qpon^
 ||macescampy.com^
+||macesour.cfd^
 ||machinemerrimentresent.com^
 ||machinerydistractattest.com^
 ||machineryvegetable.com^
@@ -165434,6 +165447,7 @@ dlsdk.appsflyer.com^
 ||memcjxmslbbsv.space^
 ||memfuqtsmlmyl.site^
 ||memgmknqdaycy.space^
+||memoiregremial.click^
 ||memoryidryl.com^
 ||memtoyfnkqojw.online^
 ||memwrktheecqp.website^
@@ -168846,6 +168860,7 @@ dlsdk.appsflyer.com^
 ||okhzwjshcpqjz.site^
 ||okigapxooygky.site^
 ||okiyfmhdmtvgs.website^
+||okjkwvadetyjs.space^
 ||okjlteobj.com^
 ||okjnrulwil.in^
 ||okjrzejattkco.online^
@@ -174406,6 +174421,7 @@ dlsdk.appsflyer.com^
 ||richazcm.in^
 ||richeryawp.com^
 ||richescrumplekame.qpon^
+||richesepirot.com^
 ||richeshumpies.com^
 ||richinfo.co^
 ||richwebmedia.com^
@@ -175569,6 +175585,7 @@ dlsdk.appsflyer.com^
 ||sarumrumen.qpon^
 ||sashtrizone.com^
 ||sasinsetuid.com^
+||satdconkinginlook.cfd^
 ||satienolesseeclaques.cfd^
 ||satinyrognons.com^
 ||satisfactioncooking.com^
@@ -179378,6 +179395,7 @@ dlsdk.appsflyer.com^
 ||tkedzboduiisv.space^
 ||tkerrnmqioele.space^
 ||tkezmosteaf.in^
+||tkhoipwyfzdxq.space^
 ||tkiacmhhaob.in^
 ||tkisgextlkzce.site^
 ||tkiwpaapzl.com^
@@ -179500,6 +179518,7 @@ dlsdk.appsflyer.com^
 ||tnnfecqadqzck.online^
 ||tnnpnhigewrcl.site^
 ||tnnugxbvcszsn.site^
+||tnpkgrannam.com^
 ||tnrbbprsbikudv.com^
 ||tnrlowinajjgu.site^
 ||tnsgzlbrotxir.store^
@@ -180576,6 +180595,7 @@ dlsdk.appsflyer.com^
 ||uaqwncrmgsyvw.online^
 ||uarlonjzgxvlb.site^
 ||uarpzajluulqp.online^
+||uarsccjydrltw.space^
 ||uashiiaofghzv.space^
 ||uasxooeorosyz.site^
 ||uatwechiwfeef.space^
@@ -182053,6 +182073,7 @@ dlsdk.appsflyer.com^
 ||varyingwolfsmile.com^
 ||varyresponsible.com^
 ||vasebasin.info^
+||vaseletabidebespurt.cfd^
 ||vaslycidaeclotty.cfd^
 ||vasstycom.com^
 ||vast-size.com^
@@ -182839,6 +182860,7 @@ dlsdk.appsflyer.com^
 ||vpynfxjszamas.space^
 ||vqbrvsizdcxzv.space^
 ||vqdqbloehwafw.online^
+||vqduranokzgek.online^
 ||vqdxejiolkutu.website^
 ||vqegwfgpmnrrc.site^
 ||vqeireljfvzlg.online^
@@ -182904,6 +182926,7 @@ dlsdk.appsflyer.com^
 ||vsedyfpddfpyz.site^
 ||vsezkxtemiqkt.website^
 ||vsftuxqhmhuax.space^
+||vsftwdeiohoxr.space^
 ||vsjoderczncr.com^
 ||vskfhfqsvurqy.online^
 ||vsksdftatdnwg.site^
@@ -184244,6 +184267,7 @@ dlsdk.appsflyer.com^
 ||wofulleafed.com^
 ||wogcachinaeuryale.cfd^
 ||wogglehydrae.com^
+||wohgezrtcyrgq.site^
 ||woiboszhctgja.space^
 ||wojanpkkxcntg.website^
 ||wojkdhedrwich.space^
@@ -184277,6 +184301,7 @@ dlsdk.appsflyer.com^
 ||wonvlbctthsve.online^
 ||woodcompartment.com^
 ||woodcushionfounded.com^
+||woodinesinopis.cfd^
 ||woodishrhaphes.click^
 ||woodracial.com^
 ||woodsfalsie.com^
@@ -185177,6 +185202,7 @@ dlsdk.appsflyer.com^
 ||xjyzuvwjcvixx.space^
 ||xjzkkbfqfotbc.space^
 ||xkavrcwjklaitf.com^
+||xkavsyatutfuo.online^
 ||xkbqnlzzkcdbh.site^
 ||xkcjchvzhrtio.com^
 ||xkcsdxyexvzgj.site^
@@ -185712,6 +185738,7 @@ dlsdk.appsflyer.com^
 ||xyqmulylfoizu.online^
 ||xyqumljcicsriz.com^
 ||xyridgoemot.cyou^
+||xyrisgambes.cyou^
 ||xyroxqxhjcjzd.store^
 ||xysterrevulse.cyou^
 ||xyuqvvrvdmelc.space^
@@ -186530,6 +186557,7 @@ dlsdk.appsflyer.com^
 ||ytdayhyefpxcp.website^
 ||ytdptytbrzrvz.site^
 ||yterxv.com^
+||ytgb2ttbgpygl1b.cfd^
 ||ytgqhzfahpcep.site^
 ||ythisggnlpwyg.online^
 ||ytibejpiwuucg.online^
@@ -186679,6 +186707,7 @@ dlsdk.appsflyer.com^
 ||yxotplbeomsyt.space^
 ||yxoygmeyhpxnf.site^
 ||yxppsujpuvdpe.space^
+||yxrcsyxepbbpn.space^
 ||yxrlvfirqiave.website^
 ||yxrztudaxbejo.website^
 ||yxrzwtveozhfv.website^
@@ -188868,12 +188897,14 @@ dlsdk.appsflyer.com^
 ||ackprovided.com^
 ||ackvainly.com^
 ||acornbreeze.mobi^
+||acornharbor.me^
 ||acornorchid.com^
 ||adorablebass.com^
 ||adorablebonnet.biz^
 ||adorablecheese.org^
 ||adorableflag.com^
 ||adorableorchid.com^
+||adorableplate.me^
 ||aforearound.com^
 ||agatebrook.info^
 ||agateharbor.biz^
@@ -189659,6 +189690,7 @@ dlsdk.appsflyer.com^
 ||zeniththunder.com^
 ||zestyalto.com^
 ||zestybass.com^
+||zestybrick.me^
 ||zestycreek.com^
 ||zestykayak.com^
 ||zestynight.com^
@@ -198174,6 +198206,7 @@ dlsdk.appsflyer.com^
 ||audioarctic.com^
 ||autoanew.com^
 ||autoappearancetraining.com^
+||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
 ||autoowns.com^
