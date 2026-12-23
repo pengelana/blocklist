@@ -6925,7 +6925,6 @@ d3-analytics.top
 delic.dev
 e2-analytics.xyz
 fg-analytics.biz
-flow.dev.digitalgenius.com
 frequent-apple.sbs
 grant-member.pro
 great-fade.sbs
@@ -6936,8 +6935,6 @@ m1-analytics.top
 markusio.org
 mechanical-orange.top
 mg-analytics.sbs
-mw.dev.digitalgenius.com
-mw.qa.digitalgenius.com
 mythical-k281.lol
 pace-draft.sbs
 rebel-pause.xyz
@@ -7028,33 +7025,22 @@ better-openclaw.dev
 block-uh.api.aguativaconnection.com.br
 carpet-sail.com
 chief-ignite.pro
-claude-triage-staging.vocus.cc
 cms.yourpower.ch
 ctfp.net
 docs.junlim.org
 domain-nexo.com
 e92jeda.cfd
 fashion-chicken.com
-flow.eu.digitalgenius.com
-flow.qa.digitalgenius.com
-flow.us.digitalgenius.com
 football-attraction.pro
 forecast-chaos.com
-gateway-ecs-fargate.kortix.com
 geoip-jm.com
 ggroovek.org
-golem.pointfive.co
 hair-result.xyz
 headscale-ui.belleone.ai
 imperialcalmme.com
 impress-lineage.com
 join.wullup.com
 jojocal.com
-mcp.suprsend.com
-mcp-staging.suprsend.com
-mcp-staging2.suprsend.com
-mw.eu.digitalgenius.com
-mw.us.digitalgenius.com
 picstat-server.eidoloncorp.com
 r9-lotus-poc-x8a7dq41-webhook.1moby.tech
 relaxation-seed.xyz
@@ -8747,3 +8733,13 @@ wpopupmakerr.com
 
 /wp-imcludes/
 /wp_comment_spammer.py
+
+# Reference: https://www.infoblox.com/blog/threat-intelligence/detour-dog-dns-malware-powers-strela-stealer-campaigns
+# Reference: https://github.com/infobloxopen/threat-intelligence/blob/main/indicators/csv/detour_dog_20250930_iocs.csv
+
+betelgeuserigel.com
+cdn-routing.com
+dns-routing.com
+flow-distributor.com
+knowableuniverse.com
+msgdetox.com

@@ -33,7 +33,7 @@
 [ OK ]     2,148 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   207,867 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   207,893 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,694 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -69,21 +69,21 @@
 [ OK ]     1,633 src/blacklist/marco-acorte_antispam-it.txt
 [ OK ]     2,355 src/blacklist/matomo_org_spammers.txt
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
-[ OK ]    69,593 src/blacklist/oisd_small.txt
+[ OK ]    69,675 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   148,881 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   148,890 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,649 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    50,970 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    51,004 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
-[ OK ]   523,103 src/blacklist/smet_cz_nrd_today.txt
+[ OK ]   553,133 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,119 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/404_tds.txt
 [ OK ]        56 src/blacklist/stamparm/malicious/abcsoup.txt
-[ OK ]     1,116 src/blacklist/stamparm/malicious/adaptix_c2.txt
+[ OK ]     1,115 src/blacklist/stamparm/malicious/adaptix_c2.txt
 [ OK ]        50 src/blacklist/stamparm/malicious/aether_c2.txt
 [ OK ]        15 src/blacklist/stamparm/malicious/aiinfraguard.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/alchimist_c2.txt
@@ -92,39 +92,39 @@
 [ OK ]     4,420 src/blacklist/stamparm/malicious/android_hiddad.txt
 [ OK ]        14 src/blacklist/stamparm/malicious/araneida.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/arl.txt
-[ OK ]    18,826 src/blacklist/stamparm/malicious/artexai.txt
+[ OK ]     4,799 src/blacklist/stamparm/malicious/artexai.txt
 [ OK ]        11 src/blacklist/stamparm/malicious/bad_proxy.txt
-[ OK ]     1,110 src/blacklist/stamparm/malicious/bad_script.txt
-[ OK ]     3,949 src/blacklist/stamparm/malicious/bad_service.txt
+[ OK ]     1,108 src/blacklist/stamparm/malicious/bad_script.txt
+[ OK ]     3,945 src/blacklist/stamparm/malicious/bad_service.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/bitrixcore.txt
 [ OK ]       865 src/blacklist/stamparm/malicious/black_tds.txt
 [ OK ]        25 src/blacklist/stamparm/malicious/bossai.txt
 [ OK ]        70 src/blacklist/stamparm/malicious/brc4.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/brchecker.txt
-[ OK ]    29,523 src/blacklist/stamparm/malicious/browser_locker.txt
+[ OK ]    29,522 src/blacklist/stamparm/malicious/browser_locker.txt
 [ OK ]       428 src/blacklist/stamparm/malicious/c2_panel.txt
-[ OK ]       404 src/blacklist/stamparm/malicious/cairn.txt
+[ OK ]       401 src/blacklist/stamparm/malicious/cairn.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/caldera_c2.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/chromekatz.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/cloakndagger_c2.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/coreimpact.txt
 [ OK ]        35 src/blacklist/stamparm/malicious/covenant.txt
-[ OK ]       774 src/blacklist/stamparm/malicious/cyberstrikeai.txt
-[ OK ]     2,168 src/blacklist/stamparm/malicious/deepseekharness.txt
-[ OK ]         8 src/blacklist/stamparm/malicious/deimos_c2.txt
+[ OK ]       773 src/blacklist/stamparm/malicious/cyberstrikeai.txt
+[ OK ]     2,164 src/blacklist/stamparm/malicious/deepseekharness.txt
+[ OK ]         7 src/blacklist/stamparm/malicious/deimos_c2.txt
 [ OK ]        10 src/blacklist/stamparm/malicious/domain_shadowing.txt
-[ OK ]        63 src/blacklist/stamparm/malicious/ek_angler.txt
+[ OK ]        61 src/blacklist/stamparm/malicious/ek_angler.txt
 [ OK ]        13 src/blacklist/stamparm/malicious/ek_bottle.txt
 [ OK ]         1 src/blacklist/stamparm/malicious/ek_capesand.txt
-[ OK ]    23,797 src/blacklist/stamparm/malicious/ek_clearfake-1.txt
-[ OK ]    71,056 src/blacklist/stamparm/malicious/ek_clearfake.txt
+[ OK ]    23,886 src/blacklist/stamparm/malicious/ek_clearfake-1.txt
+[ OK ]    66,908 src/blacklist/stamparm/malicious/ek_clearfake.txt
 [ OK ]        84 src/blacklist/stamparm/malicious/ek_fallout.txt
 [ OK ]       242 src/blacklist/stamparm/malicious/ek_generic.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/ek_goon.txt
 [ OK ]        27 src/blacklist/stamparm/malicious/ek_grandsoft.txt
 [ OK ]         4 src/blacklist/stamparm/malicious/ek_greenflash.txt
 [ OK ]        11 src/blacklist/stamparm/malicious/ek_kaixin.txt
-[ OK ]     1,966 src/blacklist/stamparm/malicious/ek_landupdate808.txt
+[ OK ]     1,944 src/blacklist/stamparm/malicious/ek_landupdate808.txt
 [ OK ]     7,143 src/blacklist/stamparm/malicious/ek_magnitude.txt
 [ OK ]         6 src/blacklist/stamparm/malicious/ek_neutrino.txt
 [ OK ]         4 src/blacklist/stamparm/malicious/ek_nuclear.txt
@@ -140,47 +140,48 @@
 [ OK ]         3 src/blacklist/stamparm/malicious/ek_trillium.txt
 [ OK ]        30 src/blacklist/stamparm/malicious/ek_underminer.txt
 [ OK ]     2,247 src/blacklist/stamparm/malicious/ek_vextrio.txt
-[ OK ]     2,040 src/blacklist/stamparm/malicious/ek_zphp.txt
+[ OK ]     1,869 src/blacklist/stamparm/malicious/ek_zphp.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/elf_microsocks.txt
 [ OK ]         4 src/blacklist/stamparm/malicious/elf_reversessh.txt
 [ OK ]        48 src/blacklist/stamparm/malicious/errtraffic_tds.txt
-[ OK ]     1,765 src/blacklist/stamparm/malicious/evilginx.txt
+[ OK ]     1,762 src/blacklist/stamparm/malicious/evilginx.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/filebroser.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/freepbxcore.txt
-[ OK ]         8 src/blacklist/stamparm/malicious/generic_tds.txt
+[ OK ]        29 src/blacklist/stamparm/malicious/generic_tds.txt
 [ OK ]       400 src/blacklist/stamparm/malicious/georgeginx.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/ghostframe.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/ghostshell_c2.txt
-[ OK ]     1,094 src/blacklist/stamparm/malicious/gophish.txt
-[ OK ]     1,257 src/blacklist/stamparm/malicious/hak5cloud_c2.txt
-[ OK ]     1,101 src/blacklist/stamparm/malicious/havoc.txt
+[ OK ]     1,079 src/blacklist/stamparm/malicious/gophish.txt
+[ OK ]     1,246 src/blacklist/stamparm/malicious/hak5cloud_c2.txt
+[ OK ]     1,094 src/blacklist/stamparm/malicious/havoc.txt
 [ OK ]        64 src/blacklist/stamparm/malicious/help_tds.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/hermes_c2.txt
-[ OK ]    16,142 src/blacklist/stamparm/malicious/hotejka_tds.txt
+[ OK ]    16,168 src/blacklist/stamparm/malicious/hotejka_tds.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/install_capital.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/install_cube.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/interactsh.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/katyabot.txt
-[ OK ]     4,588 src/blacklist/stamparm/malicious/keitaro_tds.txt
+[ OK ]     4,568 src/blacklist/stamparm/malicious/keitaro_tds.txt
 [ OK ]        42 src/blacklist/stamparm/malicious/khepri_c2.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/ligolo_tunnel.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/llm_hijacking.txt
-[ OK ]    15,638 src/blacklist/stamparm/malicious/magentocore.txt
+[ OK ]    15,635 src/blacklist/stamparm/malicious/magentocore.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/medusa_c2.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/merlin_c2.txt
-[ OK ]       127 src/blacklist/stamparm/malicious/metasploit.txt
+[ OK ]       124 src/blacklist/stamparm/malicious/metasploit.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/mini_c2.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/modxcore.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/moneybadgers_tds.txt
 [ OK ]         8 src/blacklist/stamparm/malicious/msau_autouploader.txt
-[ OK ]     1,177 src/blacklist/stamparm/malicious/mythic.txt
+[ OK ]     1,170 src/blacklist/stamparm/malicious/mythic.txt
 [ OK ]         1 src/blacklist/stamparm/malicious/nameless_c2.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/nexus_c2.txt
 [ OK ]        15 src/blacklist/stamparm/malicious/nighthawk.txt
+[ OK ]         1 src/blacklist/stamparm/malicious/nik_c2.txt
 [ OK ]        10 src/blacklist/stamparm/malicious/nimplant.txt
 [ OK ]         3 src/blacklist/stamparm/malicious/oktosai.txt
 [ OK ]        14 src/blacklist/stamparm/malicious/openxcore.txt
-[ OK ]        48 src/blacklist/stamparm/malicious/parrot_tds.txt
+[ OK ]        46 src/blacklist/stamparm/malicious/parrot_tds.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/pentagi.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/perfaudcore.txt
 [ OK ]        37 src/blacklist/stamparm/malicious/perswaysion.txt
@@ -190,13 +191,13 @@
 [ OK ]        71 src/blacklist/stamparm/malicious/prometheus_tds.txt
 [ OK ]         1 src/blacklist/stamparm/malicious/proxychanger.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/psransom_c2.txt
-[ OK ]        97 src/blacklist/stamparm/malicious/pushbug.txt
+[ OK ]        96 src/blacklist/stamparm/malicious/pushbug.txt
 [ OK ]         2 src/blacklist/stamparm/malicious/pyramid_c2.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/python_byob.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/redguard.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/redwarden.txt
 [ OK ]         8 src/blacklist/stamparm/malicious/robloxcore.txt
-[ OK ]        26 src/blacklist/stamparm/malicious/rogue_dns.txt
+[ OK ]        24 src/blacklist/stamparm/malicious/rogue_dns.txt
 [ OK ]     2,169 src/blacklist/stamparm/malicious/savvyseahorse_tds.txt
 [ OK ]        15 src/blacklist/stamparm/malicious/scareware.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/shadow_c2.txt
@@ -204,7 +205,7 @@
 [NOK ]         0 src/blacklist/stamparm/malicious/shellcodec2.txt
 [ OK ]       117 src/blacklist/stamparm/malicious/sliver.txt
 [ OK ]         3 src/blacklist/stamparm/malicious/sms_flooder.txt
-[ OK ]     4,320 src/blacklist/stamparm/malicious/socgholish.txt
+[ OK ]     4,314 src/blacklist/stamparm/malicious/socgholish.txt
 [ OK ]        31 src/blacklist/stamparm/malicious/spamtool.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/spiderlabs_responder.txt
 [ OK ]        91 src/blacklist/stamparm/malicious/supershell_c2.txt
@@ -217,7 +218,7 @@
 [NOK ]         0 src/blacklist/stamparm/malicious/viper.txt
 [ OK ]         4 src/blacklist/stamparm/malicious/wisp_c2.txt
 [ OK ]     1,822 src/blacklist/stamparm/malicious/woof.txt
-[ OK ]     7,835 src/blacklist/stamparm/malicious/wp_inject.txt
+[ OK ]     7,827 src/blacklist/stamparm/malicious/wp_inject.txt
 [ OK ]         9 src/blacklist/stamparm/malicious/wraithnet.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/xiebroc2.txt
 [ OK ]         7 src/blacklist/stamparm/malicious/z_tds.txt
@@ -225,7 +226,7 @@
 [NOK ]         0 src/blacklist/stamparm/malicious/zshell_c2.txt
 [NOK ]         0 src/blacklist/stamparm/malware/0bj3ctivity.txt
 [ OK ]         8 src/blacklist/stamparm/malware/0debug.txt
-[ OK ]     3,842 src/blacklist/stamparm/malware/0ktapus.txt
+[ OK ]     3,841 src/blacklist/stamparm/malware/0ktapus.txt
 [ OK ]         4 src/blacklist/stamparm/malware/0mega.txt
 [NOK ]         0 src/blacklist/stamparm/malware/0x00_ransomware.txt
 [NOK ]         0 src/blacklist/stamparm/malware/0xthief.txt
@@ -299,7 +300,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/android_acecard.txt
 [ OK ]        28 src/blacklist/stamparm/malware/android_actionspy.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_adrd.txt
-[ OK ]        97 src/blacklist/stamparm/malware/android_ahmythrat.txt
+[ OK ]        98 src/blacklist/stamparm/malware/android_ahmythrat.txt
 [ OK ]        24 src/blacklist/stamparm/malware/android_airavat.txt
 [ OK ]        20 src/blacklist/stamparm/malware/android_airbot.txt
 [ OK ]        22 src/blacklist/stamparm/malware/android_ajina.txt
@@ -317,8 +318,8 @@
 [NOK ]         0 src/blacklist/stamparm/malware/android_autolycos.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_awspy.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_backflash.txt
-[ OK ]        95 src/blacklist/stamparm/malware/android_badbox.txt
-[ OK ]    10,563 src/blacklist/stamparm/malware/android_bankbot.txt
+[ OK ]        94 src/blacklist/stamparm/malware/android_badbox.txt
+[ OK ]    10,543 src/blacklist/stamparm/malware/android_bankbot.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_bankun.txt
 [ OK ]        29 src/blacklist/stamparm/malware/android_basbanke.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_basebridge.txt
@@ -329,7 +330,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/android_blankbot.txt
 [ OK ]        50 src/blacklist/stamparm/malware/android_boomslang.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_boxer.txt
-[ OK ]        55 src/blacklist/stamparm/malware/android_brokewell.txt
+[ OK ]        54 src/blacklist/stamparm/malware/android_brokewell.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_buhsam.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_busygasper.txt
 [ OK ]         5 src/blacklist/stamparm/malware/android_calibar.txt
@@ -363,16 +364,16 @@
 [ OK ]        17 src/blacklist/stamparm/malware/android_eaglemsgspy.txt
 [ OK ]         4 src/blacklist/stamparm/malware/android_eaglespy.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_enesoluty.txt
-[ OK ]     2,841 src/blacklist/stamparm/malware/android_ermac.txt
+[ OK ]     2,840 src/blacklist/stamparm/malware/android_ermac.txt
 [ OK ]         4 src/blacklist/stamparm/malware/android_escobar.txt
 [ OK ]        53 src/blacklist/stamparm/malware/android_eventbot.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_ewalls.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_ewind.txt
-[ OK ]     3,544 src/blacklist/stamparm/malware/android_exobot.txt
+[ OK ]     3,543 src/blacklist/stamparm/malware/android_exobot.txt
 [ OK ]        25 src/blacklist/stamparm/malware/android_exodus.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_exprespam.txt
 [ OK ]        30 src/blacklist/stamparm/malware/android_facestealer.txt
-[ OK ]    55,281 src/blacklist/stamparm/malware/android_fakeapp.txt
+[ OK ]    55,101 src/blacklist/stamparm/malware/android_fakeapp.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_fakebanco.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_fakedown.txt
 [ OK ]       128 src/blacklist/stamparm/malware/android_fakeinst.txt
@@ -386,6 +387,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/android_feabme.txt
 [ OK ]        40 src/blacklist/stamparm/malware/android_fleckpe.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_flexispy.txt
+[ OK ]         3 src/blacklist/stamparm/malware/android_flexstarling.txt
 [ OK ]     3,103 src/blacklist/stamparm/malware/android_flubot.txt
 [ OK ]        15 src/blacklist/stamparm/malware/android_fluhorse.txt
 [ OK ]         7 src/blacklist/stamparm/malware/android_fobus.txt
@@ -428,7 +430,7 @@
 [ OK ]     5,635 src/blacklist/stamparm/malware/android_hydra.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_ibanking.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_iconosys.txt
-[ OK ]     4,988 src/blacklist/stamparm/malware/android_joker.txt
+[ OK ]     4,943 src/blacklist/stamparm/malware/android_joker.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_jsmshider.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_kbuster.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_kemoge.txt
@@ -450,14 +452,15 @@
 [ OK ]         1 src/blacklist/stamparm/malware/android_maxit.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_mazar.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_megasrat.txt
-[ OK ]    25,410 src/blacklist/stamparm/malware/android_mellat.txt
+[ OK ]    25,409 src/blacklist/stamparm/malware/android_mellat.txt
 [ OK ]        13 src/blacklist/stamparm/malware/android_mirax.txt
 [ OK ]         6 src/blacklist/stamparm/malware/android_mmrat.txt
 [ OK ]         4 src/blacklist/stamparm/malware/android_mobok.txt
 [ OK ]         4 src/blacklist/stamparm/malware/android_mobstspy.txt
 [ OK ]         4 src/blacklist/stamparm/malware/android_monokle.txt
+[ OK ]         2 src/blacklist/stamparm/malware/android_morpheus.txt
 [ OK ]         6 src/blacklist/stamparm/malware/android_nativeworm.txt
-[ OK ]       216 src/blacklist/stamparm/malware/android_ngate.txt
+[ OK ]       218 src/blacklist/stamparm/malware/android_ngate.txt
 [ OK ]         3 src/blacklist/stamparm/malware/android_notcompatible.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_oblivionrat.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_oneclickfraud.txt
@@ -482,7 +485,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/android_qdplugin.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_qwizzserial.txt
 [ OK ]         5 src/blacklist/stamparm/malware/android_raddex.txt
-[ OK ]        12 src/blacklist/stamparm/malware/android_rafelrat.txt
+[ OK ]        11 src/blacklist/stamparm/malware/android_rafelrat.txt
 [ OK ]        44 src/blacklist/stamparm/malware/android_ransomware.txt
 [ OK ]        56 src/blacklist/stamparm/malware/android_rathat.txt
 [ OK ]         4 src/blacklist/stamparm/malware/android_ratmilad.txt
@@ -515,13 +518,14 @@
 [ OK ]        43 src/blacklist/stamparm/malware/android_sparkkitty.txt
 [ OK ]         5 src/blacklist/stamparm/malware/android_spinok.txt
 [ OK ]     1,247 src/blacklist/stamparm/malware/android_spynote.txt
-[ OK ]       881 src/blacklist/stamparm/malware/android_spysolrrat.txt
+[ OK ]         4 src/blacklist/stamparm/malware/android_spyrtacus.txt
+[ OK ]       879 src/blacklist/stamparm/malware/android_spysolrrat.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_spytekcell.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_stels.txt
 [ OK ]         8 src/blacklist/stamparm/malware/android_surxrat.txt
 [ OK ]        49 src/blacklist/stamparm/malware/android_svpeng.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_swanalitics.txt
-[ OK ]        46 src/blacklist/stamparm/malware/android_teabot.txt
+[ OK ]        45 src/blacklist/stamparm/malware/android_teabot.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_teelog.txt
 [ OK ]        16 src/blacklist/stamparm/malware/android_telerat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_tetus.txt
@@ -533,7 +537,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/android_tonclank.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_torec.txt
 [ OK ]        96 src/blacklist/stamparm/malware/android_triada.txt
-[ OK ]        26 src/blacklist/stamparm/malware/android_ultramob.txt
+[ OK ]        27 src/blacklist/stamparm/malware/android_ultramob.txt
 [ OK ]         2 src/blacklist/stamparm/malware/android_uracto.txt
 [ OK ]         1 src/blacklist/stamparm/malware/android_usbcleaver.txt
 [NOK ]         0 src/blacklist/stamparm/malware/android_vankerat.txt
@@ -582,7 +586,7 @@
 [ OK ]       176 src/blacklist/stamparm/malware/apt_27.txt
 [ OK ]        15 src/blacklist/stamparm/malware/apt_30.txt
 [ OK ]       111 src/blacklist/stamparm/malware/apt_33.txt
-[ OK ]       437 src/blacklist/stamparm/malware/apt_37.txt
+[ OK ]       435 src/blacklist/stamparm/malware/apt_37.txt
 [ OK ]        11 src/blacklist/stamparm/malware/apt_38.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_45.txt
 [ OK ]         6 src/blacklist/stamparm/malware/apt_48.txt
@@ -591,7 +595,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/apt_68.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_73.txt
 [ OK ]       106 src/blacklist/stamparm/malware/apt_aoqindragon.txt
-[ OK ]        73 src/blacklist/stamparm/malware/apt_appin.txt
+[ OK ]        72 src/blacklist/stamparm/malware/apt_appin.txt
 [ OK ]        80 src/blacklist/stamparm/malware/apt_aridviper.txt
 [ OK ]        43 src/blacklist/stamparm/malware/apt_arraghouls.txt
 [ OK ]        11 src/blacklist/stamparm/malware/apt_atlascross.txt
@@ -600,14 +604,14 @@
 [ OK ]        27 src/blacklist/stamparm/malware/apt_badmagic.txt
 [ OK ]       188 src/blacklist/stamparm/malware/apt_bahamut.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_banishedkitten.txt
-[ OK ]       560 src/blacklist/stamparm/malware/apt_barium.txt
+[ OK ]       562 src/blacklist/stamparm/malware/apt_barium.txt
 [ OK ]        21 src/blacklist/stamparm/malware/apt_batshadow.txt
 [ OK ]       244 src/blacklist/stamparm/malware/apt_bisonal.txt
 [ OK ]       488 src/blacklist/stamparm/malware/apt_bitter.txt
 [ OK ]       120 src/blacklist/stamparm/malware/apt_blackgear.txt
 [ OK ]        46 src/blacklist/stamparm/malware/apt_blacktech.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_bladedfeline.txt
-[ OK ]        64 src/blacklist/stamparm/malware/apt_blindeagle.txt
+[ OK ]       359 src/blacklist/stamparm/malware/apt_blindeagle.txt
 [ OK ]        11 src/blacklist/stamparm/malware/apt_bloodywolf.txt
 [ OK ]     2,134 src/blacklist/stamparm/malware/apt_bluenoroff.txt
 [ OK ]         2 src/blacklist/stamparm/malware/apt_blueprint.txt
@@ -620,13 +624,13 @@
 [NOK ]         0 src/blacklist/stamparm/malware/apt_caracalkitten.txt
 [ OK ]        16 src/blacklist/stamparm/malware/apt_carbonspider.txt
 [ OK ]         9 src/blacklist/stamparm/malware/apt_carderbee.txt
-[ OK ]        32 src/blacklist/stamparm/malware/apt_careto.txt
+[ OK ]        31 src/blacklist/stamparm/malware/apt_careto.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_casper.txt
 [ OK ]         9 src/blacklist/stamparm/malware/apt_cavernmanticore.txt
 [ OK ]        15 src/blacklist/stamparm/malware/apt_cdt.txt
 [ OK ]        69 src/blacklist/stamparm/malware/apt_chafer.txt
 [ OK ]        59 src/blacklist/stamparm/malware/apt_chamelgang.txt
-[ OK ]     2,328 src/blacklist/stamparm/malware/apt_charmingkitten.txt
+[ OK ]     2,300 src/blacklist/stamparm/malware/apt_charmingkitten.txt
 [ OK ]        15 src/blacklist/stamparm/malware/apt_cleaver.txt
 [ OK ]       217 src/blacklist/stamparm/malware/apt_cloudatlas.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_cloudwizard.txt
@@ -652,14 +656,14 @@
 [ OK ]       519 src/blacklist/stamparm/malware/apt_dnspionage.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_docless.txt
 [ OK ]        23 src/blacklist/stamparm/malware/apt_domestickitten.txt
-[ OK ]       947 src/blacklist/stamparm/malware/apt_donot.txt
+[ OK ]       957 src/blacklist/stamparm/malware/apt_donot.txt
 [ OK ]        10 src/blacklist/stamparm/malware/apt_downex.txt
 [ OK ]        14 src/blacklist/stamparm/malware/apt_dragonok.txt
 [ OK ]         4 src/blacklist/stamparm/malware/apt_driftingcloud.txt
 [ OK ]       806 src/blacklist/stamparm/malware/apt_duke.txt
 [ OK ]         9 src/blacklist/stamparm/malware/apt_dunequixote.txt
-[ OK ]        36 src/blacklist/stamparm/malware/apt_dustspecter.txt
-[ OK ]        15 src/blacklist/stamparm/malware/apt_dustsquad.txt
+[ OK ]        34 src/blacklist/stamparm/malware/apt_dustspecter.txt
+[ OK ]        16 src/blacklist/stamparm/malware/apt_dustsquad.txt
 [ OK ]        94 src/blacklist/stamparm/malware/apt_earthberberoka.txt
 [ OK ]        78 src/blacklist/stamparm/malware/apt_earthestries.txt
 [ OK ]         7 src/blacklist/stamparm/malware/apt_earthhundun.txt
@@ -682,7 +686,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/apt_fruityarmor.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_gallmaker.txt
 [ OK ]    10,326 src/blacklist/stamparm/malware/apt_gamaredon-1.txt
-[ OK ]    51,608 src/blacklist/stamparm/malware/apt_gamaredon.txt
+[ OK ]    51,606 src/blacklist/stamparm/malware/apt_gamaredon.txt
 [ OK ]       272 src/blacklist/stamparm/malware/apt_gaza.txt
 [ OK ]        41 src/blacklist/stamparm/malware/apt_ghostemperor.txt
 [ OK ]         2 src/blacklist/stamparm/malware/apt_glasses.txt
@@ -722,20 +726,21 @@
 [ OK ]        84 src/blacklist/stamparm/malware/apt_irontiger.txt
 [ OK ]        13 src/blacklist/stamparm/malware/apt_isoon.txt
 [ OK ]        24 src/blacklist/stamparm/malware/apt_judgmentpanda.txt
+[ OK ]         8 src/blacklist/stamparm/malware/apt_junglebamboo.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_kapeka.txt
 [ OK ]         9 src/blacklist/stamparm/malware/apt_karakurt.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_kasablanka.txt
 [ OK ]        59 src/blacklist/stamparm/malware/apt_ke3chang.txt
 [ OK ]        92 src/blacklist/stamparm/malware/apt_keyboy.txt
-[ OK ]    31,272 src/blacklist/stamparm/malware/apt_kimsuky.txt
+[ OK ]    30,868 src/blacklist/stamparm/malware/apt_kimsuky.txt
 [ OK ]       580 src/blacklist/stamparm/malware/apt_kun3.txt
-[ OK ]    10,811 src/blacklist/stamparm/malware/apt_lazarus.txt
+[ OK ]    10,798 src/blacklist/stamparm/malware/apt_lazarus.txt
 [ OK ]        18 src/blacklist/stamparm/malware/apt_lazyscripter.txt
 [ OK ]         7 src/blacklist/stamparm/malware/apt_leafminer.txt
-[ OK ]       355 src/blacklist/stamparm/malware/apt_librarianghouls.txt
+[ OK ]       353 src/blacklist/stamparm/malware/apt_librarianghouls.txt
 [ OK ]         4 src/blacklist/stamparm/malware/apt_longhorn.txt
 [ OK ]         6 src/blacklist/stamparm/malware/apt_longnosedgoblin.txt
-[ OK ]        51 src/blacklist/stamparm/malware/apt_lotusblossom.txt
+[ OK ]        60 src/blacklist/stamparm/malware/apt_lotusblossom.txt
 [ OK ]        56 src/blacklist/stamparm/malware/apt_luckycat.txt
 [ OK ]         7 src/blacklist/stamparm/malware/apt_luminousmoth.txt
 [ OK ]        46 src/blacklist/stamparm/malware/apt_lyceum.txt
@@ -752,10 +757,10 @@
 [ OK ]         1 src/blacklist/stamparm/malware/apt_motorbeacon.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_moustachedbouncer.txt
 [ OK ]        66 src/blacklist/stamparm/malware/apt_mudcarp.txt
-[ OK ]    37,497 src/blacklist/stamparm/malware/apt_muddywater.txt
-[ OK ]         4 src/blacklist/stamparm/malware/apt_murenshark.txt
-[ OK ]       315 src/blacklist/stamparm/malware/apt_mustangpanda.txt
-[ OK ]        64 src/blacklist/stamparm/malware/apt_naikon.txt
+[ OK ]    37,496 src/blacklist/stamparm/malware/apt_muddywater.txt
+[ OK ]         1 src/blacklist/stamparm/malware/apt_murenshark.txt
+[ OK ]       313 src/blacklist/stamparm/malware/apt_mustangpanda.txt
+[ OK ]        67 src/blacklist/stamparm/malware/apt_naikon.txt
 [ OK ]        45 src/blacklist/stamparm/malware/apt_nettraveler.txt
 [ OK ]         7 src/blacklist/stamparm/malware/apt_newsbeef.txt
 [ OK ]         3 src/blacklist/stamparm/malware/apt_newspenguin.txt
@@ -764,26 +769,27 @@
 [ OK ]         9 src/blacklist/stamparm/malware/apt_noname05716.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_novispy.txt
 [ OK ]        31 src/blacklist/stamparm/malware/apt_obsmogwai.txt
-[ OK ]       542 src/blacklist/stamparm/malware/apt_oceanlotus.txt
+[ OK ]       540 src/blacklist/stamparm/malware/apt_oceanlotus.txt
 [ OK ]        28 src/blacklist/stamparm/malware/apt_oilalpha.txt
-[ OK ]       221 src/blacklist/stamparm/malware/apt_oilrig.txt
+[ OK ]       220 src/blacklist/stamparm/malware/apt_oilrig.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_onyxsleet.txt
 [ OK ]        75 src/blacklist/stamparm/malware/apt_opera1er.txt
 [ OK ]        12 src/blacklist/stamparm/malware/apt_packrat.txt
 [ OK ]        91 src/blacklist/stamparm/malware/apt_paperwerewolf.txt
 [ OK ]        18 src/blacklist/stamparm/malware/apt_paragon.txt
-[ OK ]       784 src/blacklist/stamparm/malware/apt_patchwork.txt
+[ OK ]       783 src/blacklist/stamparm/malware/apt_patchwork.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_peepingtitle.txt
 [ OK ]     1,715 src/blacklist/stamparm/malware/apt_pegasus.txt
 [ OK ]        16 src/blacklist/stamparm/malware/apt_pittytiger.txt
 [ OK ]        58 src/blacklist/stamparm/malware/apt_pkplug.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_platinum.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_plumecastle.txt
+[ OK ]         6 src/blacklist/stamparm/malware/apt_plushdaemon.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_poisonneedles.txt
 [ OK ]       201 src/blacklist/stamparm/malware/apt_pokingthebear.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_polonium.txt
 [ OK ]         6 src/blacklist/stamparm/malware/apt_potao.txt
-[ OK ]       127 src/blacklist/stamparm/malware/apt_predator.txt
+[ OK ]       340 src/blacklist/stamparm/malware/apt_predator.txt
 [ OK ]        44 src/blacklist/stamparm/malware/apt_protopterus.txt
 [ OK ]         9 src/blacklist/stamparm/malware/apt_punishingowl.txt
 [ OK ]        11 src/blacklist/stamparm/malware/apt_purplehaze.txt
@@ -808,7 +814,7 @@
 [ OK ]         6 src/blacklist/stamparm/malware/apt_rusticweb.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_saguaro.txt
 [ OK ]         4 src/blacklist/stamparm/malware/apt_sandman.txt
-[ OK ]       336 src/blacklist/stamparm/malware/apt_sandworm.txt
+[ OK ]       335 src/blacklist/stamparm/malware/apt_sandworm.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_sauron.txt
 [ OK ]         6 src/blacklist/stamparm/malware/apt_scanbox.txt
 [ OK ]        80 src/blacklist/stamparm/malware/apt_scarletmimic.txt
@@ -818,10 +824,10 @@
 [ OK ]        10 src/blacklist/stamparm/malware/apt_shamoon.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_sharppanda.txt
 [ OK ]         2 src/blacklist/stamparm/malware/apt_shiqiang.txt
-[ OK ]     3,901 src/blacklist/stamparm/malware/apt_sidewinder.txt
+[ OK ]     3,896 src/blacklist/stamparm/malware/apt_sidewinder.txt
 [ OK ]        48 src/blacklist/stamparm/malware/apt_silence.txt
 [ OK ]         3 src/blacklist/stamparm/malware/apt_silencerlion.txt
-[ OK ]       252 src/blacklist/stamparm/malware/apt_silentlynx.txt
+[ OK ]       331 src/blacklist/stamparm/malware/apt_silentlynx.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_simbaa.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_skycloak.txt
 [ OK ]         8 src/blacklist/stamparm/malware/apt_snowman.txt
@@ -850,23 +856,28 @@
 [ OK ]         5 src/blacklist/stamparm/malware/apt_tempperiscope.txt
 [ OK ]         9 src/blacklist/stamparm/malware/apt_temptingcedar.txt
 [ OK ]        18 src/blacklist/stamparm/malware/apt_tengyunsnake.txt
-[ OK ]         4 src/blacklist/stamparm/malware/apt_thewizards.txt
-[ OK ]        56 src/blacklist/stamparm/malware/apt_tibet.txt
+[ OK ]        12 src/blacklist/stamparm/malware/apt_texonto.txt
+[ OK ]         5 src/blacklist/stamparm/malware/apt_thewizards.txt
+[ OK ]        58 src/blacklist/stamparm/malware/apt_tibet.txt
 [ OK ]        19 src/blacklist/stamparm/malware/apt_tick.txt
 [ OK ]        21 src/blacklist/stamparm/malware/apt_tidrone.txt
 [ OK ]        29 src/blacklist/stamparm/malware/apt_tinyscouts.txt
 [ OK ]        29 src/blacklist/stamparm/malware/apt_toddycat.txt
 [ OK ]       185 src/blacklist/stamparm/malware/apt_tortoiseshell.txt
-[ OK ]     6,801 src/blacklist/stamparm/malware/apt_transparenttribe.txt
+[ OK ]     6,773 src/blacklist/stamparm/malware/apt_transparenttribe.txt
 [ OK ]        18 src/blacklist/stamparm/malware/apt_triangulation.txt
 [ OK ]       338 src/blacklist/stamparm/malware/apt_turla.txt
 [ OK ]         8 src/blacklist/stamparm/malware/apt_tvrms.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_twistedpanda.txt
+[ OK ]        15 src/blacklist/stamparm/malware/apt_uat11587.txt
+[ OK ]         6 src/blacklist/stamparm/malware/apt_uat8302.txt
+[NOK ]         0 src/blacklist/stamparm/malware/apt_uat8837.txt
+[ OK ]         3 src/blacklist/stamparm/malware/apt_uat9244.txt
 [ OK ]       626 src/blacklist/stamparm/malware/apt_unc1151.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_unc215.txt
 [ OK ]        19 src/blacklist/stamparm/malware/apt_unc2190.txt
 [ OK ]         4 src/blacklist/stamparm/malware/apt_unc2447.txt
-[ OK ]       224 src/blacklist/stamparm/malware/apt_unc2452.txt
+[ OK ]       223 src/blacklist/stamparm/malware/apt_unc2452.txt
 [ OK ]     2,387 src/blacklist/stamparm/malware/apt_unc2465.txt
 [ OK ]        54 src/blacklist/stamparm/malware/apt_unc2529.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_unc2565.txt
@@ -893,17 +904,22 @@
 [NOK ]         0 src/blacklist/stamparm/malware/apt_unc5537.txt
 [ OK ]        16 src/blacklist/stamparm/malware/apt_unc5792.txt
 [ OK ]         3 src/blacklist/stamparm/malware/apt_unc5812.txt
-[ OK ]       141 src/blacklist/stamparm/malware/apt_unc5952.txt
+[ OK ]       134 src/blacklist/stamparm/malware/apt_unc5952.txt
 [ OK ]       206 src/blacklist/stamparm/malware/apt_unc5976.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_unc6293.txt
-[ OK ]     9,920 src/blacklist/stamparm/malware/apt_unc6353.txt
-[ OK ]    63,431 src/blacklist/stamparm/malware/apt_unc6691-1.txt
-[ OK ]     8,590 src/blacklist/stamparm/malware/apt_unc6691.txt
+[ OK ]     9,892 src/blacklist/stamparm/malware/apt_unc6353.txt
+[ OK ]    63,361 src/blacklist/stamparm/malware/apt_unc6691-1.txt
+[ OK ]     8,572 src/blacklist/stamparm/malware/apt_unc6691.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_unc6692.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_unc961.txt
-[ OK ]     1,259 src/blacklist/stamparm/malware/apt_unclassified.txt
+[ OK ]     1,306 src/blacklist/stamparm/malware/apt_unclassified.txt
 [ OK ]        41 src/blacklist/stamparm/malware/apt_ush.txt
+[ OK ]         5 src/blacklist/stamparm/malware/apt_uta0304.txt
+[ OK ]         6 src/blacklist/stamparm/malware/apt_uta0355.txt
+[ OK ]         4 src/blacklist/stamparm/malware/apt_uta0560.txt
+[ OK ]         8 src/blacklist/stamparm/malware/apt_uta0565.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_vajraeleph.txt
+[ OK ]     2,156 src/blacklist/stamparm/malware/apt_variston.txt
 [ OK ]        49 src/blacklist/stamparm/malware/apt_venomspider.txt
 [NOK ]         0 src/blacklist/stamparm/malware/apt_vicesociety.txt
 [ OK ]        56 src/blacklist/stamparm/malware/apt_viciouspanda.txt
@@ -912,9 +928,11 @@
 [ OK ]         7 src/blacklist/stamparm/malware/apt_volatilecedar.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_weakestlink.txt
 [ OK ]         7 src/blacklist/stamparm/malware/apt_webky.txt
+[NOK ]         0 src/blacklist/stamparm/malware/apt_webworm.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_whitecompany.txt
 [ OK ]         2 src/blacklist/stamparm/malware/apt_wickedpanda.txt
 [ OK ]         3 src/blacklist/stamparm/malware/apt_windshift.txt
+[ OK ]       174 src/blacklist/stamparm/malware/apt_wintego.txt
 [ OK ]        16 src/blacklist/stamparm/malware/apt_wintervivern.txt
 [ OK ]        85 src/blacklist/stamparm/malware/apt_wirte.txt
 [ OK ]        25 src/blacklist/stamparm/malware/apt_wuqiongdong.txt
@@ -945,10 +963,10 @@
 [NOK ]         0 src/blacklist/stamparm/malware/aspire.txt
 [ OK ]        25 src/blacklist/stamparm/malware/asruex.txt
 [ OK ]         9 src/blacklist/stamparm/malware/astarionrat.txt
-[ OK ]     3,715 src/blacklist/stamparm/malware/astaroth.txt
+[ OK ]     3,721 src/blacklist/stamparm/malware/astaroth.txt
 [ OK ]         1 src/blacklist/stamparm/malware/astrobot.txt
 [ OK ]         5 src/blacklist/stamparm/malware/astrolocker.txt
-[ OK ]     9,633 src/blacklist/stamparm/malware/asyncrat.txt
+[ OK ]     9,383 src/blacklist/stamparm/malware/asyncrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/aterale.txt
 [ OK ]        12 src/blacklist/stamparm/malware/athenagorat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/athenahttp.txt
@@ -972,7 +990,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/avaddon.txt
 [ OK ]         3 src/blacklist/stamparm/malware/avalanche.txt
 [NOK ]         0 src/blacklist/stamparm/malware/avast_ransomware.txt
-[ OK ]       821 src/blacklist/stamparm/malware/avemaria.txt
+[ OK ]       820 src/blacklist/stamparm/malware/avemaria.txt
 [ OK ]         2 src/blacklist/stamparm/malware/avonlo.txt
 [NOK ]         0 src/blacklist/stamparm/malware/avoslocker.txt
 [ OK ]        32 src/blacklist/stamparm/malware/avrecon.txt
@@ -982,19 +1000,19 @@
 [ OK ]         9 src/blacklist/stamparm/malware/axpergle.txt
 [ OK ]        10 src/blacklist/stamparm/malware/aybo.txt
 [ OK ]       124 src/blacklist/stamparm/malware/azalearat.txt
-[ OK ]     2,061 src/blacklist/stamparm/malware/azorult.txt
+[ OK ]     2,059 src/blacklist/stamparm/malware/azorult.txt
 [NOK ]         0 src/blacklist/stamparm/malware/aztro.txt
 [ OK ]        79 src/blacklist/stamparm/malware/babadeda.txt
 [ OK ]         1 src/blacklist/stamparm/malware/babmote.txt
 [ OK ]        13 src/blacklist/stamparm/malware/babuk.txt
 [ OK ]         2 src/blacklist/stamparm/malware/babybot.txt
 [NOK ]         0 src/blacklist/stamparm/malware/babyduck.txt
-[ OK ]         4 src/blacklist/stamparm/malware/babylonrat.txt
+[ OK ]         6 src/blacklist/stamparm/malware/babylonrat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/bachosens.txt
 [ OK ]         2 src/blacklist/stamparm/malware/backnet.txt
 [ OK ]         2 src/blacklist/stamparm/malware/backoff.txt
 [ OK ]         1 src/blacklist/stamparm/malware/badblock.txt
-[ OK ]         4 src/blacklist/stamparm/malware/badiis.txt
+[ OK ]        62 src/blacklist/stamparm/malware/badiis.txt
 [ OK ]         2 src/blacklist/stamparm/malware/badrabbit.txt
 [ OK ]         2 src/blacklist/stamparm/malware/balamid.txt
 [ OK ]       168 src/blacklist/stamparm/malware/baldr.txt
@@ -1009,7 +1027,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/bankerflux.txt
 [ OK ]         1 src/blacklist/stamparm/malware/bankiacry.txt
 [ OK ]         6 src/blacklist/stamparm/malware/bankpatch.txt
-[ OK ]     1,093 src/blacklist/stamparm/malware/banload.txt
+[ OK ]     1,061 src/blacklist/stamparm/malware/banload.txt
 [ OK ]         3 src/blacklist/stamparm/malware/banprox.txt
 [ OK ]        10 src/blacklist/stamparm/malware/banwarum.txt
 [ OK ]         2 src/blacklist/stamparm/malware/barkio.txt
@@ -1017,7 +1035,7 @@
 [ OK ]       145 src/blacklist/stamparm/malware/batloader.txt
 [ OK ]        10 src/blacklist/stamparm/malware/bayrob.txt
 [NOK ]         0 src/blacklist/stamparm/malware/bazaar_ransomware.txt
-[ OK ]       237 src/blacklist/stamparm/malware/bazarloader.txt
+[ OK ]       236 src/blacklist/stamparm/malware/bazarloader.txt
 [ OK ]        10 src/blacklist/stamparm/malware/bbtok.txt
 [ OK ]         4 src/blacklist/stamparm/malware/bby.txt
 [ OK ]         1 src/blacklist/stamparm/malware/bbz.txt
@@ -1034,7 +1052,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/benzona.txt
 [NOK ]         0 src/blacklist/stamparm/malware/bert.txt
 [ OK ]        16 src/blacklist/stamparm/malware/bestafera.txt
-[ OK ]       156 src/blacklist/stamparm/malware/betabot.txt
+[ OK ]       155 src/blacklist/stamparm/malware/betabot.txt
 [ OK ]         7 src/blacklist/stamparm/malware/bezigaterat.txt
 [ OK ]        91 src/blacklist/stamparm/malware/bianlian.txt
 [ OK ]       220 src/blacklist/stamparm/malware/bifrost.txt
@@ -1042,11 +1060,11 @@
 [ OK ]         2 src/blacklist/stamparm/malware/birddoor.txt
 [ OK ]         2 src/blacklist/stamparm/malware/biskvit.txt
 [ OK ]         1 src/blacklist/stamparm/malware/bitbyte.txt
-[ OK ]         1 src/blacklist/stamparm/malware/bitpaymer.txt
+[NOK ]         0 src/blacklist/stamparm/malware/bitpaymer.txt
 [ OK ]       292 src/blacklist/stamparm/malware/bitrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/bitshifter.txt
 [ OK ]         1 src/blacklist/stamparm/malware/bitstealer.txt
-[ OK ]       179 src/blacklist/stamparm/malware/blackbasta.txt
+[ OK ]       183 src/blacklist/stamparm/malware/blackbasta.txt
 [ OK ]         2 src/blacklist/stamparm/malware/blackbyte.txt
 [ OK ]         8 src/blacklist/stamparm/malware/blackdolphin.txt
 [NOK ]         0 src/blacklist/stamparm/malware/blackfield.txt
@@ -1057,7 +1075,7 @@
 [ OK ]         8 src/blacklist/stamparm/malware/blacklotus.txt
 [NOK ]         0 src/blacklist/stamparm/malware/blackmagic.txt
 [ OK ]         4 src/blacklist/stamparm/malware/blackmatter.txt
-[ OK ]        27 src/blacklist/stamparm/malware/blackmoon.txt
+[ OK ]        26 src/blacklist/stamparm/malware/blackmoon.txt
 [ OK ]       169 src/blacklist/stamparm/malware/blacknet.txt
 [NOK ]         0 src/blacklist/stamparm/malware/blacknevas.txt
 [ OK ]         1 src/blacklist/stamparm/malware/blacknixrat.txt
@@ -1070,7 +1088,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/blackshrantac.txt
 [ OK ]         1 src/blacklist/stamparm/malware/blacksquid.txt
 [ OK ]         7 src/blacklist/stamparm/malware/blackstrike.txt
-[NOK ]         0 src/blacklist/stamparm/malware/blacksuit_ransomware.txt
+[ OK ]         8 src/blacklist/stamparm/malware/blacksuit_ransomware.txt
 [NOK ]         0 src/blacklist/stamparm/malware/blackteam.txt
 [NOK ]         0 src/blacklist/stamparm/malware/blacktor.txt
 [ OK ]         3 src/blacklist/stamparm/malware/blackwater.txt
@@ -1175,7 +1193,7 @@
 [ OK ]         4 src/blacklist/stamparm/malware/cerbfyne.txt
 [ OK ]         1 src/blacklist/stamparm/malware/cerbu.txt
 [ OK ]        18 src/blacklist/stamparm/malware/cereals.txt
-[ OK ]         7 src/blacklist/stamparm/malware/certishell.txt
+[ OK ]         6 src/blacklist/stamparm/malware/certishell.txt
 [NOK ]         0 src/blacklist/stamparm/malware/cgnrat.txt
 [ OK ]        70 src/blacklist/stamparm/malware/chainshot.txt
 [ OK ]        67 src/blacklist/stamparm/malware/changeup.txt
@@ -1192,7 +1210,7 @@
 [ OK ]        11 src/blacklist/stamparm/malware/chimneysweep.txt
 [ OK ]         1 src/blacklist/stamparm/malware/chinachopper.txt
 [ OK ]         1 src/blacklist/stamparm/malware/chinoxy.txt
-[ OK ]         2 src/blacklist/stamparm/malware/chisbur.txt
+[ OK ]         1 src/blacklist/stamparm/malware/chisbur.txt
 [NOK ]         0 src/blacklist/stamparm/malware/chort.txt
 [ OK ]        25 src/blacklist/stamparm/malware/chromelevator.txt
 [ OK ]       121 src/blacklist/stamparm/malware/chromeloader.txt
@@ -1221,9 +1239,9 @@
 [ OK ]         3 src/blacklist/stamparm/malware/cmdstealer.txt
 [ OK ]         1 src/blacklist/stamparm/malware/coalabot.txt
 [ OK ]       140 src/blacklist/stamparm/malware/cobalt.txt
-[ OK ]     3,723 src/blacklist/stamparm/malware/cobaltstrike-1.txt
-[ OK ]     9,005 src/blacklist/stamparm/malware/cobaltstrike-2.txt
-[ OK ]     4,504 src/blacklist/stamparm/malware/cobaltstrike.txt
+[ OK ]     3,711 src/blacklist/stamparm/malware/cobaltstrike-1.txt
+[ OK ]     8,963 src/blacklist/stamparm/malware/cobaltstrike-2.txt
+[ OK ]     4,494 src/blacklist/stamparm/malware/cobaltstrike.txt
 [ OK ]         1 src/blacklist/stamparm/malware/cobianrat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/cobint.txt
 [ OK ]         1 src/blacklist/stamparm/malware/cobragorat.txt
@@ -1267,7 +1285,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/crylocker.txt
 [NOK ]         0 src/blacklist/stamparm/malware/cryp70n1c0d3.txt
 [NOK ]         0 src/blacklist/stamparm/malware/cryptbb_ransomware.txt
-[ OK ]    11,220 src/blacklist/stamparm/malware/cryptbot.txt
+[ OK ]    11,223 src/blacklist/stamparm/malware/cryptbot.txt
 [NOK ]         0 src/blacklist/stamparm/malware/cryptfile2.txt
 [ OK ]         1 src/blacklist/stamparm/malware/cryptinfinite.txt
 [ OK ]         1 src/blacklist/stamparm/malware/cryptn8_ransomware.txt
@@ -1342,7 +1360,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/datakeeper.txt
 [NOK ]         0 src/blacklist/stamparm/malware/dataleak_ransomware.txt
 [ OK ]         1 src/blacklist/stamparm/malware/dcode.txt
-[ OK ]     5,502 src/blacklist/stamparm/malware/dcrat.txt
+[ OK ]     5,503 src/blacklist/stamparm/malware/dcrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/deadbolt.txt
 [ OK ]         3 src/blacklist/stamparm/malware/deadglyph.txt
 [NOK ]         0 src/blacklist/stamparm/malware/deadnetbot.txt
@@ -1366,7 +1384,7 @@
 [ OK ]         5 src/blacklist/stamparm/malware/destiny.txt
 [ OK ]         2 src/blacklist/stamparm/malware/destory.txt
 [ OK ]         3 src/blacklist/stamparm/malware/destruktor.txt
-[ OK ]         5 src/blacklist/stamparm/malware/detroie.txt
+[ OK ]         3 src/blacklist/stamparm/malware/detroie.txt
 [ OK ]         2 src/blacklist/stamparm/malware/devilshadow.txt
 [ OK ]       263 src/blacklist/stamparm/malware/devilstongue.txt
 [NOK ]         0 src/blacklist/stamparm/malware/devman.txt
@@ -1375,7 +1393,7 @@
 [ OK ]        19 src/blacklist/stamparm/malware/dharma.txt
 [ OK ]        17 src/blacklist/stamparm/malware/diablonetrat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/diablorat.txt
-[ OK ]       733 src/blacklist/stamparm/malware/diamondfoxrat.txt
+[ OK ]       731 src/blacklist/stamparm/malware/diamondfoxrat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/diavlo.txt
 [ OK ]         1 src/blacklist/stamparm/malware/diavol.txt
 [ OK ]         2 src/blacklist/stamparm/malware/diddy.txt
@@ -1401,10 +1419,10 @@
 [ OK ]        14 src/blacklist/stamparm/malware/dohdoor.txt
 [ OK ]        14 src/blacklist/stamparm/malware/domen.txt
 [NOK ]         0 src/blacklist/stamparm/malware/donex.txt
-[ OK ]        53 src/blacklist/stamparm/malware/donut.txt
+[ OK ]        52 src/blacklist/stamparm/malware/donut.txt
 [ OK ]        51 src/blacklist/stamparm/malware/dopplepaymer.txt
 [ OK ]        14 src/blacklist/stamparm/malware/doraemon.txt
-[ OK ]        14 src/blacklist/stamparm/malware/dorifel.txt
+[ OK ]        13 src/blacklist/stamparm/malware/dorifel.txt
 [ OK ]     1,981 src/blacklist/stamparm/malware/dorkbot.txt
 [NOK ]         0 src/blacklist/stamparm/malware/dorshel.txt
 [ OK ]         1 src/blacklist/stamparm/malware/dorv.txt
@@ -1424,7 +1442,7 @@
 [ OK ]         3 src/blacklist/stamparm/malware/drillapp.txt
 [ OK ]         6 src/blacklist/stamparm/malware/drokbk.txt
 [ OK ]         1 src/blacklist/stamparm/malware/dropnak.txt
-[ OK ]         6 src/blacklist/stamparm/malware/droppitch.txt
+[ OK ]        14 src/blacklist/stamparm/malware/droppitch.txt
 [NOK ]         0 src/blacklist/stamparm/malware/dslog.txt
 [ OK ]         8 src/blacklist/stamparm/malware/dtstealer.txt
 [ OK ]        10 src/blacklist/stamparm/malware/dualtoy.txt
@@ -1495,6 +1513,7 @@
 [ OK ]         4 src/blacklist/stamparm/malware/elf_gobrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/elf_gotitan.txt
 [ OK ]         1 src/blacklist/stamparm/malware/elf_groundhog.txt
+[ OK ]         2 src/blacklist/stamparm/malware/elf_gsdual.txt
 [ OK ]        30 src/blacklist/stamparm/malware/elf_h2miner.txt
 [ OK ]         1 src/blacklist/stamparm/malware/elf_hajime.txt
 [ OK ]         1 src/blacklist/stamparm/malware/elf_heh.txt
@@ -1526,7 +1545,7 @@
 [ OK ]         5 src/blacklist/stamparm/malware/elf_mumblehard.txt
 [ OK ]         1 src/blacklist/stamparm/malware/elf_n4d.txt
 [ OK ]     4,128 src/blacklist/stamparm/malware/elf_ngioweb.txt
-[ OK ]         9 src/blacklist/stamparm/malware/elf_nkabuse.txt
+[NOK ]         0 src/blacklist/stamparm/malware/elf_nkabuse.txt
 [ OK ]         3 src/blacklist/stamparm/malware/elf_nspps.txt
 [ OK ]         1 src/blacklist/stamparm/malware/elf_openssh_backdoorkit.txt
 [NOK ]         0 src/blacklist/stamparm/malware/elf_pacha.txt
@@ -1581,10 +1600,11 @@
 [NOK ]         0 src/blacklist/stamparm/malware/emdivi.txt
 [ OK ]       358 src/blacklist/stamparm/malware/emmenhtal.txt
 [ OK ]         3 src/blacklist/stamparm/malware/emogen.txt
-[ OK ]       237 src/blacklist/stamparm/malware/emotet.txt
+[ OK ]       236 src/blacklist/stamparm/malware/emotet.txt
 [NOK ]         0 src/blacklist/stamparm/malware/emperador_ransomware.txt
 [ OK ]         2 src/blacklist/stamparm/malware/empirerat.txt
 [ OK ]         1 src/blacklist/stamparm/malware/enc_ransomware.txt
+[ OK ]        40 src/blacklist/stamparm/malware/encrypthub.txt
 [ OK ]         1 src/blacklist/stamparm/malware/engrwiz.txt
 [ OK ]         2 src/blacklist/stamparm/malware/enmity.txt
 [NOK ]         0 src/blacklist/stamparm/malware/entropy.txt
@@ -1629,7 +1649,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/fahis.txt
 [ OK ]         3 src/blacklist/stamparm/malware/fakben.txt
 [ OK ]         3 src/blacklist/stamparm/malware/fakeadobe.txt
-[ OK ]    74,169 src/blacklist/stamparm/malware/fakeapp.txt
+[ OK ]    69,013 src/blacklist/stamparm/malware/fakeapp.txt
 [ OK ]       864 src/blacklist/stamparm/malware/fakeav.txt
 [ OK ]       381 src/blacklist/stamparm/malware/fakebat.txt
 [ OK ]         4 src/blacklist/stamparm/malware/fakeran.txt
@@ -1638,7 +1658,7 @@
 [ OK ]        10 src/blacklist/stamparm/malware/fanta.txt
 [ OK ]         1 src/blacklist/stamparm/malware/fantazyaloader.txt
 [ OK ]         2 src/blacklist/stamparm/malware/fantom.txt
-[ OK ]       790 src/blacklist/stamparm/malware/fareit.txt
+[ OK ]       788 src/blacklist/stamparm/malware/fareit.txt
 [ OK ]       482 src/blacklist/stamparm/malware/farfli.txt
 [ OK ]         5 src/blacklist/stamparm/malware/faria.txt
 [ OK ]        22 src/blacklist/stamparm/malware/farseer.txt
@@ -1660,7 +1680,7 @@
 [ OK ]         4 src/blacklist/stamparm/malware/fin12.txt
 [ OK ]         9 src/blacklist/stamparm/malware/fin4.txt
 [ OK ]        19 src/blacklist/stamparm/malware/fin6.txt
-[ OK ]     1,716 src/blacklist/stamparm/malware/fin7.txt
+[ OK ]     1,714 src/blacklist/stamparm/malware/fin7.txt
 [ OK ]        38 src/blacklist/stamparm/malware/fin8.txt
 [ OK ]         9 src/blacklist/stamparm/malware/fin9.txt
 [ OK ]         2 src/blacklist/stamparm/malware/finderbot.txt
@@ -1704,14 +1724,14 @@
 [ OK ]         1 src/blacklist/stamparm/malware/gehenna.txt
 [ OK ]         4 src/blacklist/stamparm/malware/gekkospy.txt
 [ OK ]        12 src/blacklist/stamparm/malware/gelsemium.txt
-[ OK ]    17,390 src/blacklist/stamparm/malware/generic.txt
+[ OK ]    17,362 src/blacklist/stamparm/malware/generic.txt
 [NOK ]         0 src/blacklist/stamparm/malware/generic_cwprce.txt
 [ OK ]        41 src/blacklist/stamparm/malware/generic_follina.txt
 [NOK ]         0 src/blacklist/stamparm/malware/generic_fortibleed.txt
 [NOK ]         0 src/blacklist/stamparm/malware/generic_iot.txt
 [ OK ]        19 src/blacklist/stamparm/malware/generic_log4shell.txt
 [ OK ]       385 src/blacklist/stamparm/malware/generic_miner.txt
-[ OK ]         2 src/blacklist/stamparm/malware/generic_nemesiis.txt
+[ OK ]         6 src/blacklist/stamparm/malware/generic_nemesiis.txt
 [NOK ]         0 src/blacklist/stamparm/malware/generic_php2shell.txt
 [ OK ]         5 src/blacklist/stamparm/malware/generic_proxynotshell.txt
 [ OK ]         8 src/blacklist/stamparm/malware/generic_ransomware.txt
@@ -1720,7 +1740,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/gentlemen.txt
 [ OK ]         3 src/blacklist/stamparm/malware/germanwiper.txt
 [ OK ]         3 src/blacklist/stamparm/malware/gh0stbins.txt
-[ OK ]     3,128 src/blacklist/stamparm/malware/gh0strat.txt
+[ OK ]     5,230 src/blacklist/stamparm/malware/gh0strat.txt
 [ OK ]         1 src/blacklist/stamparm/malware/ghost_miner.txt
 [ OK ]         5 src/blacklist/stamparm/malware/ghostbot.txt
 [ OK ]         3 src/blacklist/stamparm/malware/ghostdns.txt
@@ -1766,7 +1786,7 @@
 [ OK ]         9 src/blacklist/stamparm/malware/grandamisha.txt
 [NOK ]         0 src/blacklist/stamparm/malware/grandmonty.txt
 [ OK ]       333 src/blacklist/stamparm/malware/grandoreiro.txt
-[ OK ]       185 src/blacklist/stamparm/malware/gravityrat.txt
+[ OK ]       186 src/blacklist/stamparm/malware/gravityrat.txt
 [ OK ]        15 src/blacklist/stamparm/malware/greamerat.txt
 [ OK ]        19 src/blacklist/stamparm/malware/greedyrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/greenblood.txt
@@ -1812,9 +1832,9 @@
 [ OK ]         1 src/blacklist/stamparm/malware/hacked_mint.txt
 [ OK ]         5 src/blacklist/stamparm/malware/hacked_monero.txt
 [ OK ]         1 src/blacklist/stamparm/malware/hacked_moveit.txt
-[ OK ]         2 src/blacklist/stamparm/malware/hacked_netweaversap.txt
+[ OK ]         1 src/blacklist/stamparm/malware/hacked_netweaversap.txt
 [ OK ]         4 src/blacklist/stamparm/malware/hacked_nginx.txt
-[ OK ]       492 src/blacklist/stamparm/malware/hacked_npmrepos.txt
+[ OK ]       489 src/blacklist/stamparm/malware/hacked_npmrepos.txt
 [NOK ]         0 src/blacklist/stamparm/malware/hacked_nsis.txt
 [NOK ]         0 src/blacklist/stamparm/malware/hacked_nuget.txt
 [ OK ]         5 src/blacklist/stamparm/malware/hacked_openvsxext.txt
@@ -1877,7 +1897,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/hydracrypt.txt
 [ OK ]        12 src/blacklist/stamparm/malware/hydseven.txt
 [NOK ]         0 src/blacklist/stamparm/malware/hyflock_ransomware.txt
-[ OK ]         7 src/blacklist/stamparm/malware/hzrat.txt
+[ OK ]         3 src/blacklist/stamparm/malware/hzrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/i2prat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/icarus.txt
 [NOK ]         0 src/blacklist/stamparm/malware/icarus_ransomware.txt
@@ -1891,7 +1911,6 @@
 [ OK ]         2 src/blacklist/stamparm/malware/imbetter.txt
 [ OK ]        11 src/blacklist/stamparm/malware/imddos.txt
 [ OK ]       194 src/blacklist/stamparm/malware/imminentrat.txt
-[ OK ]     2,033 src/blacklist/stamparm/malware/immortal.txt
 [NOK ]         0 src/blacklist/stamparm/malware/imncrew.txt
 [NOK ]         0 src/blacklist/stamparm/malware/inari.txt
 [ OK ]        74 src/blacklist/stamparm/malware/inc_ransomware.txt
@@ -1903,9 +1922,9 @@
 [ OK ]         2 src/blacklist/stamparm/malware/injecto.txt
 [NOK ]         0 src/blacklist/stamparm/malware/innfirat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/insomnia.txt
-[ OK ]   101,719 src/blacklist/stamparm/malware/interlock-1.txt
-[ OK ]   108,990 src/blacklist/stamparm/malware/interlock-2.txt
-[ OK ]    87,041 src/blacklist/stamparm/malware/interlock.txt
+[ OK ]   101,715 src/blacklist/stamparm/malware/interlock-1.txt
+[ OK ]   108,989 src/blacklist/stamparm/malware/interlock-2.txt
+[ OK ]    87,096 src/blacklist/stamparm/malware/interlock.txt
 [ OK ]         1 src/blacklist/stamparm/malware/interstellar.txt
 [ OK ]        63 src/blacklist/stamparm/malware/investimer.txt
 [ OK ]        22 src/blacklist/stamparm/malware/invisimole.txt
@@ -2013,7 +2032,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/kraziomel.txt
 [ OK ]        11 src/blacklist/stamparm/malware/krimec2.txt
 [NOK ]         0 src/blacklist/stamparm/malware/kromagent.txt
-[ OK ]       963 src/blacklist/stamparm/malware/kronos.txt
+[ OK ]       962 src/blacklist/stamparm/malware/kronos.txt
 [ OK ]         6 src/blacklist/stamparm/malware/krown.txt
 [ OK ]         1 src/blacklist/stamparm/malware/krugbot.txt
 [NOK ]         0 src/blacklist/stamparm/malware/krybit_ransomware.txt
@@ -2067,12 +2086,12 @@
 [ OK ]         4 src/blacklist/stamparm/malware/loadpcbanker.txt
 [ OK ]        39 src/blacklist/stamparm/malware/lockbit.txt
 [NOK ]         0 src/blacklist/stamparm/malware/lockdata.txt
-[ OK ]       652 src/blacklist/stamparm/malware/locky.txt
+[ OK ]       651 src/blacklist/stamparm/malware/locky.txt
 [ OK ]        61 src/blacklist/stamparm/malware/lodarat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/lodeinfo.txt
 [ OK ]         4 src/blacklist/stamparm/malware/lofy.txt
 [ OK ]        14 src/blacklist/stamparm/malware/logx.txt
-[ OK ]     3,056 src/blacklist/stamparm/malware/lokibot.txt
+[ OK ]     3,051 src/blacklist/stamparm/malware/lokibot.txt
 [ OK ]        12 src/blacklist/stamparm/malware/lokidoor.txt
 [ OK ]         1 src/blacklist/stamparm/malware/lokilock.txt
 [NOK ]         0 src/blacklist/stamparm/malware/lokirat.txt
@@ -2095,7 +2114,7 @@
 [ OK ]        36 src/blacklist/stamparm/malware/lucifer.txt
 [NOK ]         0 src/blacklist/stamparm/malware/lucky.txt
 [ OK ]     2,855 src/blacklist/stamparm/malware/luminositylinkrat.txt
-[ OK ]    17,794 src/blacklist/stamparm/malware/lummac2.txt
+[ OK ]    17,810 src/blacklist/stamparm/malware/lummac2.txt
 [NOK ]         0 src/blacklist/stamparm/malware/lunalock.txt
 [ OK ]         1 src/blacklist/stamparm/malware/lunar.txt
 [ OK ]         2 src/blacklist/stamparm/malware/luoxk.txt
@@ -2248,7 +2267,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/mumbai.txt
 [NOK ]         0 src/blacklist/stamparm/malware/muse_miner.txt
 [NOK ]         0 src/blacklist/stamparm/malware/mydata_ransomware.txt
-[ OK ]       359 src/blacklist/stamparm/malware/mydoom.txt
+[ OK ]       356 src/blacklist/stamparm/malware/mydoom.txt
 [ OK ]       120 src/blacklist/stamparm/malware/mykings_miner.txt
 [ OK ]       654 src/blacklist/stamparm/malware/mylobot.txt
 [ OK ]         1 src/blacklist/stamparm/malware/mysticalnet.txt
@@ -2259,7 +2278,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/n3xtrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/nabucur_ransomware.txt
 [NOK ]         0 src/blacklist/stamparm/malware/nampohyu.txt
-[ OK ]     5,847 src/blacklist/stamparm/malware/nanocore.txt
+[ OK ]     5,844 src/blacklist/stamparm/malware/nanocore.txt
 [ OK ]         6 src/blacklist/stamparm/malware/napolar.txt
 [NOK ]         0 src/blacklist/stamparm/malware/narniarat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/nasir.txt
@@ -2290,7 +2309,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/netdooka.txt
 [ OK ]        95 src/blacklist/stamparm/malware/netloader.txt
 [NOK ]         0 src/blacklist/stamparm/malware/netrunner_ransomware.txt
-[ OK ]     1,515 src/blacklist/stamparm/malware/netsupport.txt
+[ OK ]     1,493 src/blacklist/stamparm/malware/netsupport.txt
 [NOK ]         0 src/blacklist/stamparm/malware/netwalker.txt
 [ OK ]       489 src/blacklist/stamparm/malware/netwire.txt
 [ OK ]         1 src/blacklist/stamparm/malware/neuron.txt
@@ -2313,7 +2332,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/nidus.txt
 [ OK ]       125 src/blacklist/stamparm/malware/nigelthorn.txt
 [ OK ]         1 src/blacklist/stamparm/malware/nightingale.txt
-[ OK ]     3,852 src/blacklist/stamparm/malware/nightshadec2.txt
+[ OK ]     3,858 src/blacklist/stamparm/malware/nightshadec2.txt
 [NOK ]         0 src/blacklist/stamparm/malware/nightsky.txt
 [NOK ]         0 src/blacklist/stamparm/malware/nightspire.txt
 [NOK ]         0 src/blacklist/stamparm/malware/nightstrikerat.txt
@@ -2323,7 +2342,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/nitro.txt
 [NOK ]         0 src/blacklist/stamparm/malware/nitrogen.txt
 [ OK ]     3,979 src/blacklist/stamparm/malware/nivdort.txt
-[ OK ]     8,585 src/blacklist/stamparm/malware/njrat-1.txt
+[ OK ]     8,584 src/blacklist/stamparm/malware/njrat-1.txt
 [ OK ]     8,040 src/blacklist/stamparm/malware/njrat.txt
 [ OK ]         3 src/blacklist/stamparm/malware/nocry.txt
 [ OK ]        11 src/blacklist/stamparm/malware/nodersok.txt
@@ -2389,7 +2408,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/onionpoison.txt
 [ OK ]         6 src/blacklist/stamparm/malware/onkods.txt
 [ OK ]         1 src/blacklist/stamparm/malware/onyx.txt
-[ OK ]       787 src/blacklist/stamparm/malware/op512.txt
+[ OK ]       786 src/blacklist/stamparm/malware/op512.txt
 [ OK ]        20 src/blacklist/stamparm/malware/optima.txt
 [NOK ]         0 src/blacklist/stamparm/malware/orca_rasnomware.txt
 [ OK ]       152 src/blacklist/stamparm/malware/orchard.txt
@@ -2403,7 +2422,7 @@
 [ OK ]       167 src/blacklist/stamparm/malware/oski.txt
 [ OK ]         2 src/blacklist/stamparm/malware/ospreypr.txt
 [ OK ]         2 src/blacklist/stamparm/malware/ostap.txt
-[ OK ]    29,298 src/blacklist/stamparm/malware/osx_atomic.txt
+[ OK ]    18,929 src/blacklist/stamparm/malware/osx_atomic.txt
 [ OK ]        11 src/blacklist/stamparm/malware/osx_banshee.txt
 [ OK ]         2 src/blacklist/stamparm/malware/osx_bundlore.txt
 [ OK ]         2 src/blacklist/stamparm/malware/osx_cheana.txt
@@ -2426,7 +2445,7 @@
 [ OK ]        16 src/blacklist/stamparm/malware/osx_icmacos.txt
 [ OK ]         1 src/blacklist/stamparm/malware/osx_imuler.txt
 [ OK ]         1 src/blacklist/stamparm/malware/osx_jokerspy.txt
-[ OK ]        76 src/blacklist/stamparm/malware/osx_jscorerunner.txt
+[ OK ]        74 src/blacklist/stamparm/malware/osx_jscorerunner.txt
 [ OK ]        12 src/blacklist/stamparm/malware/osx_keranger.txt
 [ OK ]         3 src/blacklist/stamparm/malware/osx_keydnap.txt
 [ OK ]         2 src/blacklist/stamparm/malware/osx_keysteal.txt
@@ -2443,10 +2462,10 @@
 [ OK ]         2 src/blacklist/stamparm/malware/osx_mokes.txt
 [ OK ]         2 src/blacklist/stamparm/malware/osx_mughthesec.txt
 [ OK ]         4 src/blacklist/stamparm/malware/osx_notnullosx.txt
-[ OK ]     5,871 src/blacklist/stamparm/malware/osx_nova.txt
+[ OK ]     5,863 src/blacklist/stamparm/malware/osx_nova.txt
 [ OK ]         3 src/blacklist/stamparm/malware/osx_osaminer.txt
 [ OK ]         2 src/blacklist/stamparm/malware/osx_pear.txt
-[ OK ]       803 src/blacklist/stamparm/malware/osx_phexiabot.txt
+[ OK ]       802 src/blacklist/stamparm/malware/osx_phexiabot.txt
 [ OK ]         4 src/blacklist/stamparm/malware/osx_proton.txt
 [ OK ]         2 src/blacklist/stamparm/malware/osx_proxy.txt
 [NOK ]         0 src/blacklist/stamparm/malware/osx_pureland.txt
@@ -2472,7 +2491,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/p2pinfect.txt
 [NOK ]         0 src/blacklist/stamparm/malware/packclientrat.txt
 [ OK ]         5 src/blacklist/stamparm/malware/padcrypt.txt
-[ OK ]       212 src/blacklist/stamparm/malware/palevo.txt
+[ OK ]       211 src/blacklist/stamparm/malware/palevo.txt
 [ OK ]         2 src/blacklist/stamparm/malware/palmerworm.txt
 [ OK ]        90 src/blacklist/stamparm/malware/pandabanker.txt
 [ OK ]         1 src/blacklist/stamparm/malware/pandora.txt
@@ -2496,6 +2515,7 @@
 [ OK ]       608 src/blacklist/stamparm/malware/peaklight.txt
 [NOK ]         0 src/blacklist/stamparm/malware/pear_ransomware.txt
 [ OK ]         1 src/blacklist/stamparm/malware/pearl.txt
+[ OK ]         4 src/blacklist/stamparm/malware/peckbirdy.txt
 [NOK ]         0 src/blacklist/stamparm/malware/peeprat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/pennywise.txt
 [ OK ]         3 src/blacklist/stamparm/malware/pepperat.txt
@@ -2514,7 +2534,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/philadelphia.txt
 [ OK ]         3 src/blacklist/stamparm/malware/phoenix.txt
 [ OK ]         2 src/blacklist/stamparm/malware/phoenix_miner.txt
-[ OK ]     4,068 src/blacklist/stamparm/malware/phorpiex.txt
+[ OK ]     4,035 src/blacklist/stamparm/malware/phorpiex.txt
 [ OK ]        10 src/blacklist/stamparm/malware/photo_miner.txt
 [NOK ]         0 src/blacklist/stamparm/malware/php_injector.txt
 [ OK ]         1 src/blacklist/stamparm/malware/phpstudyghost.txt
@@ -2555,7 +2575,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/povloader.txt
 [ OK ]         2 src/blacklist/stamparm/malware/powelike.txt
 [ OK ]         4 src/blacklist/stamparm/malware/powerpool.txt
-[ OK ]     7,608 src/blacklist/stamparm/malware/powershell_injector.txt
+[ OK ]     7,598 src/blacklist/stamparm/malware/powershell_injector.txt
 [NOK ]         0 src/blacklist/stamparm/malware/powershell_ransomware.txt
 [ OK ]         6 src/blacklist/stamparm/malware/powershell_smbghost.txt
 [NOK ]         0 src/blacklist/stamparm/malware/powerworm.txt
@@ -2587,7 +2607,7 @@
 [ OK ]         1 src/blacklist/stamparm/malware/pryx_ransomware.txt
 [ OK ]        20 src/blacklist/stamparm/malware/psixbot.txt
 [ OK ]         1 src/blacklist/stamparm/malware/pswstealer.txt
-[ OK ]         3 src/blacklist/stamparm/malware/psychedelic.txt
+[ OK ]        55 src/blacklist/stamparm/malware/psychedelic.txt
 [ OK ]         3 src/blacklist/stamparm/malware/pulsarrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/punisher_ransomware.txt
 [ OK ]         7 src/blacklist/stamparm/malware/punisherrat.txt
@@ -2618,12 +2638,12 @@
 [ OK ]         8 src/blacklist/stamparm/malware/python_w4sp.txt
 [ OK ]        13 src/blacklist/stamparm/malware/python_xwo.txt
 [ OK ]        14 src/blacklist/stamparm/malware/pyxierat.txt
-[ OK ]     1,091 src/blacklist/stamparm/malware/qakbot.txt
+[ OK ]     1,090 src/blacklist/stamparm/malware/qakbot.txt
 [ OK ]         1 src/blacklist/stamparm/malware/qarallaxrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/qatar.txt
 [NOK ]         0 src/blacklist/stamparm/malware/qdoor.txt
 [ OK ]        26 src/blacklist/stamparm/malware/qeallerrat.txt
-[ OK ]         3 src/blacklist/stamparm/malware/qilin.txt
+[ OK ]         5 src/blacklist/stamparm/malware/qilin.txt
 [NOK ]         0 src/blacklist/stamparm/malware/qiulong.txt
 [NOK ]         0 src/blacklist/stamparm/malware/qlocker.txt
 [ OK ]         7 src/blacklist/stamparm/malware/qnodeservice.txt
@@ -2634,7 +2654,7 @@
 [ OK ]       164 src/blacklist/stamparm/malware/quadream.txt
 [ OK ]        24 src/blacklist/stamparm/malware/quantloader.txt
 [ OK ]         4 src/blacklist/stamparm/malware/quantum_ransomware.txt
-[ OK ]     2,465 src/blacklist/stamparm/malware/quasarrat.txt
+[ OK ]     2,464 src/blacklist/stamparm/malware/quasarrat.txt
 [ OK ]         1 src/blacklist/stamparm/malware/qudox.txt
 [ OK ]         4 src/blacklist/stamparm/malware/questealer.txt
 [ OK ]         2 src/blacklist/stamparm/malware/quickbooks.txt
@@ -2672,7 +2692,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/rapid.txt
 [ OK ]       104 src/blacklist/stamparm/malware/raptrain.txt
 [ OK ]       304 src/blacklist/stamparm/malware/rarog.txt
-[ OK ]       998 src/blacklist/stamparm/malware/rasprobin.txt
+[ OK ]       997 src/blacklist/stamparm/malware/rasprobin.txt
 [NOK ]         0 src/blacklist/stamparm/malware/rat369.txt
 [ OK ]         1 src/blacklist/stamparm/malware/ratbits.txt
 [NOK ]         0 src/blacklist/stamparm/malware/ratel.txt
@@ -2686,13 +2706,13 @@
 [NOK ]         0 src/blacklist/stamparm/malware/rdpbrutebot.txt
 [ OK ]        16 src/blacklist/stamparm/malware/reactorbot.txt
 [ OK ]        15 src/blacklist/stamparm/malware/reaver.txt
-[ OK ]       171 src/blacklist/stamparm/malware/recorteiro.txt
+[ OK ]       170 src/blacklist/stamparm/malware/recorteiro.txt
 [NOK ]         0 src/blacklist/stamparm/malware/red_ransomware.txt
 [ OK ]       437 src/blacklist/stamparm/malware/redalpha.txt
 [NOK ]         0 src/blacklist/stamparm/malware/reddot_ransomware.txt
 [ OK ]        14 src/blacklist/stamparm/malware/reddriver.txt
 [ OK ]         1 src/blacklist/stamparm/malware/rediswannamine.txt
-[ OK ]     3,310 src/blacklist/stamparm/malware/redline.txt
+[ OK ]     3,309 src/blacklist/stamparm/malware/redline.txt
 [ OK ]         4 src/blacklist/stamparm/malware/redsip.txt
 [ OK ]         5 src/blacklist/stamparm/malware/redtail_miner.txt
 [ OK ]         2 src/blacklist/stamparm/malware/reductor.txt
@@ -2700,7 +2720,7 @@
 [ OK ]        51 src/blacklist/stamparm/malware/ref3927.txt
 [ OK ]        82 src/blacklist/stamparm/malware/ref7707.txt
 [ OK ]        58 src/blacklist/stamparm/malware/ref9334.txt
-[ OK ]     7,375 src/blacklist/stamparm/malware/remcos.txt
+[ OK ]     7,458 src/blacklist/stamparm/malware/remcos.txt
 [NOK ]         0 src/blacklist/stamparm/malware/remexirat.txt
 [ OK ]        10 src/blacklist/stamparm/malware/remotexrat.txt
 [ OK ]        65 src/blacklist/stamparm/malware/renocide.txt
@@ -2711,10 +2731,10 @@
 [ OK ]         3 src/blacklist/stamparm/malware/reveton.txt
 [ OK ]        19 src/blacklist/stamparm/malware/revetrat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/revolut_ransomware.txt
-[ OK ]       762 src/blacklist/stamparm/malware/revstealer.txt
+[ OK ]       761 src/blacklist/stamparm/malware/revstealer.txt
 [NOK ]         0 src/blacklist/stamparm/malware/reynolds.txt
-[ OK ]       986 src/blacklist/stamparm/malware/rhadamanthys.txt
-[NOK ]         0 src/blacklist/stamparm/malware/rhysida.txt
+[ OK ]       985 src/blacklist/stamparm/malware/rhadamanthys.txt
+[ OK ]        42 src/blacklist/stamparm/malware/rhysida.txt
 [ OK ]         1 src/blacklist/stamparm/malware/rift.txt
 [ OK ]        10 src/blacklist/stamparm/malware/rilide.txt
 [ OK ]         1 src/blacklist/stamparm/malware/rincux.txt
@@ -2778,7 +2798,7 @@
 [ OK ]         9 src/blacklist/stamparm/malware/schwarzesonne.txt
 [ OK ]        18 src/blacklist/stamparm/malware/scranos.txt
 [ OK ]         1 src/blacklist/stamparm/malware/scylla.txt
-[ OK ]       434 src/blacklist/stamparm/malware/sdbot.txt
+[ OK ]       433 src/blacklist/stamparm/malware/sdbot.txt
 [ OK ]         4 src/blacklist/stamparm/malware/sdrop.txt
 [ OK ]         1 src/blacklist/stamparm/malware/seaduke.txt
 [ OK ]         1 src/blacklist/stamparm/malware/sealrat.txt
@@ -2838,7 +2858,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/silentroute.txt
 [NOK ]         0 src/blacklist/stamparm/malware/silentsyncrat.txt
 [ OK ]         1 src/blacklist/stamparm/malware/silly.txt
-[ OK ]     2,749 src/blacklist/stamparm/malware/silverfox.txt
+[ OK ]     2,754 src/blacklist/stamparm/malware/silverfox.txt
 [ OK ]        34 src/blacklist/stamparm/malware/silverterrier.txt
 [ OK ]         5 src/blacklist/stamparm/malware/simayrat.txt
 [ OK ]     1,293 src/blacklist/stamparm/malware/simda.txt
@@ -2924,11 +2944,13 @@
 [ OK ]         2 src/blacklist/stamparm/malware/sirkeira.txt
 [ OK ]         4 src/blacklist/stamparm/malware/skeeyah.txt
 [NOK ]         0 src/blacklist/stamparm/malware/skidrat.txt
+[NOK ]         0 src/blacklist/stamparm/malware/skitnet.txt
 [NOK ]         0 src/blacklist/stamparm/malware/skynet.txt
 [ OK ]        26 src/blacklist/stamparm/malware/skyper.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sleekhook.txt
 [ OK ]         1 src/blacklist/stamparm/malware/sleepyduck.txt
 [ OK ]         6 src/blacklist/stamparm/malware/slenfbot.txt
+[ OK ]         5 src/blacklist/stamparm/malware/slippynunchucks.txt
 [NOK ]         0 src/blacklist/stamparm/malware/slnya_ransomware.txt
 [ OK ]       319 src/blacklist/stamparm/malware/sload.txt
 [ OK ]         3 src/blacklist/stamparm/malware/slopoly.txt
@@ -2942,7 +2964,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/smartloader.txt
 [ OK ]         1 src/blacklist/stamparm/malware/smert_ransomware.txt
 [ OK ]         5 src/blacklist/stamparm/malware/smokebot.txt
-[ OK ]     1,915 src/blacklist/stamparm/malware/smokeloader.txt
+[ OK ]     1,914 src/blacklist/stamparm/malware/smokeloader.txt
 [ OK ]         3 src/blacklist/stamparm/malware/smsfakesky.txt
 [ OK ]        26 src/blacklist/stamparm/malware/snatch.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sneakystrike.txt
@@ -2997,6 +3019,7 @@
 [ OK ]         8 src/blacklist/stamparm/malware/stabuniq.txt
 [ OK ]         2 src/blacklist/stamparm/malware/stanley.txt
 [ OK ]        45 src/blacklist/stamparm/malware/stantinko.txt
+[ OK ]         4 src/blacklist/stamparm/malware/starland.txt
 [ OK ]         2 src/blacklist/stamparm/malware/statc.txt
 [ OK ]         7 src/blacklist/stamparm/malware/stealerium.txt
 [ OK ]        77 src/blacklist/stamparm/malware/stealit.txt
@@ -3017,7 +3040,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/stormous_ransomware.txt
 [NOK ]         0 src/blacklist/stamparm/malware/stormstealer.txt
 [ OK ]         3 src/blacklist/stamparm/malware/straplinrat.txt
-[NOK ]         0 src/blacklist/stamparm/malware/strela.txt
+[ OK ]         4 src/blacklist/stamparm/malware/strela.txt
 [ OK ]         2 src/blacklist/stamparm/malware/strictor.txt
 [ OK ]         3 src/blacklist/stamparm/malware/striker.txt
 [ OK ]         2 src/blacklist/stamparm/malware/strikestubrat.txt
@@ -3071,7 +3094,7 @@
 [ OK ]        10 src/blacklist/stamparm/malware/ta558.txt
 [ OK ]       563 src/blacklist/stamparm/malware/ta569.txt
 [NOK ]         0 src/blacklist/stamparm/malware/ta581.txt
-[ OK ]       107 src/blacklist/stamparm/malware/ta829.txt
+[ OK ]       116 src/blacklist/stamparm/malware/ta829.txt
 [NOK ]         0 src/blacklist/stamparm/malware/tabascorat.txt
 [ OK ]         2 src/blacklist/stamparm/malware/tables.txt
 [ OK ]        59 src/blacklist/stamparm/malware/taidoor.txt
@@ -3112,6 +3135,7 @@
 [ OK ]         4 src/blacklist/stamparm/malware/thunderfox.txt
 [ OK ]        56 src/blacklist/stamparm/malware/tibs.txt
 [ OK ]         1 src/blacklist/stamparm/malware/tikiloader.txt
+[ OK ]       126 src/blacklist/stamparm/malware/timbrestealer.txt
 [ OK ]     1,922 src/blacklist/stamparm/malware/tinba.txt
 [NOK ]         0 src/blacklist/stamparm/malware/tinyloader.txt
 [ OK ]       103 src/blacklist/stamparm/malware/tinynuke.txt
@@ -3129,6 +3153,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/toponev.txt
 [ OK ]         2 src/blacklist/stamparm/malware/tor_backdoor.txt
 [ OK ]         2 src/blacklist/stamparm/malware/torctrat.txt
+[ OK ]         7 src/blacklist/stamparm/malware/tornet.txt
 [ OK ]        13 src/blacklist/stamparm/malware/torpig.txt
 [ OK ]        69 src/blacklist/stamparm/malware/torrentlocker.txt
 [ OK ]        15 src/blacklist/stamparm/malware/tovkater.txt
@@ -3145,7 +3170,7 @@
 [ OK ]        15 src/blacklist/stamparm/malware/troldesh.txt
 [ OK ]         1 src/blacklist/stamparm/malware/tron.txt
 [ OK ]         6 src/blacklist/stamparm/malware/trox.txt
-[ OK ]        37 src/blacklist/stamparm/malware/truebot.txt
+[ OK ]        36 src/blacklist/stamparm/malware/truebot.txt
 [ OK ]        35 src/blacklist/stamparm/malware/tscookie.txt
 [ OK ]       531 src/blacklist/stamparm/malware/tsundere.txt
 [ OK ]         3 src/blacklist/stamparm/malware/tuhkit.txt
@@ -3170,7 +3195,7 @@
 [ OK ]        98 src/blacklist/stamparm/malware/upatre.txt
 [ OK ]         3 src/blacklist/stamparm/malware/urausy.txt
 [ OK ]     1,022 src/blacklist/stamparm/malware/ursaloader.txt
-[ OK ]     5,204 src/blacklist/stamparm/malware/ursnif.txt
+[ OK ]     5,202 src/blacklist/stamparm/malware/ursnif.txt
 [NOK ]         0 src/blacklist/stamparm/malware/utopia.txt
 [ OK ]         1 src/blacklist/stamparm/malware/vacban.txt
 [NOK ]         0 src/blacklist/stamparm/malware/vacbot.txt
@@ -3201,7 +3226,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/vexion.txt
 [NOK ]         0 src/blacklist/stamparm/malware/vexy_ransomware.txt
 [NOK ]         0 src/blacklist/stamparm/malware/vfokx.txt
-[ OK ]     7,163 src/blacklist/stamparm/malware/vidar.txt
+[ OK ]     7,175 src/blacklist/stamparm/malware/vidar.txt
 [ OK ]         7 src/blacklist/stamparm/malware/viknok.txt
 [ OK ]         1 src/blacklist/stamparm/malware/vikro.txt
 [ OK ]        10 src/blacklist/stamparm/malware/vilerat.txt
@@ -3247,7 +3272,7 @@
 [ OK ]       396 src/blacklist/stamparm/malware/warden.txt
 [ OK ]        27 src/blacklist/stamparm/malware/warezov.txt
 [NOK ]         0 src/blacklist/stamparm/malware/warlock.txt
-[ OK ]        50 src/blacklist/stamparm/malware/warmcookie.txt
+[ OK ]        52 src/blacklist/stamparm/malware/warmcookie.txt
 [NOK ]         0 src/blacklist/stamparm/malware/wasabiseed.txt
 [ OK ]         8 src/blacklist/stamparm/malware/wastedlocker.txt
 [ OK ]         8 src/blacklist/stamparm/malware/watchdog_miner.txt
@@ -3278,7 +3303,7 @@
 [ OK ]        66 src/blacklist/stamparm/malware/wincirrat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/wingo.txt
 [NOK ]         0 src/blacklist/stamparm/malware/winhttprat.txt
-[ OK ]       284 src/blacklist/stamparm/malware/winnti.txt
+[ OK ]       280 src/blacklist/stamparm/malware/winnti.txt
 [ OK ]         4 src/blacklist/stamparm/malware/wip26.txt
 [ OK ]         4 src/blacklist/stamparm/malware/wiseremote.txt
 [ OK ]         1 src/blacklist/stamparm/malware/wndred.txt
@@ -3302,7 +3327,7 @@
 [ OK ]         7 src/blacklist/stamparm/malware/xctdoor.txt
 [ OK ]         1 src/blacklist/stamparm/malware/xeff.txt
 [ OK ]         6 src/blacklist/stamparm/malware/xehook.txt
-[ OK ]        24 src/blacklist/stamparm/malware/xenorat.txt
+[ OK ]        23 src/blacklist/stamparm/malware/xenorat.txt
 [NOK ]         0 src/blacklist/stamparm/malware/xenos.txt
 [ OK ]         1 src/blacklist/stamparm/malware/xenotix.txt
 [ OK ]       179 src/blacklist/stamparm/malware/xfiles.txt
@@ -3319,14 +3344,14 @@
 [ OK ]         1 src/blacklist/stamparm/malware/xshark.txt
 [ OK ]         2 src/blacklist/stamparm/malware/xtbl.txt
 [ OK ]     1,281 src/blacklist/stamparm/malware/xtrat.txt
-[ OK ]     3,992 src/blacklist/stamparm/malware/xworm.txt
+[ OK ]     4,002 src/blacklist/stamparm/malware/xworm.txt
 [ OK ]         3 src/blacklist/stamparm/malware/yanisma.txt
 [NOK ]         0 src/blacklist/stamparm/malware/yanluowang.txt
 [ OK ]         4 src/blacklist/stamparm/malware/yenibot.txt
 [NOK ]         0 src/blacklist/stamparm/malware/yibackdoor.txt
 [ OK ]         1 src/blacklist/stamparm/malware/yimfoca.txt
 [ OK ]         4 src/blacklist/stamparm/malware/yobaloader.txt
-[ OK ]        75 src/blacklist/stamparm/malware/yorotrooper.txt
+[ OK ]        74 src/blacklist/stamparm/malware/yorotrooper.txt
 [ OK ]         1 src/blacklist/stamparm/malware/yoursqldumps.txt
 [ OK ]         3 src/blacklist/stamparm/malware/ytstealer.txt
 [NOK ]         0 src/blacklist/stamparm/malware/yurei.txt
@@ -3348,13 +3373,13 @@
 [NOK ]         0 src/blacklist/stamparm/malware/zeropadypt.txt
 [NOK ]         0 src/blacklist/stamparm/malware/zerotolerance.txt
 [NOK ]         0 src/blacklist/stamparm/malware/zetarink.txt
-[ OK ]     1,554 src/blacklist/stamparm/malware/zeus.txt
+[ OK ]     1,548 src/blacklist/stamparm/malware/zeus.txt
 [ OK ]         5 src/blacklist/stamparm/malware/zgrat.txt
 [ OK ]        18 src/blacklist/stamparm/malware/zharkbot.txt
 [ OK ]         4 src/blacklist/stamparm/malware/zherotee.txt
 [ OK ]        14 src/blacklist/stamparm/malware/zhong.txt
 [ OK ]         1 src/blacklist/stamparm/malware/zlader.txt
-[ OK ]     1,570 src/blacklist/stamparm/malware/zloader.txt
+[ OK ]     1,569 src/blacklist/stamparm/malware/zloader.txt
 [ OK ]         3 src/blacklist/stamparm/malware/zlob.txt
 [ OK ]         3 src/blacklist/stamparm/malware/zlugin.txt
 [ OK ]         4 src/blacklist/stamparm/malware/zombieboy.txt
@@ -3416,20 +3441,20 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,636,625
-Filter Duplicates   : 8,730,706
-External Whitelist  : 8,392,840
-Filter Whitelist    : 8,392,759
-Import Blacklist    : 8,393,464
-Compressed          : 7,648,485
+Total Blacklist     : 10,635,260
+Filter Duplicates   : 8,735,322
+External Whitelist  : 8,396,832
+Filter Whitelist    : 8,396,753
+Import Blacklist    : 8,397,458
+Compressed          : 7,656,932
 
    LENGTH     COUNT
-        2 6,329,226
-        3   868,804
-        4   399,411
-        5    45,193
-        6     4,550
-        7       940
+        2 6,340,674
+        3   867,160
+        4   398,435
+        5    45,000
+        6     4,391
+        7       911
         8       179
         9        90
        10        80
@@ -3439,7 +3464,7 @@ Compressed          : 7,648,485
        17         1
        18         1
 
-Total Blocklist     : 7,648,485
+Total Blocklist     : 7,656,932
 
 ~~~
 
