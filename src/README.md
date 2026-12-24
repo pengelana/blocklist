@@ -10,7 +10,7 @@
 [ OK ]    24,006 src/blacklist/AdguardTeam_disguised_microsites_justdomains.txt
 [ OK ]   298,178 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
-[ OK ]   229,920 src/blacklist/Cats-Team_dns.txt
+[ OK ]   230,009 src/blacklist/Cats-Team_dns.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -33,7 +33,7 @@
 [ OK ]     2,148 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   208,054 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   208,081 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,694 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -69,14 +69,14 @@
 [ OK ]     1,633 src/blacklist/marco-acorte_antispam-it.txt
 [ OK ]     2,355 src/blacklist/matomo_org_spammers.txt
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
-[ OK ]    69,652 src/blacklist/oisd_small.txt
+[ OK ]    69,759 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   148,446 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   148,572 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,649 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    50,338 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,975 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   235,731 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,119 src/blacklist/someonewhocares_hosts.txt
@@ -3401,19 +3401,19 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,287,285
-Filter Duplicates   : 8,391,421
-External Whitelist  : 8,053,183
-Filter Whitelist    : 8,053,104
-Import Blacklist    : 8,053,809
-Compressed          : 7,328,391
+Total Blacklist     : 10,288,271
+Filter Duplicates   : 8,391,730
+External Whitelist  : 8,053,320
+Filter Whitelist    : 8,053,241
+Import Blacklist    : 8,053,946
+Compressed          : 7,328,528
 
    LENGTH     COUNT
-        2 6,021,790
-        3   858,228
-        4   397,768
-        5    44,970
-        6     4,388
+        2 6,021,802
+        3   858,352
+        4   397,771
+        5    44,969
+        6     4,387
         7       888
         8       177
         9        90
@@ -3424,7 +3424,7 @@ Compressed          : 7,328,391
        17         1
        18         1
 
-Total Blocklist     : 7,328,391
+Total Blocklist     : 7,328,528
 
 ~~~
 
