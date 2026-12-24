@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 23 Dec 2026 14:36 UTC
-# Version: 2026.1223.1436.57
+# Last modified: 24 Dec 2026 07:21 UTC
+# Version: 2026.1224.0721.36
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1865
+# Number of entries: 1860
 #
 1-aclk.net
 1aurl.io
@@ -882,7 +882,6 @@ s50.exacttarget.com
 bounce.s50.exacttarget.com
 click.s50.exacttarget.com
 mc.s50.exacttarget.com
-members.s50.exacttarget.com
 pub.s50.exacttarget.com
 virt.s50.exacttarget.com
 click.virt.s50.exacttarget.com
@@ -907,7 +906,6 @@ click.virt.s6.exacttarget.com
 pages.virt.s6.exacttarget.com
 view.virt.s6.exacttarget.com
 s7.exacttarget.com
-bounce.s7.exacttarget.com
 image.s7.exacttarget.com
 inbound.s7.exacttarget.com
 inbound-reply.s7.exacttarget.com
@@ -931,7 +929,6 @@ cl.exct.net
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
-cl.s13.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
 cl.s6.exct.net
@@ -1131,8 +1128,6 @@ group0.sites.hscoscdn-na2.net
 243432586.group0.sites.hscoscdn-na2.net
 245807992.group0.sites.hscoscdn-na2.net
 246820792.group0.sites.hscoscdn-na2.net
-sites.hscoscdn-na3.net
-group0.sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 group0.sites.hscoscdn00.net
 group1.sites.hscoscdn00.net
@@ -1376,6 +1371,7 @@ mkto-ab440026.com
 mkto-ab440036.com
 mkto-ab450015.com
 mkto-ab460165.com
+mkto-ab530057.com
 mkto-ab550184.com
 mkto-ab560068.com
 mkto-ab570052.com
@@ -1534,11 +1530,9 @@ telefork.app1f.outreach.io
 app2a.outreach.io
 telefork.app2a.outreach.io
 app2c.outreach.io
-telefork.app2c.outreach.io
 app1a.gateway.portal.outreach.io
 app1c.gateway.portal.outreach.io
 app1e.gateway.portal.outreach.io
-app1f.gateway.portal.outreach.io
 app2a.gateway.portal.outreach.io
 app2c.gateway.portal.outreach.io
 ct.paidmediatrk.com
@@ -1747,6 +1741,7 @@ data.email.tangerine.ca
 click.taobao.com
 s.click.taobao.com
 ud.click.taobao.com
+click.simba.taobao.com
 click.world.taobao.com
 tapfiliate.com
 tapper.ai
