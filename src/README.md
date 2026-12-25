@@ -33,7 +33,7 @@
 [ OK ]     2,153 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   208,582 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   207,836 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,733 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -71,14 +71,14 @@
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
 [ OK ]    69,721 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   147,774 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   147,731 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,649 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    51,068 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,672 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
-[ OK ]   519,870 src/blacklist/smet_cz_nrd_today.txt
+[ OK ]   539,926 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/404_tds.txt
@@ -1791,6 +1791,7 @@
 [NOK ]         0 src/blacklist/stamparm/malware/h1n1.txt
 [ OK ]         2 src/blacklist/stamparm/malware/habitsrat.txt
 [ OK ]        24 src/blacklist/stamparm/malware/hacked_3cx.txt
+[ OK ]         1 src/blacklist/stamparm/malware/hacked_adoptium.txt
 [ OK ]         1 src/blacklist/stamparm/malware/hacked_apkpure.txt
 [ OK ]       291 src/blacklist/stamparm/malware/hacked_chromecrxext.txt
 [NOK ]         0 src/blacklist/stamparm/malware/hacked_ciscosslvpn.txt
@@ -3404,17 +3405,17 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,627,584
-Filter Duplicates   : 8,735,491
-External Whitelist  : 8,395,165
-Filter Whitelist    : 8,395,080
-Import Blacklist    : 8,395,787
-Compressed          : 7,669,299
+Total Blacklist     : 10,646,456
+Filter Duplicates   : 8,755,145
+External Whitelist  : 8,414,947
+Filter Whitelist    : 8,414,862
+Import Blacklist    : 8,415,569
+Compressed          : 7,688,983
 
    LENGTH     COUNT
-        2 6,361,621
-        3   859,216
-        4   397,853
+        2 6,375,883
+        3   864,635
+        4   397,856
         5    44,985
         6     4,384
         7       882
@@ -3427,7 +3428,7 @@ Compressed          : 7,669,299
        17         1
        18         1
 
-Total Blocklist     : 7,669,299
+Total Blocklist     : 7,688,983
 
 ~~~
 
