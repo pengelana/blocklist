@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 24 Dec 2026 07:21 UTC
-# Version: 2026.1224.0721.36
+# Last modified: 25 Dec 2026 07:21 UTC
+# Version: 2026.1225.0721.55
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1860
+# Number of entries: 1857
 #
 1-aclk.net
 1aurl.io
@@ -158,6 +158,7 @@ aax-events-cell02-cf.us-east.3px.axp.amazon-adsystem.com
 aax-events-cell01-cf.us-west.3px.axp.amazon-adsystem.com
 aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com
 aax-events-pdns-wt.us-west.3px.axp.amazon-adsystem.com
+aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell02-cf.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell02-wt.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell01.eu-west.aps.axp.amazon-adsystem.com
@@ -563,6 +564,7 @@ open.convertkit-mail4.com
 24b80035.open.convertkit-mail4.com
 364e31b5.open.convertkit-mail4.com
 51ce15f1.open.convertkit-mail4.com
+59b90e10.open.convertkit-mail4.com
 6198ed19.open.convertkit-mail4.com
 788d5701.open.convertkit-mail4.com
 8419577a.open.convertkit-mail4.com
@@ -755,6 +757,7 @@ suite59.emarsys.net
 suite6.emarsys.net
 suite60.emarsys.net
 suite63.emarsys.net
+suite67-cf.emarsys.net
 suite7.emarsys.net
 suite7-cf.emarsys.net
 suite8.emarsys.net
@@ -826,7 +829,6 @@ bounce.s10.exacttarget.com
 click.s10.exacttarget.com
 image.s10.exacttarget.com
 mc.s10.exacttarget.com
-members.s10.exacttarget.com
 pub.s10.exacttarget.com
 virt.s10.exacttarget.com
 click.virt.s10.exacttarget.com
@@ -835,7 +837,6 @@ view.virt.s10.exacttarget.com
 s11.exacttarget.com
 bounce.s11.exacttarget.com
 mc.s11.exacttarget.com
-members.s11.exacttarget.com
 pub.s11.exacttarget.com
 virt.s11.exacttarget.com
 click.virt.s11.exacttarget.com
@@ -845,7 +846,6 @@ s12.exacttarget.com
 bounce.s12.exacttarget.com
 click.s12.exacttarget.com
 mc.s12.exacttarget.com
-members.s12.exacttarget.com
 pages.s12.exacttarget.com
 pub.s12.exacttarget.com
 view.s12.exacttarget.com
@@ -1128,6 +1128,7 @@ group0.sites.hscoscdn-na2.net
 243432586.group0.sites.hscoscdn-na2.net
 245807992.group0.sites.hscoscdn-na2.net
 246820792.group0.sites.hscoscdn-na2.net
+sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 group0.sites.hscoscdn00.net
 group1.sites.hscoscdn00.net
@@ -1194,7 +1195,6 @@ hubspotlinks.com
 c.hubz.pl
 ssl.hurra.com
 imp.i104546.net
-imp.i116503.net
 imp.i154272.net
 imp.i215020.net
 imp.i254217.net
@@ -1520,13 +1520,10 @@ openinapp.link
 opticksprotection.com
 l.ouest-france.fr
 app1a.outreach.io
-telefork.app1a.outreach.io
 app1c.outreach.io
 telefork.app1c.outreach.io
 app1e.outreach.io
 telefork.app1e.outreach.io
-app1f.outreach.io
-telefork.app1f.outreach.io
 app2a.outreach.io
 telefork.app2a.outreach.io
 app2c.outreach.io
