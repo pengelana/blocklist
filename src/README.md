@@ -2,7 +2,7 @@
 
 ~~~
 [ OK ]   241,656 src/blacklist/217heidai_adblockdns.txt
-[ OK ]   350,873 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
+[ OK ]   351,090 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
 [ OK ]       996 src/blacklist/AWAvenue-Ads-Rule.txt
 [ OK ]    15,303 src/blacklist/AdguardTeam_disguised_ads_justdomains.txt
 [ OK ]    40,128 src/blacklist/AdguardTeam_disguised_clickthroughs_justdomains.txt
@@ -11,6 +11,7 @@
 [ OK ]   298,178 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   230,237 src/blacklist/Cats-Team_dns.txt
+[ OK ]   632,782 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -33,7 +34,7 @@
 [ OK ]     2,155 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   208,078 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   208,114 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,733 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -76,9 +77,9 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,649 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    51,152 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,141 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
-[ OK ]   371,553 src/blacklist/smet_cz_nrd_today.txt
+[ OK ]   372,729 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/404_tds.txt
@@ -3405,30 +3406,33 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,511,075
-Filter Duplicates   : 8,623,429
-External Whitelist  : 8,283,131
-Filter Whitelist    : 8,283,046
-Import Blacklist    : 8,283,753
-Compressed          : 7,555,558
+Total Blacklist     : 11,144,275
+Filter Duplicates   : 8,886,852
+External Whitelist  : 8,542,180
+Filter Whitelist    : 8,542,094
+Import Blacklist    : 8,542,800
+Compressed          : 7,785,098
 
    LENGTH     COUNT
-        2 6,247,386
-        3   859,638
-        4   397,896
-        5    45,020
-        6     4,383
-        7       879
-        8       176
-        9        88
-       10        80
-       11         6
-       12         3
+        2 6,334,181
+        3   986,187
+        4   411,447
+        5    46,205
+        6     4,949
+        7     1,017
+        8       472
+        9       391
+       10       133
+       11        10
+       12         5
+       13        94
+       14         1
        15         1
+       16         3
        17         1
        18         1
 
-Total Blocklist     : 7,555,558
+Total Blocklist     : 7,785,098
 
 ~~~
 
