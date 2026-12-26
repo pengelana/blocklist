@@ -3,7 +3,7 @@
 ~~~
 [ OK ]   241,656 src/blacklist/217heidai_adblockdns.txt
 [ OK ]   350,604 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
-[ OK ]       980 src/blacklist/AWAvenue-Ads-Rule.txt
+[ OK ]       996 src/blacklist/AWAvenue-Ads-Rule.txt
 [ OK ]    15,303 src/blacklist/AdguardTeam_disguised_ads_justdomains.txt
 [ OK ]    40,128 src/blacklist/AdguardTeam_disguised_clickthroughs_justdomains.txt
 [ OK ]   405,724 src/blacklist/AdguardTeam_disguised_mail_trackers_justdomains.txt
@@ -30,7 +30,7 @@
 [ OK ]     2,696 src/blacklist/disconnect_me_simple_ad.txt
 [ OK ]     2,731 src/blacklist/disconnect_me_simple_malvertising.txt.txt
 [ OK ]       353 src/blacklist/dnstunneling_t.txt
-[ OK ]     2,153 src/blacklist/durablenapkin_hosts.txt
+[ OK ]     2,155 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
 [ OK ]   208,006 src/blacklist/filters_adtidy_org_15.txt
@@ -71,12 +71,12 @@
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
 [ OK ]    69,819 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   147,411 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   147,620 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,649 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    51,105 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    50,135 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   240,613 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
@@ -3382,7 +3382,7 @@
 [ OK ]         9 src/blacklist/stamparm/suspicious/web_shells.txt
 [ OK ]         1 src/blacklist/stamparm/suspicious/xenarmor.txt
 [ OK ]    18,110 src/blacklist/stamparm_blackbook.txt
-[ OK ]    87,734 src/blacklist/stopforumspam_com_toxic_domains_whole.txt
+[ OK ]    87,739 src/blacklist/stopforumspam_com_toxic_domains_whole.txt
 [ OK ]     3,265 src/blacklist/uBlockOrigin_badware.txt
 [ OK ]   108,286 src/blacklist/validin-phish-feed/validin-phish-feed-1.txt
 [ OK ]    93,358 src/blacklist/validin-phish-feed/validin-phish-feed-2.txt
@@ -3405,19 +3405,19 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,362,268
-Filter Duplicates   : 8,471,950
-External Whitelist  : 8,131,729
-Filter Whitelist    : 8,131,644
-Import Blacklist    : 8,132,351
-Compressed          : 7,404,006
+Total Blacklist     : 10,361,530
+Filter Duplicates   : 8,471,843
+External Whitelist  : 8,131,834
+Filter Whitelist    : 8,131,749
+Import Blacklist    : 8,132,456
+Compressed          : 7,404,110
 
    LENGTH     COUNT
-        2 6,095,755
-        3   859,733
-        4   397,889
-        5    45,009
-        6     4,383
+        2 6,095,778
+        3   859,829
+        4   397,879
+        5    45,005
+        6     4,382
         7       879
         8       178
         9        88
@@ -3428,7 +3428,7 @@ Compressed          : 7,404,006
        17         1
        18         1
 
-Total Blocklist     : 7,404,006
+Total Blocklist     : 7,404,110
 
 ~~~
 
