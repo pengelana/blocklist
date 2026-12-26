@@ -24409,3 +24409,21 @@ villasalterakaiomy.toreain-samaota-1985.workers.dev
 windows-10-update-assistant.com
 wlan-optimizer.com
 xpand-2.com
+
+# Reference: https://github.com/hagezi/dns-blocklists/issues/13028
+# BANNER_0_HASH-HOST=7ebf1a09854a2e1681e30b2cc1871759 (# filter by .sbs tld)
+
+catchlarge.sbs
+ktrai.sbs
+lzlz-yy.sbs
+ntcache.sbs
+syscache.sbs
+syscore.sbs
+syslab.sbs
+wincache.sbs
+wininit.sbs
+winsys.sbs
+
+# Reference: https://github.com/hagezi/dns-blocklists/issues/13026
+
+data-statistic.com
