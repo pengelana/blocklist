@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 27 Dec 2026 11:19 UTC
-# Version: 2026.1227.1119.32
+# Last modified: 27 Dec 2026 15:23 UTC
+# Version: 2026.1227.1523.04
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 4009
+# Number of entries: 4010
 #
 ss.0001.xyz
 003153.xyz
@@ -1019,6 +1019,7 @@ dns.skous.dedyn.io
 unraid.dedyn.io
 dns.deekshith.in
 deep-henchman-excuse.cfd
+public.deepdns.net
 doh.defaultroutes.de
 deflectordns.com
 de.deghy.ir
@@ -2867,6 +2868,7 @@ dns.ntr.lol
 dns1.ntus.io
 dns.nubecita.biz
 dns2.nubecita.biz
+doh.nudns.com
 doh.nukys.ca
 irgrdns.nullapp.xyz
 dns.nullgate.net
@@ -3108,7 +3110,6 @@ v6.z6.test.privatenode.ru
 dns.privateservices.pro
 de.dns.privex.io
 nl.dns.privex.io
-dns.valbatos.pro.vn
 project-evoex.de
 home.promteh37.ru
 adg.proprietarypenguin.com

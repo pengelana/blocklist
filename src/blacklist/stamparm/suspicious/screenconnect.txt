@@ -1,0 +1,11 @@
+# Copyright (c) 2014-present Maltrail developers (https://github.com/stamparm/trails/)
+# See the file 'LICENSE.md' for copying permission
+
+# Aliases: connectwise control
+
+# Note: legitimate remote access software. Ransomware gangs and scammers open an account there and use it as it is, so
+# worth a look in a network where nobody uses it. Instances seen in attacks are in 'bad_rmmtool.txt' and in malware/
+
+# Reference: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-025a
+
+screenconnect.com
