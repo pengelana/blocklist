@@ -196,7 +196,6 @@ zer0day.ru
 
 system-update.info
 system-check.services
-185.193.126.114:443
 185.193.126.114:8080
 82.221.139.161:8080
 
@@ -207,10 +206,6 @@ system-check.services
 # Reference: https://twitter.com/James_inthe_box/status/1165005466419658753
 
 3.120.209.58:8080
-
-# Reference: https://habr.com/ru/company/pt/blog/466877/ (Russian)
-
-154.16.67.133:80
 
 # Reference: https://twitter.com/Paladin3161/status/1171766464560238593
 # Reference: https://pastebin.com/YWXQFF3Q
@@ -393,13 +388,6 @@ minexmr.com
 37.59.54.205:5555
 37.59.55.60:5555
 
-# Reference: https://s.tencent.com/research/report/948.html (Paragraph 6)
-# Reference: https://otx.alienvault.com/pulse/5e863edb03f9ddbc8bc15b60
-
-103.195.4.139:443
-178.128.108.158:443
-68.183.182.120:443
-
 # Reference: https://www.virustotal.com/gui/file/455224893e266c7f5781bdc2e0c1cbb1a4f3c71c8a63ba7c690cd3067949ed5c/detection
 
 178.63.48.196:5555
@@ -455,8 +443,6 @@ us-west.minexmr.com
 # Reference: https://www.virustotal.com/gui/ip-address/185.92.222.223/relations
 # Reference: https://www.virustotal.com/gui/file/58bb90f11070a114442c4fa1cbbccefadcdf954510ae2b8d91c9b22b1a8a42d5/detection
 
-178.128.242.134:443
-185.92.222.223:443
 104.140.244.186:3333
 37.59.44.193:3333
 45.136.244.146:3333
@@ -581,7 +567,6 @@ xmrigcc.graef.in
 # Reference: https://s.tencent.com/research/report/1213.html
 # Reference: https://www.virustotal.com/gui/domain/mine.c3pool.com/relations
 
-91.121.140.167:443
 101.32.73.178:15555
 116.203.61.78:15555
 119.28.4.91:15555
@@ -718,13 +703,9 @@ sumokoin.minerrocks.com
 
 # Reference: https://www.trendmicro.com/en_us/research/21/d/tor-based-botnet-malware-targets-linux-systems-abuses-cloud-management-tools.html (# Monero pools chapter)
 
-119.205.235.58:443
 119.205.235.58:8080
-136.243.90.99:443
 136.243.90.99:8080
 153.127.216.132:8080
-94.176.237.229:443
-94.176.237.229:80
 94.176.237.229:8080
 
 # Reference: https://blog.netlab.360.com/wei-xie-kuai-xun-z0miner-zheng-zai-li-yong-elasticsearch-he-jenkins-lou-dong-da-si-chuan-bo/
@@ -1038,7 +1019,6 @@ xmr.pool.gntl.co.uk
 15.204.9.209:10300
 15.235.184.172:10300
 167.235.7.72:10300
-172.86.75.2:443
 45.61.137.195:58282
 community-pools.mysrv.cloud
 
