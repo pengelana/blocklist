@@ -11,7 +11,7 @@
 [ OK ]   303,369 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   230,927 src/blacklist/Cats-Team_dns.txt
-[ OK ]   639,206 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   639,621 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -63,21 +63,21 @@
 [ OK ]       399 src/blacklist/jameswt_t.txt
 [ OK ]     3,847 src/blacklist/judol_t.txt
 [ OK ]     1,150 src/blacklist/lassekongo83_Frellwits-Swedish-Hosts-File.txt
-[ OK ]       692 src/blacklist/malware-filter_urlhaus-filter-hosts-online.txt
-[ OK ]    14,320 src/blacklist/malware_filter_phishing-filter-hosts.txt
+[ OK ]       689 src/blacklist/malware-filter_urlhaus-filter-hosts-online.txt
+[ OK ]    14,239 src/blacklist/malware_filter_phishing-filter-hosts.txt
 [ OK ]         6 src/blacklist/malwarebytes_t.txt
 [ OK ]        89 src/blacklist/malwarhunterteam_t.txt
 [ OK ]     1,633 src/blacklist/marco-acorte_antispam-it.txt
 [ OK ]     2,355 src/blacklist/matomo_org_spammers.txt
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
-[ OK ]    70,217 src/blacklist/oisd_small.txt
+[ OK ]    70,597 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   146,848 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   146,761 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
-[ OK ]   130,647 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    50,207 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]   130,641 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
+[ OK ]    46,171 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   333,688 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
@@ -3386,7 +3386,7 @@
 [ OK ]         1 src/blacklist/stamparm/suspicious/xenarmor.txt
 [ OK ]    18,110 src/blacklist/stamparm_blackbook.txt
 [ OK ]    87,761 src/blacklist/stopforumspam_com_toxic_domains_whole.txt
-[ OK ]     3,265 src/blacklist/uBlockOrigin_badware.txt
+[ OK ]     3,266 src/blacklist/uBlockOrigin_badware.txt
 [ OK ]   108,286 src/blacklist/validin-phish-feed/validin-phish-feed-1.txt
 [ OK ]    93,358 src/blacklist/validin-phish-feed/validin-phish-feed-2.txt
 [ OK ]   119,038 src/blacklist/validin-phish-feed/validin-phish-feed-3.txt
@@ -3408,23 +3408,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,759,771
-Filter Duplicates   : 8,489,137
-External Whitelist  : 8,143,687
-Filter Whitelist    : 8,143,603
-Import Blacklist    : 8,144,310
-Compressed          : 7,372,820
+Total Blacklist     : 10,756,354
+Filter Duplicates   : 8,490,004
+External Whitelist  : 8,144,361
+Filter Whitelist    : 8,144,277
+Import Blacklist    : 8,144,984
+Compressed          : 7,373,413
 
    LENGTH     COUNT
-        2 6,269,925
-        3   936,847
-        4   139,729
-        5    19,877
-        6     4,434
-        7       926
-        8       580
-        9       276
-       10       110
+        2 6,270,325
+        3   936,966
+        4   139,798
+        5    19,879
+        6     4,435
+        7       928
+        8       583
+        9       275
+       10       108
        11        10
        12         5
        13        94
@@ -3434,7 +3434,7 @@ Compressed          : 7,372,820
        17         1
        18         1
 
-Total Blocklist     : 7,372,820
+Total Blocklist     : 7,373,413
 
 ~~~
 
