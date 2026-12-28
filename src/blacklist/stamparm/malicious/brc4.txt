@@ -293,26 +293,15 @@ vinci-onedrive.azurewebsites.net
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2024-03-31)
 
 138.124.183.209:8443
-157.230.247.198:443
 185.250.151.246:8443
-213.199.35.149:443
-3.36.144.103:443
-46.8.221.19:443
 46.8.221.19:8443
 5.253.43.96:8010
-69.176.89.82:443
-84.246.85.147:443
-88.151.192.114:443
-92.118.112.155:443
 93.66.153.13:9002
-95.179.159.107:443
 
 # Reference: https://threatfox.abuse.ch/browse/malware/win.brute_ratel_c4/ (# 2024-06-22)
 
-118.107.7.146:443
 31.27.187.236:9002
 45.135.232.38:8443
-45.76.53.16:443
 45.77.136.43:8443
 
 # Reference: https://x.com/Threatlabz/status/1804918852528357791
@@ -336,7 +325,6 @@ splunkapi.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s.csv
 
-104.129.181.195:443
 106.14.122.162:5000
 143.92.42.200:8443
 148.135.35.239:8443
@@ -346,7 +334,6 @@ splunkapi.com
 42.192.107.173:5000
 45.77.172.240:8443
 8.138.39.245:37443
-91.92.254.19:443
 
 # Reference: https://x.com/malwrhunterteam/status/1815713225138143245
 # Reference: https://www.virustotal.com/gui/file/6529e924420db80091f2d132caad8c18f22f9c4c2496e41bf0b3309fd187f508/detection
@@ -362,14 +349,8 @@ haileigh-oakes.com
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-08-24)
 
 103.234.72.154:50000
-114.132.183.203:443
 158.247.250.152:50000
-167.172.89.184:443
 167.172.89.184:8443
-212.64.13.7:443
-38.147.172.226:443
-43.159.193.173:443
-47.237.111.1:443
 
 # Reference: https://www.virustotal.com/gui/file/36a028434c55dd9fe73958b563815f52e4cbfebb5115bbd798e6e7270b457f9d/detection
 
@@ -411,23 +392,15 @@ d3qrqtfazjdt5i.cloudfront.net
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-07)
 
-104.248.7.160:443
 104.248.7.160:8443
-161.35.73.220:443
 161.35.73.220:61337
-167.172.243.32:443
-209.38.196.51:443
-24.144.92.172:443
-3.254.105.98:443
 45.61.137.15:8443
-54.70.52.38:443
 80.255.6.12:40000
 81.95.8.165:40000
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-14)
 
 77.221.149.199:8443
-92.118.112.193:443
 
 # Reference: https://x.com/malwrhunterteam/status/1837467196655640968
 # Reference: https://www.virustotal.com/gui/file/c3f8ebc9cfb7ebe1ebbe3a4210753b271fecf73392fef98519b823a3e7c056c7/detection
@@ -436,22 +409,14 @@ plantytime.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-09-22)
 
-157.230.63.141:443
-164.90.144.91:443
 185.106.176.250:8443
 205.209.126.137:41867
 81.95.8.178:40000
-94.156.67.247:443
 
 # Reference: https://x.com/iam_rajhans/status/1839221953980149808
 # Reference: https://www.virustotal.com/gui/file/45257b5cd16d391bc37afe4a6534610cb1bb70c14dbec15b5594ad798d31933f/detection
 
 d19uqbwzyx9r4z.cloudfront.net
-
-# Reference: https://x.com/malwrhunterteam/status/1839924221201220056
-# Reference: https://www.virustotal.com/gui/file/b67ce96362756c7a8f22e535b6a73aa9edbb84568c591efab378c0e3a5257368/detection
-
-74.50.84.181:443
 
 # Reference: https://github.com/pr0xylife/Latrodectus/blob/main/Latrodectus_03.10.2024.txt
 
@@ -471,17 +436,11 @@ sosachwaffen.com
 
 120.26.97.135:23333
 143.198.123.32:8443
-18.201.190.57:443
-194.48.154.64:443
-34.211.116.85:443
-47.113.193.147:443
 47.113.193.147:8443
 47.93.240.197:444
 52.250.14.157:8443
-54.71.218.247:443
 81.19.141.238:10443
 87.120.127.145:1080
-94.232.247.68:443
 
 # Reference: https://github.com/pr0xylife/Latrodectus/blob/main/Latrodectus_16.10.2024.txt
 # Reference: https://www.virustotal.com/gui/file/0cf42f02249025e69a65c5395e04c3e220cf59cbf02daf1f04b036d740fbf96c/detection
@@ -509,12 +468,7 @@ xomamox.com
 
 # Reference: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/refs/heads/master/feeds/unverified/IPPortC2s-30day.csv (# 2024-11-10)
 
-104.207.132.109:443
-159.89.105.196:443
-164.90.146.24:443
-165.232.139.231:443
 23.168.152.67:8443
-23.168.152.68:443
 94.156.166.170:1378
 94.232.247.97:21
 
@@ -535,20 +489,6 @@ azuredcloud.world
 burjog.com
 memorun.life
 samomol.com
-
-# Reference: https://x.com/P4nd3m1cb0y/status/1861171310824693892
-
-146.70.213.35:443
-162.254.85.213:443
-162.254.86.108:443
-185.75.240.211:443
-35.161.207.170:443
-84.46.239.89:443
-
-# Reference: https://x.com/malwrhunterteam/status/1861747344770843000
-# Reference: https://www.virustotal.com/gui/file/196b4d327d8cc1fab8d801c19872c0b084d7485aeb1a103396652ff40fae45e1/detection
-
-147.45.124.228:443
 
 # Reference: https://github.com/pr0xylife/Latrodectus/blob/main/Latrodectus_02.12.2024.txt
 # Reference: https://www.virustotal.com/gui/file/f2170f7dc2f97434ef4514ed4272dc8792177038a085f248ba33f9259720afda/detection

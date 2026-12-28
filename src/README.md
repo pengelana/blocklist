@@ -11,7 +11,7 @@
 [ OK ]   303,369 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   231,705 src/blacklist/Cats-Team_dns.txt
-[ OK ]   641,066 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   641,254 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -34,24 +34,24 @@
 [ OK ]     2,155 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   209,377 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   209,414 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,733 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
 [ OK ]       355 src/blacklist/firebog_net_w3kbl.txt
 [ OK ]        12 src/blacklist/fox_threatintel_t.txt
 [ OK ] 2,653,605 src/blacklist/hagezi_dga30.txt
-[ OK ]     4,008 src/blacklist/hagezi_doh.txt
-[ OK ]     9,675 src/blacklist/hagezi_fake.txt
-[ OK ]   373,500 src/blacklist/hagezi_multi.txt
+[ OK ]     4,007 src/blacklist/hagezi_doh.txt
+[ OK ]     9,680 src/blacklist/hagezi_fake.txt
+[ OK ]   373,785 src/blacklist/hagezi_multi.txt
 [ OK ]       183 src/blacklist/hagezi_native.huawei.txt
 [ OK ]     2,333 src/blacklist/hagezi_native.lgwebos.txt
 [ OK ]       609 src/blacklist/hagezi_native.oppo-realme.txt
 [ OK ]       143 src/blacklist/hagezi_native.roku.txt
 [ OK ]       299 src/blacklist/hagezi_native.vivo.txt
 [ OK ]       505 src/blacklist/hagezi_native.xiaomi.txt
-[ OK ]    73,620 src/blacklist/hagezi_popup.txt
-[ OK ]   980,107 src/blacklist/hagezi_tif.txt
+[ OK ]    73,676 src/blacklist/hagezi_popup.txt
+[ OK ]   979,146 src/blacklist/hagezi_tif.txt
 [ OK ]       311 src/blacklist/hoshsadiq_nocoin_hosts.txt
 [ OK ]    15,114 src/blacklist/hostfiles_frogeye_fr_firstparty-trackers-hosts.txt
 [ OK ]       753 src/blacklist/hpthreatresearch_domains.txt
@@ -70,16 +70,16 @@
 [ OK ]     1,633 src/blacklist/marco-acorte_antispam-it.txt
 [ OK ]     2,355 src/blacklist/matomo_org_spammers.txt
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
-[ OK ]    70,631 src/blacklist/oisd_small.txt
+[ OK ]    70,710 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
-[ OK ]   146,953 src/blacklist/phishing_army_blocklist_extended.txt
+[ OK ]   146,960 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
-[ OK ]   130,647 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    50,704 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]   130,648 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
+[ OK ]    51,350 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
-[ OK ]   317,762 src/blacklist/smet_cz_nrd_today.txt
+[ OK ]   318,510 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/404_tds.txt
@@ -255,7 +255,6 @@
 [ OK ]         6 src/blacklist/stamparm/malware/adylkuzz.txt
 [ OK ]         2 src/blacklist/stamparm/malware/adzok.txt
 [NOK ]         0 src/blacklist/stamparm/malware/aegis.txt
-[NOK ]         0 src/blacklist/stamparm/malware/aeroblade.txt
 [ OK ]         2 src/blacklist/stamparm/malware/afrodita.txt
 [ OK ]         1 src/blacklist/stamparm/malware/agaadex.txt
 [NOK ]         0 src/blacklist/stamparm/malware/againstthewest.txt
@@ -757,7 +756,6 @@
 [ OK ]        31 src/blacklist/stamparm/malware/apt_nighteagle.txt
 [ OK ]         1 src/blacklist/stamparm/malware/apt_noisybear.txt
 [ OK ]         9 src/blacklist/stamparm/malware/apt_noname05716.txt
-[NOK ]         0 src/blacklist/stamparm/malware/apt_novispy.txt
 [ OK ]        31 src/blacklist/stamparm/malware/apt_obsmogwai.txt
 [ OK ]       540 src/blacklist/stamparm/malware/apt_oceanlotus.txt
 [ OK ]        28 src/blacklist/stamparm/malware/apt_oilalpha.txt
@@ -3247,7 +3245,6 @@
 [ OK ]         2 src/blacklist/stamparm/malware/weyhro.txt
 [ OK ]         1 src/blacklist/stamparm/malware/whipweave.txt
 [ OK ]         8 src/blacklist/stamparm/malware/whisperer.txt
-[NOK ]         0 src/blacklist/stamparm/malware/whispergate.txt
 [NOK ]         0 src/blacklist/stamparm/malware/whitearmor_ransomware.txt
 [ OK ]         1 src/blacklist/stamparm/malware/whitelock.txt
 [ OK ]        13 src/blacklist/stamparm/malware/whiteshadow.txt
@@ -3400,23 +3397,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,717,387
-Filter Duplicates   : 8,439,768
-External Whitelist  : 8,094,155
-Filter Whitelist    : 8,094,070
-Import Blacklist    : 8,094,777
-Compressed          : 7,329,342
+Total Blacklist     : 10,718,477
+Filter Duplicates   : 8,440,297
+External Whitelist  : 8,094,505
+Filter Whitelist    : 8,094,421
+Import Blacklist    : 8,095,128
+Compressed          : 7,329,559
 
    LENGTH     COUNT
-        2 6,232,656
-        3   930,690
-        4   139,628
-        5    19,897
-        6     4,448
+        2 6,232,307
+        3   931,214
+        4   139,663
+        5    19,899
+        6     4,453
         7       934
-        8       593
-        9       272
-       10       108
+        8       598
+        9       269
+       10       106
        11        10
        12         5
        13        94
@@ -3426,7 +3423,7 @@ Compressed          : 7,329,342
        17         1
        18         1
 
-Total Blocklist     : 7,329,342
+Total Blocklist     : 7,329,559
 
 ~~~
 
