@@ -1,0 +1,12 @@
+# Copyright (c) 2014-present Maltrail developers (https://github.com/stamparm/trails/)
+# See the file 'LICENSE.md' for copying permission
+
+# Aliases: remote manipulator system, rms
+
+# Note: legitimate remote access software. Its own servers are asked by every copy, also by those that attackers install,
+# so worth a look in a network where nobody uses it. Servers of attackers are in malware/rmsrat.txt
+
+# Reference: https://www.virustotal.com/gui/file/cfcd9808e91122903281706de3d96d8249e282555d87a02c177cb705ac06fd2d/behavior/VirusTotal%20Jujubox
+# Reference: https://www.virustotal.com/gui/file/36e9cc2afe989974b0e5103674ac4eb8c0832711a4e6d38c4d7e411b4a21454f/detection
+
+remoteutilities.com
