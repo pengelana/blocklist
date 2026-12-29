@@ -5,17 +5,20 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 25 Dec 2026 22:20 UTC
-# Version: 2026.1225.2220.07
+# Last modified: 28 Dec 2026 20:45 UTC
+# Version: 2026.1228.2045.09
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 505
+# Number of entries: 514
 #
 traffic-media.co.uk
 www.traffic-media.co.uk
+kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
 mistat.india.xiaomi.com.edgesuite.net
 ad.intl.xiaomi.com.edgesuite.net
 mistat.intl.xiaomi.com.edgesuite.net
 mistat.rus.xiaomi.com.edgesuite.net
+stream.feedcoopapi.com
 auth.api.gitv.tv
 pb.bi.gitv.tv
 appstore.ptmi.gitv.tv
@@ -37,6 +40,7 @@ msg2.video.ptqy.gitv.tv
 sdk-cache.video.ptqy.gitv.tv
 time.video.ptqy.gitv.tv
 openapi.vip.ptqy.gitv.tv
+api-partners.kindred.co
 mistat.xiaomi.com.download.ks-cdn.com
 mistat.india.xiaomi.com.ksyna.net
 ad.intl.xiaomi.com.ksyna.net
@@ -46,6 +50,7 @@ kuyun.com
 config.kuyun.com
 logonext.tv.kuyun.com
 www.kuyun.com
+log.lscreenc.com
 ad.xiaomi.com.mgslb.com
 ad.intl.xiaomi.com.mgslb.com
 mistat.xiaomi.com.mgslb.com
@@ -144,6 +149,10 @@ inf.miui.com
 apm-rum-ind.inf.miui.com
 mcc.intl.inf.miui.com
 api.accelerator.intl.miui.com
+ams-howl.api.intl.miui.com
+ind-howl.api.intl.miui.com
+mos-howl.api.intl.miui.com
+sgp-howl.api.intl.miui.com
 api.aurogon.intl.miui.com
 hot.browser.intl.miui.com
 r.browser.intl.miui.com
@@ -159,6 +168,7 @@ m.beehive.in.intl.miui.com
 api.launcher.intl.miui.com
 api.mintbrs.intl.miui.com
 api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
 adv.sec.intl.miui.com
 authbe.sec.intl.miui.com
 data.sec.intl.miui.com
@@ -175,8 +185,6 @@ mitv.tracking.intl.miui.com
 mcc.miui.com
 mqs-log.miui.com
 privacy.miui.com
-miui-l7-data-other.pt.miui.com
-miui-l7-data-other-c3.pt.miui.com
 rus.miui.com
 tracking.rus.miui.com
 mitv.tracking.rus.miui.com
@@ -237,6 +245,7 @@ intl.up.w.xk.miui.com
 traffic-media.co
 imgg.traffic-media.co
 www.traffic-media.co
+events.viuing.io
 h4g3z1-native-xiaomi.web.app
 ad.xiaomi.com
 api.ad.xiaomi.com
