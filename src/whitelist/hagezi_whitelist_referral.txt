@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 28 Dec 2026 07:24 UTC
-# Version: 2026.1228.0724.41
+# Last modified: 29 Dec 2026 07:24 UTC
+# Version: 2026.1229.0724.44
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1723
+# Number of entries: 1741
 #
 1-aclk.net
 1aurl.io
@@ -158,7 +158,6 @@ aax-events-cell02-cf.us-east.3px.axp.amazon-adsystem.com
 aax-events-cell01-cf.us-west.3px.axp.amazon-adsystem.com
 aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com
 aax-events-pdns-wt.us-west.3px.axp.amazon-adsystem.com
-aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell02-cf.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell02-wt.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell01.eu-west.aps.axp.amazon-adsystem.com
@@ -287,6 +286,7 @@ seu.cleverreach.com
 20791.seu.cleverreach.com
 2223.seu.cleverreach.com
 24364.seu.cleverreach.com
+273625.seu.cleverreach.com
 292387.seu.cleverreach.com
 32521.seu.cleverreach.com
 35147.seu.cleverreach.com
@@ -307,11 +307,11 @@ seu1.cleverreach.com
 137262.76629.seu1.cleverreach.com
 87817.seu1.cleverreach.com
 130829.87817.seu1.cleverreach.com
-87841.seu1.cleverreach.com
 seu2.cleverreach.com
 114510.seu2.cleverreach.com
 118089.seu2.cleverreach.com
 118269.seu2.cleverreach.com
+120263.seu2.cleverreach.com
 131637.seu2.cleverreach.com
 131713.seu2.cleverreach.com
 138657.seu2.cleverreach.com
@@ -328,7 +328,7 @@ seu2.cleverreach.com
 174363.seu2.cleverreach.com
 191821.seu2.cleverreach.com
 192792.seu2.cleverreach.com
-198265.seu2.cleverreach.com
+196703.seu2.cleverreach.com
 201830.seu2.cleverreach.com
 205399.seu2.cleverreach.com
 222270.seu2.cleverreach.com
@@ -378,6 +378,7 @@ seu2.cleverreach.com
 420624.seu2.cleverreach.com
 423697.seu2.cleverreach.com
 426348.seu2.cleverreach.com
+427178.seu2.cleverreach.com
 436023.seu2.cleverreach.com
 455319.seu2.cleverreach.com
 94022.seu2.cleverreach.com
@@ -498,7 +499,6 @@ convertkit-mail4.com
 click.convertkit-mail4.com
 c2368d3d.click.convertkit-mail4.com
 open.convertkit-mail4.com
-011d2aa6.open.convertkit-mail4.com
 01c8a64a.open.convertkit-mail4.com
 1da20a0e.open.convertkit-mail4.com
 24b80035.open.convertkit-mail4.com
@@ -539,7 +539,6 @@ m-6pyms.custobar.com
 m-7uz3v.custobar.com
 m-ax.custobar.com
 m-b2o72.custobar.com
-m-c5a3m.custobar.com
 m-dsrbu.custobar.com
 m-fi32s.custobar.com
 m-gzmk5.custobar.com
@@ -550,6 +549,7 @@ m-kpz.custobar.com
 m-lka.custobar.com
 m-mmasd.custobar.com
 m-oszhr.custobar.com
+m-s6iau.custobar.com
 m-sdcm5.custobar.com
 m-sgd5h.custobar.com
 m-szy.custobar.com
@@ -748,6 +748,7 @@ bounce.s10.exacttarget.com
 click.s10.exacttarget.com
 image.s10.exacttarget.com
 mc.s10.exacttarget.com
+members.s10.exacttarget.com
 pub.s10.exacttarget.com
 virt.s10.exacttarget.com
 click.virt.s10.exacttarget.com
@@ -756,6 +757,7 @@ view.virt.s10.exacttarget.com
 s11.exacttarget.com
 bounce.s11.exacttarget.com
 mc.s11.exacttarget.com
+members.s11.exacttarget.com
 pub.s11.exacttarget.com
 virt.s11.exacttarget.com
 click.virt.s11.exacttarget.com
@@ -773,6 +775,7 @@ click.virt.s12.exacttarget.com
 pages.virt.s12.exacttarget.com
 view.virt.s12.exacttarget.com
 s13.exacttarget.com
+bounce.s13.exacttarget.com
 click.s13.exacttarget.com
 mc.s13.exacttarget.com
 pages.s13.exacttarget.com
@@ -797,6 +800,7 @@ click.virt.s5.exacttarget.com
 pages.virt.s5.exacttarget.com
 view.virt.s5.exacttarget.com
 s50.exacttarget.com
+bounce.s50.exacttarget.com
 mc.s50.exacttarget.com
 pub.s50.exacttarget.com
 virt.s50.exacttarget.com
@@ -815,12 +819,14 @@ click.virt.s51.exacttarget.com
 pages.virt.s51.exacttarget.com
 view.virt.s51.exacttarget.com
 s6.exacttarget.com
+image.s6.exacttarget.com
 pub.s6.exacttarget.com
 virt.s6.exacttarget.com
 click.virt.s6.exacttarget.com
 pages.virt.s6.exacttarget.com
 view.virt.s6.exacttarget.com
 s7.exacttarget.com
+image.s7.exacttarget.com
 inbound.s7.exacttarget.com
 inbound-reply.s7.exacttarget.com
 mc.s7.exacttarget.com
@@ -866,6 +872,8 @@ cdn.mie.exponea.com
 cdn.network.exponea.com
 pan-cdn.exponea.com
 puc-cdn.exponea.com
+ri-cdn.exponea.com
+rozetka-cdn.exponea.com
 sazka-cdn.exponea.com
 thu-cdn.exponea.com
 tpl-cdn.exponea.com
@@ -919,6 +927,7 @@ go.gomobupps.com
 adservice.google.ae
 adservice.google.at
 adservice.google.ca
+adservice.google.ch
 adservice.google.com
 adservice.google.cz
 adservice.google.de
@@ -966,7 +975,6 @@ homesrvcs.com
 go.hotmart.com
 click.instantink.hpsmart.com
 href.li
-sites.hscoscdn-ap1.net
 sites.hscoscdn-eu1.net
 143334866.sites.hscoscdn-eu1.net
 143649436.sites.hscoscdn-eu1.net
@@ -999,19 +1007,21 @@ group0.sites.hscoscdn-eu1.net
 144743966.group0.sites.hscoscdn-eu1.net
 14494208.group0.sites.hscoscdn-eu1.net
 145656177.group0.sites.hscoscdn-eu1.net
+145796485.group0.sites.hscoscdn-eu1.net
 145872751.group0.sites.hscoscdn-eu1.net
 146301650.group0.sites.hscoscdn-eu1.net
 146325655.group0.sites.hscoscdn-eu1.net
 146350339.group0.sites.hscoscdn-eu1.net
 146351148.group0.sites.hscoscdn-eu1.net
-146447957.group0.sites.hscoscdn-eu1.net
 146514334.group0.sites.hscoscdn-eu1.net
+146514935.group0.sites.hscoscdn-eu1.net
 147054965.group0.sites.hscoscdn-eu1.net
 147239819.group0.sites.hscoscdn-eu1.net
 147400866.group0.sites.hscoscdn-eu1.net
 147450528.group0.sites.hscoscdn-eu1.net
 147481962.group0.sites.hscoscdn-eu1.net
 147685766.group0.sites.hscoscdn-eu1.net
+148949140.group0.sites.hscoscdn-eu1.net
 149132246.group0.sites.hscoscdn-eu1.net
 20136081.group0.sites.hscoscdn-eu1.net
 24973737.group0.sites.hscoscdn-eu1.net
@@ -1094,8 +1104,10 @@ hubspotlinks.com
 c.hubz.pl
 ssl.hurra.com
 imp.i104546.net
+imp.i215020.net
 imp.i254217.net
 imp.i305175.net
+imp.i319830.net
 imp.i326929.net
 imp.i346552.net
 imp.i384100.net
@@ -1136,6 +1148,7 @@ click.justwatch.com
 c.kakaku.com
 www.kdukvh.com
 kelkoogroup.net
+be-go.kelkoogroup.net
 cz-go.kelkoogroup.net
 de-go.kelkoogroup.net
 es-go.kelkoogroup.net
@@ -1144,6 +1157,7 @@ gr-go.kelkoogroup.net
 it-go.kelkoogroup.net
 no-go.kelkoogroup.net
 ro-go.kelkoogroup.net
+se-go.kelkoogroup.net
 uk-go.kelkoogroup.net
 k.keyade.com
 click.klarna.de
@@ -1256,13 +1270,14 @@ mkto-ab420198.com
 mkto-ab430186.com
 mkto-ab430187.com
 mkto-ab440026.com
-mkto-ab440036.com
 mkto-ab460165.com
+mkto-ab530057.com
 mkto-ab550184.com
 mkto-ab560068.com
 mkto-ab570052.com
 mkto-ab570128.com
 mkto-ab580004.com
+mkto-abm0229.com
 mkto-cs0007.com
 mkto-d0071.com
 mkto-lon020062.com
@@ -1392,10 +1407,12 @@ onenetworkdirect.net
 openinapp.link
 opticksprotection.com
 l.ouest-france.fr
+app1a.outreach.io
 app1c.outreach.io
 telefork.app1c.outreach.io
 app1e.outreach.io
 telefork.app1e.outreach.io
+app1f.outreach.io
 app2a.outreach.io
 telefork.app2a.outreach.io
 app1a.gateway.portal.outreach.io
@@ -1609,7 +1626,7 @@ takmertok.com
 data.email.tangerine.ca
 click.taobao.com
 s.click.taobao.com
-click.world.taobao.com
+click.simba.taobao.com
 tapfiliate.com
 tapper.ai
 goto.target.com
@@ -1711,12 +1728,12 @@ xprrtupdate.com
 sdk.us.xtremepush.com
 redirect.appmetrica.yandex.com
 redirect.appmetrica.yandex.ru
-10267.redirect.appmetrica.yandex.com
 10321.redirect.appmetrica.yandex.com
 106400.redirect.appmetrica.yandex.com
 1164705.redirect.appmetrica.yandex.com
 1632026.redirect.appmetrica.yandex.com
 1645778.redirect.appmetrica.yandex.com
+174640.redirect.appmetrica.yandex.com
 3.redirect.appmetrica.yandex.com
 30488.redirect.appmetrica.yandex.com
 317729.redirect.appmetrica.yandex.com
@@ -1727,6 +1744,7 @@ redirect.appmetrica.yandex.ru
 42989.redirect.appmetrica.yandex.com
 4408846.redirect.appmetrica.yandex.com
 4547758.redirect.appmetrica.yandex.com
+4622212.redirect.appmetrica.yandex.com
 clck.yandex.ru
 yellowbook.com
 t.yesware.com
