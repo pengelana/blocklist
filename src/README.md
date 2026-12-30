@@ -2,7 +2,7 @@
 
 ~~~
 [ OK ]   241,656 src/blacklist/217heidai_adblockdns.txt
-[ OK ]   351,632 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
+[ OK ]   351,696 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
 [ OK ]     1,014 src/blacklist/AWAvenue-Ads-Rule.txt
 [ OK ]    16,031 src/blacklist/AdguardTeam_disguised_ads_justdomains.txt
 [ OK ]    41,637 src/blacklist/AdguardTeam_disguised_clickthroughs_justdomains.txt
@@ -11,7 +11,7 @@
 [ OK ]   307,307 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   233,307 src/blacklist/Cats-Team_dns.txt
-[ OK ]   650,106 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   650,638 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -34,7 +34,7 @@
 [ OK ]     2,154 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   211,739 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   211,765 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,778 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -77,7 +77,7 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,648 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    51,587 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    51,596 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   388,184 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
@@ -2849,33 +2849,30 @@
 [ OK ]         1 src/blacklist/stamparm/malware/sinkhole_collector.txt
 [ OK ]         3 src/blacklist/stamparm/malware/sinkhole_conficker.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_crowdstrike.txt
-[NOK ]         0 src/blacklist/stamparm/malware/sinkhole_cryptolocker.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_cydef.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_devilish.txt
 [ OK ]         3 src/blacklist/stamparm/malware/sinkhole_dnssinkhole.txt
 [ OK ]         1 src/blacklist/stamparm/malware/sinkhole_doombringer.txt
-[NOK ]         0 src/blacklist/stamparm/malware/sinkhole_drweb.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_dynadot.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_dyre.txt
 [ OK ]         1 src/blacklist/stamparm/malware/sinkhole_farsight.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_fbizeus.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_fireeye.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_fitsec.txt
-[NOK ]         0 src/blacklist/stamparm/malware/sinkhole_fnord.txt
 [ OK ]         2 src/blacklist/stamparm/malware/sinkhole_fraunhofer.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_gamaredon.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_gameoverzeus.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_georgiatech.txt
 [ OK ]         1 src/blacklist/stamparm/malware/sinkhole_gladtech.txt
+[NOK ]         0 src/blacklist/stamparm/malware/sinkhole_glassworm.txt
 [ OK ]         1 src/blacklist/stamparm/malware/sinkhole_hyas.txt
+[ OK ]         1 src/blacklist/stamparm/malware/sinkhole_incibe.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_infosecjp.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_kaspersky.txt
 [ OK ]         3 src/blacklist/stamparm/malware/sinkhole_kryptoslogic.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_menupass.txt
 [ OK ]         2 src/blacklist/stamparm/malware/sinkhole_microsoft.txt
-[NOK ]         0 src/blacklist/stamparm/malware/sinkhole_noip.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_nowdns.txt
-[NOK ]         0 src/blacklist/stamparm/malware/sinkhole_oceanlotus.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_opendns.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_paloalto.txt
 [ OK ]         2 src/blacklist/stamparm/malware/sinkhole_rsa.txt
@@ -2896,7 +2893,7 @@
 [ OK ]         2 src/blacklist/stamparm/malware/sinkhole_tech.txt
 [ OK ]         1 src/blacklist/stamparm/malware/sinkhole_tsway.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_turla.txt
-[NOK ]         0 src/blacklist/stamparm/malware/sinkhole_unknown.txt
+[ OK ]         1 src/blacklist/stamparm/malware/sinkhole_unknown.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_vicheck.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_virustracker.txt
 [NOK ]         0 src/blacklist/stamparm/malware/sinkhole_vittalia.txt
@@ -3405,23 +3402,23 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,696,955
-Filter Duplicates   : 8,463,934
-External Whitelist  : 8,117,145
-Filter Whitelist    : 8,117,061
-Import Blacklist    : 8,117,768
-Compressed          : 7,399,124
+Total Blacklist     : 10,697,588
+Filter Duplicates   : 8,464,397
+External Whitelist  : 8,116,265
+Filter Whitelist    : 8,116,181
+Import Blacklist    : 8,116,888
+Compressed          : 7,398,262
 
    LENGTH     COUNT
-        2 6,305,559
-        3   924,455
-        4   142,466
-        5    20,087
-        6     4,567
-        7       943
-        8       646
-        9       190
-       10        94
+        2 6,304,376
+        3   924,634
+        4   142,553
+        5    20,115
+        6     4,592
+        7       946
+        8       651
+        9       185
+       10        93
        11        10
        12         5
        13        95
@@ -3431,7 +3428,7 @@ Compressed          : 7,399,124
        17         1
        18         1
 
-Total Blocklist     : 7,399,124
+Total Blocklist     : 7,398,262
 
 ~~~
 
