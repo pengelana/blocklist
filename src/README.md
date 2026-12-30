@@ -11,7 +11,7 @@
 [ OK ]   307,307 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   233,246 src/blacklist/Cats-Team_dns.txt
-[ OK ]   648,784 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   649,372 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -34,24 +34,24 @@
 [ OK ]     2,151 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   211,629 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   211,669 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,778 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
 [ OK ]       355 src/blacklist/firebog_net_w3kbl.txt
 [ OK ]        12 src/blacklist/fox_threatintel_t.txt
 [ OK ] 2,653,510 src/blacklist/hagezi_dga30.txt
-[ OK ]     4,005 src/blacklist/hagezi_doh.txt
-[ OK ]     9,691 src/blacklist/hagezi_fake.txt
-[ OK ]   376,338 src/blacklist/hagezi_multi.txt
+[ OK ]     4,004 src/blacklist/hagezi_doh.txt
+[ OK ]     9,687 src/blacklist/hagezi_fake.txt
+[ OK ]   376,264 src/blacklist/hagezi_multi.txt
 [ OK ]       183 src/blacklist/hagezi_native.huawei.txt
 [ OK ]     2,333 src/blacklist/hagezi_native.lgwebos.txt
 [ OK ]       609 src/blacklist/hagezi_native.oppo-realme.txt
 [ OK ]       143 src/blacklist/hagezi_native.roku.txt
 [ OK ]       299 src/blacklist/hagezi_native.vivo.txt
 [ OK ]       514 src/blacklist/hagezi_native.xiaomi.txt
-[ OK ]    74,063 src/blacklist/hagezi_popup.txt
-[ OK ]   970,711 src/blacklist/hagezi_tif.txt
+[ OK ]    74,100 src/blacklist/hagezi_popup.txt
+[ OK ]   969,262 src/blacklist/hagezi_tif.txt
 [ OK ]       311 src/blacklist/hoshsadiq_nocoin_hosts.txt
 [ OK ]    15,114 src/blacklist/hostfiles_frogeye_fr_firstparty-trackers-hosts.txt
 [ OK ]       753 src/blacklist/hpthreatresearch_domains.txt
@@ -77,9 +77,9 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,648 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    51,608 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    51,581 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
-[ OK ]   406,931 src/blacklist/smet_cz_nrd_today.txt
+[ OK ]   193,770 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
 [NOK ]         0 src/blacklist/stamparm/malicious/365stealer_phishtool.txt
 [ OK ]         5 src/blacklist/stamparm/malicious/404_tds.txt
@@ -3405,22 +3405,22 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,682,782
-Filter Duplicates   : 8,449,203
-External Whitelist  : 8,103,006
-Filter Whitelist    : 8,102,922
-Import Blacklist    : 8,103,629
-Compressed          : 7,384,861
+Total Blacklist     : 10,468,731
+Filter Duplicates   : 8,236,807
+External Whitelist  : 7,890,640
+Filter Whitelist    : 7,890,556
+Import Blacklist    : 7,891,263
+Compressed          : 7,173,177
 
    LENGTH     COUNT
-        2 6,284,907
-        3   931,252
-        4   142,098
-        5    20,061
-        6     4,546
-        7       944
-        8       641
-        9       200
+        2 6,078,894
+        3   925,464
+        4   142,205
+        5    20,073
+        6     4,551
+        7       945
+        8       643
+        9       190
        10        95
        11        10
        12         5
@@ -3431,7 +3431,7 @@ Compressed          : 7,384,861
        17         1
        18         1
 
-Total Blocklist     : 7,384,861
+Total Blocklist     : 7,173,177
 
 ~~~
 
