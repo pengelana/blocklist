@@ -11,7 +11,7 @@
 [ OK ]   307,307 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   233,460 src/blacklist/Cats-Team_dns.txt
-[ OK ]   651,764 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   652,351 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -34,7 +34,7 @@
 [ OK ]     2,154 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   211,927 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   211,960 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,778 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -77,7 +77,7 @@
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,648 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    51,490 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    51,496 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   416,920 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
@@ -811,7 +811,7 @@
 [ OK ]        10 src/blacklist/stamparm/malware/apt_shamoon.txt
 [ OK ]         5 src/blacklist/stamparm/malware/apt_sharppanda.txt
 [ OK ]         2 src/blacklist/stamparm/malware/apt_shiqiang.txt
-[ OK ]     3,891 src/blacklist/stamparm/malware/apt_sidewinder.txt
+[ OK ]     3,892 src/blacklist/stamparm/malware/apt_sidewinder.txt
 [ OK ]        48 src/blacklist/stamparm/malware/apt_silence.txt
 [ OK ]         3 src/blacklist/stamparm/malware/apt_silencerlion.txt
 [ OK ]       331 src/blacklist/stamparm/malware/apt_silentlynx.txt
@@ -3410,20 +3410,20 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,697,721
-Filter Duplicates   : 8,472,360
-External Whitelist  : 8,124,261
-Filter Whitelist    : 8,124,177
-Import Blacklist    : 8,124,884
-Compressed          : 7,415,494
+Total Blacklist     : 10,698,348
+Filter Duplicates   : 8,472,969
+External Whitelist  : 8,124,865
+Filter Whitelist    : 8,124,781
+Import Blacklist    : 8,125,488
+Compressed          : 7,416,063
 
    LENGTH     COUNT
-        2 6,310,701
-        3   935,110
-        4   142,811
-        5    20,223
-        6     4,657
-        7       956
+        2 6,310,928
+        3   935,371
+        4   142,888
+        5    20,222
+        6     4,659
+        7       959
         8       656
         9       170
        10        93
@@ -3436,7 +3436,7 @@ Compressed          : 7,415,494
        17         1
        18         1
 
-Total Blocklist     : 7,415,494
+Total Blocklist     : 7,416,063
 
 ~~~
 
