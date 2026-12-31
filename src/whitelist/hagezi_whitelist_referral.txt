@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 30 Dec 2026 07:25 UTC
-# Version: 2026.1230.0725.12
+# Last modified: 31 Dec 2026 07:23 UTC
+# Version: 2026.1231.0723.39
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1752
+# Number of entries: 1762
 #
 1-aclk.net
 1aurl.io
@@ -315,6 +315,8 @@ seu2.cleverreach.com
 120263.seu2.cleverreach.com
 131637.seu2.cleverreach.com
 131713.seu2.cleverreach.com
+133234.seu2.cleverreach.com
+138657.seu2.cleverreach.com
 141266.seu2.cleverreach.com
 144412.seu2.cleverreach.com
 144533.seu2.cleverreach.com
@@ -347,6 +349,7 @@ seu2.cleverreach.com
 251229.seu2.cleverreach.com
 259929.seu2.cleverreach.com
 265111.seu2.cleverreach.com
+269760.seu2.cleverreach.com
 270320.seu2.cleverreach.com
 280075.seu2.cleverreach.com
 286345.seu2.cleverreach.com
@@ -357,19 +360,17 @@ seu2.cleverreach.com
 292630.seu2.cleverreach.com
 295923.seu2.cleverreach.com
 295942.seu2.cleverreach.com
-297461.seu2.cleverreach.com
 299549.seu2.cleverreach.com
 300595.seu2.cleverreach.com
 301396.seu2.cleverreach.com
 304899.seu2.cleverreach.com
 306076.seu2.cleverreach.com
 306738.seu2.cleverreach.com
-308533.seu2.cleverreach.com
-311567.seu2.cleverreach.com
 322765.seu2.cleverreach.com
 322801.seu2.cleverreach.com
 326910.seu2.cleverreach.com
 328936.seu2.cleverreach.com
+333850.seu2.cleverreach.com
 337091.seu2.cleverreach.com
 351116.seu2.cleverreach.com
 354281.seu2.cleverreach.com
@@ -387,6 +388,7 @@ seu2.cleverreach.com
 436023.seu2.cleverreach.com
 455319.seu2.cleverreach.com
 94022.seu2.cleverreach.com
+94810.seu2.cleverreach.com
 97054.seu2.cleverreach.com
 click-trk.com
 clickcease.com
@@ -499,6 +501,7 @@ c5e21242.open.convertkit-mail.com
 c8fcb434.open.convertkit-mail.com
 d07325db.open.convertkit-mail.com
 d31b9733.open.convertkit-mail.com
+db1bdc16.open.convertkit-mail.com
 convertkit-mail2.com
 convertkit-mail3.com
 convertkit-mail4.com
@@ -561,11 +564,13 @@ m-oszhr.custobar.com
 m-s6iau.custobar.com
 m-sdcm5.custobar.com
 m-sgd5h.custobar.com
+m-so.custobar.com
 m-szy.custobar.com
 m-tfe.custobar.com
 m-tmsif.custobar.com
 m-tp3tv.custobar.com
 m-vq63s.custobar.com
+m-zwhsc.custobar.com
 edge-e-balw.customer.io
 edge-east.customer.io
 edge-east-v2.customer.io
@@ -592,6 +597,7 @@ click.deepmindz.co
 click.o.delta.com
 hermesad.deltaverse-intl.com
 tracking.delupe.net
+unilever.demdex.net
 dentalservices.biz
 linkcenter.derbysoftca.com
 despegar.com
@@ -611,6 +617,7 @@ casale-match.dotomi.com
 cj.dotomi.com
 cpe.dotomi.com
 ad.cpe.dotomi.com
+direct.ad.cpe.dotomi.com
 event.ad.cpe.dotomi.com
 hb.ad.cpe.dotomi.com
 web.hb.ad.cpe.dotomi.com
@@ -676,6 +683,7 @@ suite5.emarsys.net
 suite50.emarsys.net
 suite51.emarsys.net
 suite52.emarsys.net
+suite52-cf.emarsys.net
 suite54.emarsys.net
 suite54-cf.emarsys.net
 suite55.emarsys.net
@@ -758,6 +766,7 @@ bounce.s10.exacttarget.com
 click.s10.exacttarget.com
 image.s10.exacttarget.com
 mc.s10.exacttarget.com
+members.s10.exacttarget.com
 pub.s10.exacttarget.com
 virt.s10.exacttarget.com
 click.virt.s10.exacttarget.com
@@ -766,6 +775,7 @@ view.virt.s10.exacttarget.com
 s11.exacttarget.com
 bounce.s11.exacttarget.com
 mc.s11.exacttarget.com
+members.s11.exacttarget.com
 pub.s11.exacttarget.com
 virt.s11.exacttarget.com
 click.virt.s11.exacttarget.com
@@ -862,6 +872,7 @@ cl.exct.net
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
+cl.s13.exct.net
 cl.s4.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
@@ -872,7 +883,6 @@ alx-cdn.exponea.com
 cdn.exponea.com
 dgl-cdn.exponea.com
 cdn.e-pfg.exponea.com
-els-cdn.exponea.com
 cdn.eu1.exponea.com
 hpt-cdn.exponea.com
 khb-cdn.exponea.com
@@ -953,6 +963,7 @@ adservice.google.nl
 adservice.google.no
 adservice.google.pl
 adservice.google.ro
+adservice.google.rs
 adservice.google.ru
 adservice.google.se
 adservice.google.sk
@@ -984,7 +995,6 @@ go.hotmart.com
 click.instantink.hpsmart.com
 href.li
 sites.hscoscdn-ap1.net
-group0.sites.hscoscdn-ap1.net
 sites.hscoscdn-eu1.net
 143334866.sites.hscoscdn-eu1.net
 143649436.sites.hscoscdn-eu1.net
@@ -995,10 +1005,12 @@ sites.hscoscdn-eu1.net
 24897522.sites.hscoscdn-eu1.net
 24907070.sites.hscoscdn-eu1.net
 25074557.sites.hscoscdn-eu1.net
+25160908.sites.hscoscdn-eu1.net
 25193770.sites.hscoscdn-eu1.net
 25213636.sites.hscoscdn-eu1.net
 25346069.sites.hscoscdn-eu1.net
 25366811.sites.hscoscdn-eu1.net
+25374578.sites.hscoscdn-eu1.net
 25377572.sites.hscoscdn-eu1.net
 25503654.sites.hscoscdn-eu1.net
 25758250.sites.hscoscdn-eu1.net
@@ -1016,6 +1028,7 @@ group0.sites.hscoscdn-eu1.net
 144368567.group0.sites.hscoscdn-eu1.net
 144743966.group0.sites.hscoscdn-eu1.net
 14494208.group0.sites.hscoscdn-eu1.net
+145326533.group0.sites.hscoscdn-eu1.net
 145656177.group0.sites.hscoscdn-eu1.net
 145796485.group0.sites.hscoscdn-eu1.net
 145832039.group0.sites.hscoscdn-eu1.net
@@ -1039,7 +1052,6 @@ group0.sites.hscoscdn-eu1.net
 25437283.group0.sites.hscoscdn-eu1.net
 25446293.group0.sites.hscoscdn-eu1.net
 25967994.group0.sites.hscoscdn-eu1.net
-26626802.group0.sites.hscoscdn-eu1.net
 341979.group0.sites.hscoscdn-eu1.net
 4788601.group0.sites.hscoscdn-eu1.net
 513128.group0.sites.hscoscdn-eu1.net
@@ -1050,7 +1062,6 @@ group0.sites.hscoscdn-na2.net
 243432586.group0.sites.hscoscdn-na2.net
 245807992.group0.sites.hscoscdn-na2.net
 246820792.group0.sites.hscoscdn-na2.net
-sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 group0.sites.hscoscdn00.net
 group1.sites.hscoscdn00.net
@@ -1116,7 +1127,7 @@ hubspotemail.net
 hubspotlinks.com
 c.hubz.pl
 ssl.hurra.com
-imp.i104546.net
+imp.i154272.net
 imp.i215020.net
 imp.i254217.net
 imp.i305175.net
@@ -1284,7 +1295,6 @@ mkto-ab430186.com
 mkto-ab430187.com
 mkto-ab440026.com
 mkto-ab460165.com
-mkto-ab530057.com
 mkto-ab550184.com
 mkto-ab560068.com
 mkto-ab570052.com
@@ -1332,7 +1342,6 @@ mkto-sj310061.com
 mkto-sj320080.com
 mkto-sjh0084.com
 mkto-sji0183.com
-mkto-sjo0288.com
 mkto-sn020063.com
 mkto-sn040166.com
 mkto-test.com
@@ -1418,7 +1427,6 @@ openinapp.link
 opticksprotection.com
 l.ouest-france.fr
 app1a.outreach.io
-telefork.app1a.outreach.io
 app1c.outreach.io
 telefork.app1c.outreach.io
 app1e.outreach.io
@@ -1638,6 +1646,7 @@ data.email.tangerine.ca
 click.taobao.com
 s.click.taobao.com
 click.simba.taobao.com
+click.mz.simba.taobao.com
 tapfiliate.com
 tapper.ai
 goto.target.com
@@ -1746,6 +1755,7 @@ redirect.appmetrica.yandex.ru
 1632026.redirect.appmetrica.yandex.com
 1645778.redirect.appmetrica.yandex.com
 174640.redirect.appmetrica.yandex.com
+2077513.redirect.appmetrica.yandex.com
 3.redirect.appmetrica.yandex.com
 30488.redirect.appmetrica.yandex.com
 317729.redirect.appmetrica.yandex.com
