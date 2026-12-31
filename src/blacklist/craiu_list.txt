@@ -1,7 +1,7 @@
 # Various telemetry endpoints (hosts and domains) used by mobile location tracking libraries
 # Contact: mobiletrackers [at] protonmail.ch
 # See: https://github.com/craiu/mobiletrackers/
-# Version 1.49 - 2026-11-25
+# Version 1.50 - 2026-12-31
 #
 
 # xmodesocial - e65912e897bd9e6f41865a8ab0eb9b15fef4bc0af68eb8217f5360fb1c53f423 - 13.1Trainer_95.19-.apk
@@ -1189,3 +1189,6 @@ data.charm.land
 
 # Telega usage analytics (VK MyTracker) - https://files.rks.global/telegram_alt_test_en.pdf
 tracker-api.vk-analytics.ru
+
+#Sift from Claude - https://x.com/lukOlejnik/status/2138545520297611300
+b-0.hexagon-cdn.com
