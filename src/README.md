@@ -2,7 +2,7 @@
 
 ~~~
 [ OK ]   241,656 src/blacklist/217heidai_adblockdns.txt
-[ OK ]   352,259 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
+[ OK ]   352,126 src/blacklist/5-whys_adh-rules_output_medium_hosts.txt
 [ OK ]     1,025 src/blacklist/AWAvenue-Ads-Rule.txt
 [ OK ]    16,031 src/blacklist/AdguardTeam_disguised_ads_justdomains.txt
 [ OK ]    41,637 src/blacklist/AdguardTeam_disguised_clickthroughs_justdomains.txt
@@ -11,7 +11,7 @@
 [ OK ]   307,307 src/blacklist/AdguardTeam_disguised_trackers_justdomains.txt
 [ OK ]       929 src/blacklist/AssoEchap_hosts.txt
 [ OK ]   234,150 src/blacklist/Cats-Team_dns.txt
-[ OK ]   665,001 src/blacklist/DNSBunker_CTI_domains.txt
+[ OK ]   665,160 src/blacklist/DNSBunker_CTI_domains.txt
 [ OK ]    11,757 src/blacklist/DandelionSprout_AntiMalwareHosts.txt
 [ OK ]       481 src/blacklist/DandelionSprout_NordicFiltersPiHole.txt
 [ OK ]     2,189 src/blacklist/FadeMind_hosts.txt
@@ -34,7 +34,7 @@
 [ OK ]     2,151 src/blacklist/durablenapkin_hosts.txt
 [ OK ]     2,202 src/blacklist/easylist_adservers_popup.txt
 [ OK ]        60 src/blacklist/fakenews_t.txt
-[ OK ]   212,538 src/blacklist/filters_adtidy_org_15.txt
+[ OK ]   212,549 src/blacklist/filters_adtidy_org_15.txt
 [ OK ]    11,489 src/blacklist/firebog_Prigent-Crypto.txt
 [ OK ]    43,778 src/blacklist/firebog_net_Easyprivacy.txt
 [ OK ]     4,270 src/blacklist/firebog_net_Prigent_Ads.txt
@@ -70,14 +70,14 @@
 [ OK ]     1,633 src/blacklist/marco-acorte_antispam-it.txt
 [ OK ]     2,355 src/blacklist/matomo_org_spammers.txt
 [ OK ]   435,676 src/blacklist/nrd30_judol.txt
-[ OK ]    70,580 src/blacklist/oisd_small.txt
+[ OK ]    70,693 src/blacklist/oisd_small.txt
 [ OK ]        91 src/blacklist/parseword_hosts-government-malware.txt
 [ OK ]   146,744 src/blacklist/phishing_army_blocklist_extended.txt
 [ OK ]         7 src/blacklist/popup_t.txt
 [ OK ]       125 src/blacklist/quidsup_notrack-malware.txt
 [ OK ]     1,195 src/blacklist/redirect_t.txt
 [ OK ]   130,636 src/blacklist/romainmarcoux_malicious-domains/full-domains-aa.txt
-[ OK ]    42,009 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
+[ OK ]    42,015 src/blacklist/romainmarcoux_malicious-domains/full-domains-ab.txt
 [NOK ]         0 src/blacklist/romainmarcoux_malicious-domains/full-domains-ac.txt
 [ OK ]   381,524 src/blacklist/smet_cz_nrd_today.txt
 [ OK ]    13,116 src/blacklist/someonewhocares_hosts.txt
@@ -1675,7 +1675,7 @@
 [ OK ]         3 src/blacklist/stamparm/malware/fnumbot.txt
 [ OK ]       598 src/blacklist/stamparm/malware/fobber.txt
 [NOK ]         0 src/blacklist/stamparm/malware/fog_ransomware.txt
-[ OK ]    14,047 src/blacklist/stamparm/malware/formbook.txt
+[ OK ]    14,045 src/blacklist/stamparm/malware/formbook.txt
 [ OK ]         2 src/blacklist/stamparm/malware/fourteenhi.txt
 [ OK ]       170 src/blacklist/stamparm/malware/fox.txt
 [NOK ]         0 src/blacklist/stamparm/malware/frag_ransomware.txt
@@ -3414,22 +3414,22 @@
 [ OK ]    18,739 src/blacklist/validin-phish-feed/validin-phish-feed-youcangetnoinfo.txt
 [ OK ]    89,017 src/blacklist/validin-phish-feed/validin-phish-feed.txt
 
-Total Blacklist     : 10,411,064
-Filter Duplicates   : 8,099,233
-External Whitelist  : 7,755,933
-Filter Whitelist    : 7,755,851
-Import Blacklist    : 7,756,557
-Compressed          : 7,102,901
+Total Blacklist     : 10,411,218
+Filter Duplicates   : 8,099,526
+External Whitelist  : 7,755,866
+Filter Whitelist    : 7,755,784
+Import Blacklist    : 7,756,490
+Compressed          : 7,102,854
 
    LENGTH     COUNT
-        2 6,008,839
-        3   923,903
-        4   143,719
-        5    20,253
+        2 6,008,727
+        3   923,905
+        4   143,760
+        5    20,266
         6     4,680
-        7       962
+        7       970
         8       221
-        9       116
+        9       117
        10        87
        11        10
        12         5
@@ -3440,7 +3440,7 @@ Compressed          : 7,102,901
        17         1
        18         1
 
-Total Blocklist     : 7,102,901
+Total Blocklist     : 7,102,854
 
 ~~~
 
