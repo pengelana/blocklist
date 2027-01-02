@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 01 Jan 2027 07:27 UTC
-# Version: 2027.0101.0727.03
+# Last modified: 02 Jan 2027 07:27 UTC
+# Version: 2027.0102.0727.17
 # Syntax: Domains (including possible subdomains)
-# Number of entries: 1758
+# Number of entries: 1771
 #
 1-aclk.net
 1aurl.io
@@ -282,6 +282,7 @@ seu.cleverreach.com
 16255.seu.cleverreach.com
 19678.seu.cleverreach.com
 19706.seu.cleverreach.com
+19942.seu.cleverreach.com
 20791.seu.cleverreach.com
 22107.seu.cleverreach.com
 2223.seu.cleverreach.com
@@ -289,11 +290,14 @@ seu.cleverreach.com
 292387.seu.cleverreach.com
 32521.seu.cleverreach.com
 35147.seu.cleverreach.com
+36427.seu.cleverreach.com
 413536.seu.cleverreach.com
+4704.seu.cleverreach.com
 55293.seu.cleverreach.com
 8164.seu.cleverreach.com
 seu1.cleverreach.com
 271439.seu1.cleverreach.com
+49850.seu1.cleverreach.com
 51881.seu1.cleverreach.com
 52586.seu1.cleverreach.com
 54288.seu1.cleverreach.com
@@ -322,9 +326,9 @@ seu2.cleverreach.com
 153289.seu2.cleverreach.com
 155024.seu2.cleverreach.com
 156447.seu2.cleverreach.com
-160787.seu2.cleverreach.com
 166527.seu2.cleverreach.com
 166541.seu2.cleverreach.com
+172328.seu2.cleverreach.com
 172351.seu2.cleverreach.com
 174363.seu2.cleverreach.com
 186612.seu2.cleverreach.com
@@ -343,7 +347,6 @@ seu2.cleverreach.com
 248620.seu2.cleverreach.com
 251229.seu2.cleverreach.com
 259929.seu2.cleverreach.com
-265111.seu2.cleverreach.com
 269760.seu2.cleverreach.com
 280075.seu2.cleverreach.com
 286345.seu2.cleverreach.com
@@ -360,7 +363,6 @@ seu2.cleverreach.com
 306076.seu2.cleverreach.com
 306738.seu2.cleverreach.com
 322765.seu2.cleverreach.com
-322801.seu2.cleverreach.com
 326910.seu2.cleverreach.com
 333850.seu2.cleverreach.com
 337091.seu2.cleverreach.com
@@ -483,9 +485,11 @@ click.convertkit-mail.com
 37fdfba9.click.convertkit-mail.com
 open.convertkit-mail.com
 176d15a9.open.convertkit-mail.com
+1a286cc0.open.convertkit-mail.com
 1e08d20a.open.convertkit-mail.com
 209d8d43.open.convertkit-mail.com
 4d40e5c7.open.convertkit-mail.com
+6015f769.open.convertkit-mail.com
 7224d406.open.convertkit-mail.com
 89dc854d.open.convertkit-mail.com
 c5e21242.open.convertkit-mail.com
@@ -493,6 +497,8 @@ c8fcb434.open.convertkit-mail.com
 d07325db.open.convertkit-mail.com
 d31b9733.open.convertkit-mail.com
 db1bdc16.open.convertkit-mail.com
+unsubscribe.convertkit-mail.com
+0b0e7239.unsubscribe.convertkit-mail.com
 convertkit-mail2.com
 convertkit-mail3.com
 convertkit-mail4.com
@@ -507,6 +513,8 @@ open.convertkit-mail4.com
 51ce15f1.open.convertkit-mail4.com
 59b90e10.open.convertkit-mail4.com
 6198ed19.open.convertkit-mail4.com
+6eff838f.open.convertkit-mail4.com
+788d5701.open.convertkit-mail4.com
 8419577a.open.convertkit-mail4.com
 868f3f0e.open.convertkit-mail4.com
 88cc8890.open.convertkit-mail4.com
@@ -517,6 +525,7 @@ open.convertkit-mail4.com
 b59b20d1.open.convertkit-mail4.com
 bbdc1d35.open.convertkit-mail4.com
 bc25b130.open.convertkit-mail4.com
+bef9b260.open.convertkit-mail4.com
 bfca8ab0.open.convertkit-mail4.com
 c2368d3d.open.convertkit-mail4.com
 c9c0a1a0.open.convertkit-mail4.com
@@ -558,6 +567,7 @@ m-s6iau.custobar.com
 m-sdcm5.custobar.com
 m-sgd5h.custobar.com
 m-so.custobar.com
+m-swt.custobar.com
 m-szy.custobar.com
 m-tfe.custobar.com
 m-tmsif.custobar.com
@@ -617,7 +627,11 @@ proc.ad.cpe.dotomi.com
 sync.ad.cpe.dotomi.com
 match.sync.ad.cpe.dotomi.com
 csd.dotomi.com
+c2948.csd.dotomi.com
+c80611.csd.dotomi.com
 c82041.csd.dotomi.com
+c83830.csd.dotomi.com
+c85912.csd.dotomi.com
 ad.doubleclick.net
 dpbolvw.net
 m.dq.com
@@ -688,7 +702,6 @@ suite59.emarsys.net
 suite6.emarsys.net
 suite60.emarsys.net
 suite63.emarsys.net
-suite67-cf.emarsys.net
 suite7.emarsys.net
 suite8.emarsys.net
 suite9.emarsys.net
@@ -760,6 +773,7 @@ click.s10.exacttarget.com
 image.s10.exacttarget.com
 mc.s10.exacttarget.com
 pub.s10.exacttarget.com
+reply.s10.exacttarget.com
 virt.s10.exacttarget.com
 click.virt.s10.exacttarget.com
 pages.virt.s10.exacttarget.com
@@ -784,7 +798,6 @@ click.virt.s12.exacttarget.com
 pages.virt.s12.exacttarget.com
 view.virt.s12.exacttarget.com
 s13.exacttarget.com
-bounce.s13.exacttarget.com
 click.s13.exacttarget.com
 mc.s13.exacttarget.com
 pages.s13.exacttarget.com
@@ -863,6 +876,7 @@ cl.exct.net
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
+cl.s13.exct.net
 cl.s4.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
@@ -877,7 +891,6 @@ cdn.eu1.exponea.com
 hpt-cdn.exponea.com
 khb-cdn.exponea.com
 cdn.mie.exponea.com
-neoengage-va-cdn.exponea.com
 cdn.network.exponea.com
 pan-cdn.exponea.com
 puc-cdn.exponea.com
@@ -986,6 +999,7 @@ go.hotmart.com
 click.instantink.hpsmart.com
 href.li
 sites.hscoscdn-ap1.net
+group0.sites.hscoscdn-ap1.net
 sites.hscoscdn-eu1.net
 143334866.sites.hscoscdn-eu1.net
 143649436.sites.hscoscdn-eu1.net
@@ -1004,7 +1018,6 @@ sites.hscoscdn-eu1.net
 25374578.sites.hscoscdn-eu1.net
 25377572.sites.hscoscdn-eu1.net
 25503654.sites.hscoscdn-eu1.net
-25758250.sites.hscoscdn-eu1.net
 25786111.sites.hscoscdn-eu1.net
 25880420.sites.hscoscdn-eu1.net
 25896552.sites.hscoscdn-eu1.net
@@ -1012,17 +1025,21 @@ sites.hscoscdn-eu1.net
 26556211.sites.hscoscdn-eu1.net
 26556459.sites.hscoscdn-eu1.net
 26626802.sites.hscoscdn-eu1.net
+26640563.sites.hscoscdn-eu1.net
 26759835.sites.hscoscdn-eu1.net
 26803676.sites.hscoscdn-eu1.net
 26889852.sites.hscoscdn-eu1.net
+4059422.sites.hscoscdn-eu1.net
 group0.sites.hscoscdn-eu1.net
 139494911.group0.sites.hscoscdn-eu1.net
 142290803.group0.sites.hscoscdn-eu1.net
+143439914.group0.sites.hscoscdn-eu1.net
 143808517.group0.sites.hscoscdn-eu1.net
 144368567.group0.sites.hscoscdn-eu1.net
 144743966.group0.sites.hscoscdn-eu1.net
 14494208.group0.sites.hscoscdn-eu1.net
 145326533.group0.sites.hscoscdn-eu1.net
+145355415.group0.sites.hscoscdn-eu1.net
 145656177.group0.sites.hscoscdn-eu1.net
 145796485.group0.sites.hscoscdn-eu1.net
 145832039.group0.sites.hscoscdn-eu1.net
@@ -1056,6 +1073,7 @@ group0.sites.hscoscdn-na2.net
 245807992.group0.sites.hscoscdn-na2.net
 246820792.group0.sites.hscoscdn-na2.net
 sites.hscoscdn-na3.net
+group0.sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 group0.sites.hscoscdn00.net
 group1.sites.hscoscdn00.net
@@ -1122,10 +1140,8 @@ hubspotlinks.com
 c.hubz.pl
 ssl.hurra.com
 imp.i154272.net
-imp.i215020.net
 imp.i254217.net
 imp.i305175.net
-imp.i319830.net
 imp.i326929.net
 imp.i346552.net
 imp.i384100.net
@@ -1355,9 +1371,7 @@ api-03.moengage.com
 api-04.moengage.com
 moe-16ag.api-04.moengage.com
 moe-4rqr.api-04.moengage.com
-bapi-01.moengage.com
 bapi-02.moengage.com
-mayflower.bapi-02.moengage.com
 meet5.bapi-02.moengage.com
 themarket.bapi-02.moengage.com
 bapi-04.moengage.com
@@ -1423,12 +1437,10 @@ onenetworkdirect.net
 openinapp.link
 opticksprotection.com
 l.ouest-france.fr
-app1a.outreach.io
 app1c.outreach.io
 telefork.app1c.outreach.io
 app1e.outreach.io
 telefork.app1e.outreach.io
-app1f.outreach.io
 app2a.outreach.io
 telefork.app2a.outreach.io
 app1a.gateway.portal.outreach.io
@@ -1623,6 +1635,7 @@ redirect343.tagcommander.com
 redirect357.tagcommander.com
 redirect378.tagcommander.com
 redirect380.tagcommander.com
+redirect381.tagcommander.com
 redirect384.tagcommander.com
 redirect39.tagcommander.com
 redirect398.tagcommander.com
